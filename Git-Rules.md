@@ -21,7 +21,7 @@ git pull
 ```
 3. Create a new branch based off of `develop`:
 ```
-git branch BRANCH-TYPE-#/Name-of-Branch-Type
+git branch BRANCH-TYPE-#/Name-of-Branch
 Ex: TASK-1/Ritchelle-PR
 ```
 4. Go to your new branch and start working from there:
