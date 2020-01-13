@@ -58,5 +58,5 @@ Example PR description:
 This PR references issue(s) #4
 ```
 5. Fix any merge conflicts.
-6. At least 2 teammates have to approve the PR before it gets merged.
+6. At least 1 teammate has to approve the PR before it gets merged.
 7. Once merged, close your GitHub issue.
