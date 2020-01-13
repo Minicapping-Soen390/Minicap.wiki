@@ -38,7 +38,7 @@ In today's standard, each commit message starts off with an action verb in prese
 * Also include the GitHub Issue number in your commit.
 ```
 Example commit message:
-TASK-1: Issue #4, Update README.md
+update README.md, references issue #4
 ```
 
 <br/>
