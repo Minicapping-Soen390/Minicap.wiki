@@ -10,7 +10,10 @@
 <br/>
 
 # Agile
-* As a rule, development goes by faster when all devs are unblocked. Therefore, it is worthwhile to help your fellow teammate get unblocked before pursuing other tasks.
+## Team Rules
+* Development goes by faster when all devs are unblocked. Therefore, it is worthwhile to help your fellow teammate get unblocked before pursuing other tasks.
+* KISS
+* Shorter/small meetings
 
 ## If anything, remember the Agile Manifesto
 
