@@ -5,7 +5,9 @@
 * **Planning Poker**: Our way to estimate stories. We will be using the Fibonacci sequence numbers.
 
 ## Standups
-* [WIP]
+* 10 minutes, 3x a week
+* Saturday, 
+* Wednesday, 11:50 AM
 
 <br/>
 
