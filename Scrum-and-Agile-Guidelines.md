@@ -1,7 +1,14 @@
 # Scrum
+## Organization
+* **TASKS**: Internal to-do's for the team.
+* **USER STORIES**: Implementation issues for features.
+
+## Standupds
 
 
 # Agile
+* As a rule, development goes by faster when all devs are unblocked. Therefore, it is worthwhile to help your fellow teammate get unblocked before pursuing other tasks.
+
 * Individuals and interactions over processes and tools
 * Working software over comprehensive documentation
 * Customer collaboration over contract negotiation
