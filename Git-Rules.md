@@ -46,20 +46,14 @@ update README.md, references issue #4
 ### Making a PR
 1. Go to our main repo page and click on: `New pull request`.
 2. Select your source branch to your destination branch (unless you're doing a PR from `develop` to `master`, you're always going to merge to `develop` as your destination branch).
-3. Set your PR name to be:
-```
-Example PR name:
-If you worked on TASK-17, then your PR name will be:
-PR-17
-```
-4. Set your PR description using this template:
+3. Set your PR description using this template:
 ```
 Example PR description:
 This PR references issue(s) #4
 ```
-5. Fix any merge conflicts.
-6. At least 1 teammate has to approve the PR before it gets merged.
-7. Once merged, close your GitHub issue.
+4. Fix any merge conflicts.
+5. At least 1 teammate has to approve the PR before it gets merged.
+6. Once merged, close your GitHub issue.
 
 <br/>
 
