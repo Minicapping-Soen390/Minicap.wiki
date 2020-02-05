@@ -13,6 +13,6 @@ We are using pre-commit for coding standards.
 
 ## How does it benefit us?
 * Depending on the hooks we use, it can and will enforce our coding standards.
-* First layer of code protection: running pre-commit locally to pass all checks
-* Second layer of code protection: running pre-commit checks on Travis
-* Third layer of code protection: you cannot merge any PR unless all Travis builds have passed
+* **First layer of code protection**: running pre-commit locally to pass all checks
+* **Second layer of code protection**: running pre-commit checks on Travis
+* **Third layer of code protection**: you cannot merge any PR unless all Travis builds have passed
