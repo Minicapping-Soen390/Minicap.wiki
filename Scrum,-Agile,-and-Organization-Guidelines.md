@@ -26,6 +26,7 @@
 * Responding to change over following a plan
 
 <br/>
+
 # Google Docs
 ## Organization
 * Whoever makes a comment, also resolves the comment
