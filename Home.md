@@ -4,4 +4,4 @@ We try our best to adhere to the set of rules and guidelines that we've come up 
 Wiki Contents:
 * Our [Coding Rules and Standards](https://github.com/RGPosadas/SOEN390/wiki/Coding-Rules-and-Standards)
 * Our [Git Rules](https://github.com/RGPosadas/SOEN390/wiki/Git-Rules)
-* Our [Agile and Scrum Guidelines](https://github.com/RGPosadas/SOEN390/wiki/Scrum-and-Agile-Guidelines)
+* Our [Scrum, Agile, and Organization Guidelines](https://github.com/RGPosadas/WayFinder/wiki/Scrum,-Agile,-and-Organization-Guidelines)
