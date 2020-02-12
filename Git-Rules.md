@@ -36,6 +36,7 @@ Ex: git checkout TASK-1/Ritchelle-PR
 * It is important to note the branch type and number in the commit message (merged branches won't appear in `develop` and `master`'s commit history, so this will help us with our git history in the long run).
 In today's standard, each commit message starts off with an action verb in present tense.
 * Also include the GitHub Issue number in your commit.
+* The issue number *must be on the first line* of your commit message!
 ```
 Example commit message:
 update README.md, references issue #4
