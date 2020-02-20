@@ -69,6 +69,6 @@ Remember that you must:
 As a <stakeholder>, I want to <feature> so that <value>.
 
 ACCEPTANCE CRITERIA:
-* criteria 1
+* Criteria 1
 * Must match [Mockup](link)
 ```
