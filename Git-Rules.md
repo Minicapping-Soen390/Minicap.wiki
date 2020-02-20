@@ -63,3 +63,12 @@ Please ensure your commits are clean before your PR is merged.
 Remember that you must:
 * Follow the [commit template](#Commit-messages)
 * Squash your commits and keep only the necessary messages
+
+### Zenhub User Story Template
+```
+As a <stakeholder>, I want to <feature> so that <value>.
+
+ACCEPTANCE CRITERIA:
+* criteria 1
+* Must match [Mockup](link)
+```
