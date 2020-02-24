@@ -1,7 +1,7 @@
 # Scrum
 ## Organization
-* **TASKS**: Internal to-do's for the team.
-* **USER STORIES**: Implementation issues for features.
+* **USER STORIES**: Implementation issues for features. Estimated through Planning Poker.
+* **TASKS**: Implementation issues to support user stories. Also estimated through Planning Poker.
 * **Planning Poker**: Our way to estimate stories. We will be using the Fibonacci sequence numbers.
 
 ## Standups
