@@ -1,5 +1,14 @@
 ## Git Rules
 
+Table of Contents
+* [Branches](#branches)
+* [Creating a New Branch](#creating-a-new-branch)
+* [Commit Messages](#commit-messages)
+* [Making a PR](#making-a-pr)
+* [Keeping Commits Clean](#keeping-commits-clean)
+* [ZenHub User Story Template](#zenhub-user-story-template)
+* [Bug Template](#bug-template)
+
 ### Branches
 * `master`: Production-ready branch. Can only be merged to using the PR model. Only `develop` can be merged to `master`.
 * `develop`: Development branch. Can only be merged to using the PR model. Only tasks, user stories, and bug branches can be merged to `develop`.
@@ -64,11 +73,31 @@ Remember that you must:
 * Follow the [commit template](#Commit-messages)
 * Squash your commits and keep only the necessary messages
 
-### Zenhub User Story Template
+### ZenHub User Story Template
 ```
 As a <stakeholder>, I want to <feature> so that <value>.
 
 ACCEPTANCE CRITERIA:
 * Criteria 1
 * Must match [Mockup](link)
+```
+
+### Bug Template
+```
+### Bug Description
+
+### Steps To Reproduce The Bug
+
+
+### What Is The Expected Result?
+
+### What Is The Actual Result?
+
+### Current Strategy
+[ ] Fix it now
+[ ] Fix it later
+[ ] Ignore it
+Unsure? Check out [Bug Strategies](https://medium.com/agilelab/strategies-for-dealing-with-bugs-during-sprint-b30f29d8659d)
+
+### Additional Details/Screenshots
 ```
