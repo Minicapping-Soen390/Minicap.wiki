@@ -88,7 +88,6 @@ ACCEPTANCE CRITERIA:
 
 ### Steps To Reproduce The Bug
 
-
 ### What Is The Expected Result?
 
 ### What Is The Actual Result?
@@ -97,7 +96,7 @@ ACCEPTANCE CRITERIA:
 [ ] Fix it now
 [ ] Fix it later
 [ ] Ignore it
-Unsure? Check out [Bug Strategies](https://medium.com/agilelab/strategies-for-dealing-with-bugs-during-sprint-b30f29d8659d)
 
 ### Additional Details/Screenshots
 ```
+Unsure about which strategy to use? Unsure? Check out [Bug Strategies](https://medium.com/agilelab/strategies-for-dealing-with-bugs-during-sprint-b30f29d8659d)
