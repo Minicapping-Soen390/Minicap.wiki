@@ -5,6 +5,7 @@ File Structure:
 * navigation
 * screens
 * services
+* constants
 
 Filename convention:
 * components and screens: component-name.component.jsx
