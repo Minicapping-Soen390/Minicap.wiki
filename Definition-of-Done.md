@@ -12,3 +12,4 @@
    * every component/function you changed which didn't have existing tests
 * Run all tests and make sure they pass
    * `npm test`
+* Final implementation should match the corresponding mockup
