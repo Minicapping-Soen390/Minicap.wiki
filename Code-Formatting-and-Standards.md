@@ -16,3 +16,10 @@ We are using pre-commit for coding standards.
 * **First layer of code protection**: running pre-commit locally to pass all checks
 * **Second layer of code protection**: running pre-commit checks on Travis
 * **Third layer of code protection**: you cannot merge any PR unless all Travis builds have passed
+
+# Additional Coding Standards
+* When passing properties to a component, the names must match:
+```jsx
+<Component propertyName={propertyName}/>
+```
+
