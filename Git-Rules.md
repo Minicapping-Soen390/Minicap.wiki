@@ -36,15 +36,20 @@ Ex: git checkout TASK-1/Ritchelle-PR
 ```
 
 ## Commit Messages
-* It is important to note the branch type and number in the commit message (merged branches won't appear in `develop` and `master`'s commit history, so this will help us with our git history in the long run).
-In today's standard, each commit message starts off with an action verb in present tense.
-* Also include the GitHub Issue number in your commit.
-* The issue number *must be on the first line* of your commit message!
-```
+* All commits must start with a first line, which will be called the **commit title**
+* The title must start with an action verb in present tense.
+* The title must contain the issue number for the related issue, if applicable.
+* The title should be under 50 characters (not necessary, but good practice).
+* If you need to further explain details or reasoning behind your commit, include them in a body underneath the title. There must be an extra newline between the title and body of the commit.
+
 Example commit message:
-update README.md, references issue #4
+```
+Update README.md #4
+
+The README had outdated information, so it was changed to reflect recent modifications to the code.
 ```
 
+For further reading about good practices related to commit messages: https://chris.beams.io/posts/git-commit/
 ## Making a PR
 1. Go to our main repo page and click on: `New pull request`.
 2. Select your source branch to your destination branch (unless you're doing a PR from `develop` to `master`, you're always going to merge to `develop` as your destination branch).
