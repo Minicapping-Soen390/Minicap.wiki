@@ -46,7 +46,8 @@ Example commit message:
 ```
 Update README.md #4
 
-The README had outdated information, so it was changed to reflect recent modifications to the code.
+The README had outdated information, so it was changed 
+to reflect recent modifications to the code.
 ```
 
 For further reading about good practices related to commit messages: https://chris.beams.io/posts/git-commit/
