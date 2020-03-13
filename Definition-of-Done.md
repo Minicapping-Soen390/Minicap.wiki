@@ -12,7 +12,7 @@
 
 3. Unit and snapshot tests are implemented for every component and function
 
-4. All test pass
+4. All tests pass
     * `npm test`
 
 5. Implementation matches the corresponding mockup from [Figma](https://www.figma.com/file/1XeyBVJ2XyC6AHDHYwxvdG/WayFinder-SOEN390?node-id=2%3A2)
