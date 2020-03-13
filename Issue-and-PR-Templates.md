@@ -1,5 +1,5 @@
 ### User Story Template
-```
+```markdown
 As a <stakeholder>, I want to <feature> so that <value>.
 
 ACCEPTANCE CRITERIA:
@@ -9,7 +9,7 @@ ACCEPTANCE CRITERIA:
 ```
 
 ### Bug Template
-```
+```markdown
 ### Bug Description
 
 ### Steps To Reproduce The Bug
@@ -25,4 +25,20 @@ ACCEPTANCE CRITERIA:
 
 ### Additional Details/Screenshots
 ```
-Unsure about which strategy to use? Unsure? Check out [Bug Strategies](https://medium.com/agilelab/strategies-for-dealing-with-bugs-during-sprint-b30f29d8659d)
+Unsure about which strategy to use? Check out [Bug Strategies](https://medium.com/agilelab/strategies-for-dealing-with-bugs-during-sprint-b30f29d8659d)
+
+### PR Review Template
+```markdown
+### DoD
+- [] Documentation present for every component and function
+- [] No TypeScript errors are present
+- [] Unit and snapshot tests are implemented for every component and function
+- [] All test pass
+- [] Implementation matches the corresponding mockup
+
+### ACCEPTANCE CRITERIA
+- [] AC 1
+
+### USER FLOW ACCEPTANCE TEST
+- [] User Flow 1
+```
