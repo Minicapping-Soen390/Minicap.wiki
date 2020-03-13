@@ -19,7 +19,7 @@ We are using pre-commit for coding standards.
 
 # Additional Coding Standards
 * When passing properties to a component, the names must match:
-```jsx
+```tsx
 <Component propertyName={propertyName}/>
 ```
 
