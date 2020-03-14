@@ -16,3 +16,5 @@
     * `npm test`
 
 5. Implementation matches the corresponding mockup from Figma
+
+**NOTE**: For templates, please see our [Issue and PR Templates](https://github.com/RGPosadas/WayFinder/wiki/Issue-and-PR-Templates)
