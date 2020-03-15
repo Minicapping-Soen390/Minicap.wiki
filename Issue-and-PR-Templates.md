@@ -31,7 +31,6 @@ Unsure about which strategy to use? Check out [Bug Strategies](https://medium.co
 ```markdown
 ### DoD
 - [] Documentation present for every component and function
-- [] No TypeScript errors are present
 - [] Unit and snapshot tests are implemented for every component and function
 - [] All tests pass
 - [] Implementation matches the corresponding mockup from Figma
