@@ -8,13 +8,11 @@
  * @param param2 Description of parameter 2
  */
 ```
-2. No TypeScript errors are present
+2. Unit and snapshot tests are implemented for every component and function
 
-3. Unit and snapshot tests are implemented for every component and function
-
-4. All tests pass
+3. All tests pass
     * `npm test`
 
-5. Implementation matches the corresponding mockup from Figma
+4. Implementation matches the corresponding mockup from Figma
 
 **NOTE**: For templates, please see our [Issue and PR Templates](https://github.com/RGPosadas/WayFinder/wiki/Issue-and-PR-Templates)
