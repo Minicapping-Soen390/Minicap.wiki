@@ -63,7 +63,7 @@ All files                            |    56.9 |    32.14 |   26.92 |   58.93 |
 * [Enzyme Shallow Rendering](https://enzymejs.github.io/enzyme/docs/api/shallow.html)
 * [Jest Expect](https://jestjs.io/docs/en/expect)
 
-### 4. Unit Testig
+## 4. Finally, the Actual Unit Test!
 Below is a code snippet explaining the common structure of setting up a Jest unit test supported by Enzyme.
 ```tsx
 import React from "react";
