@@ -3,8 +3,8 @@
   * [1. Testing Template](#1-testing-template)
   * [2. Snapshot Testing](#2-snapshot-testing)
   * [3. What Do I Even Test?](#3-what-do-i-even-test-)
-      - [Handy Links for Unit Testing](#handy-links-for-unit-testing)
   * [4. Finally, the Actual Unit Test!](#4-finally--the-actual-unit-test-)
+      - [Handy Links for Unit Testing](#handy-links-for-unit-testing)
   * [5. Gotcha's and Common Questions](#5-gotcha-s-and-common-questions)
     + [Testing Functional Classes with React Hooks](#testing-functional-classes-with-react-hooks)
 
@@ -101,6 +101,9 @@ it("onSGWPressButton: on button press, check if isSGW state hook is true", () =>
     );
 ```
 
+#### Handy Links for Unit Testing
+* [Enzyme Shallow Rendering](https://enzymejs.github.io/enzyme/docs/api/shallow.html)
+* [Jest Expect](https://jestjs.io/docs/en/expect)
 
 ## 5. Gotcha's and Common Questions
 ### Testing Functional Classes with React Hooks
