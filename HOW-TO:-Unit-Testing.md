@@ -44,7 +44,7 @@ describe("BuildingLocation component", () => {
 ### 3. Unit Testing
 * You may be asking yourself: `what am I even supposed to be testing anyway?`
 * Jest has you covered! Run `npm test --coverage` and Jest will tell you which lines you need to cover. For example:
-![example](https://imgur.com/a/6DfQIj7)
+[example](https://imgur.com/a/6DfQIj7)
 
 #### Handy Links for Unit Testing
 * [Enzyme Shallow Rendering](https://enzymejs.github.io/enzyme/docs/api/shallow.html)
