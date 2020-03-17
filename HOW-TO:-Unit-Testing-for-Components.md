@@ -116,6 +116,6 @@ it("onSGWPressButton: on button press, check if isSGW state hook is true", () =>
 * Is your functional component using react hooks? Ex: useState(), useEffect(), etc.
 * This basically means that you have a stateless functional component, barring you from using the most useful tools from Enzyme such as `wrapper.instance()`, `wrapper.state()`, etc.
 * The only solution now is to **test the SIDE-EFFECTS which the state triggers**.
-* [Example case](https://github.com/RGPosadas/WayFinder/blob/TASK-12/setup-enzyme/__tests__/campus-toggle.test.js#L29): Boolean toggle triggers the styling of our campus toggles. Instead of checking the react state hook, check the difference in stylings instead before and after the hook is triggered.
+* [Example case](https://github.com/RGPosadas/WayFinder/blob/TASK-12/setup-enzyme/__tests__/campus-toggle.test.js#L29): A boolean value triggers the styling of our campus toggles. Instead of checking the react state hook, check the difference in stylings instead before and after the hook is triggered.
 
 ^^^ ONCE TASK-12 MERGED, TO-DO: update link to develop branch
