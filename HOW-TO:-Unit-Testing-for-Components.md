@@ -19,11 +19,11 @@ Say you have your component ready. The very first thing you want to do is set up
 * `it`: individual tests
 ```tsx
 describe("Test suite component", () => {
-  it("component: individual test #1", () => {
+  it("description/expectation of your test #1", () => {
     ...
   });
 
-  it("function: individual test #2", () => {
+  it("description/expectation of your test #2", () => {
     ...
   });
   ...
