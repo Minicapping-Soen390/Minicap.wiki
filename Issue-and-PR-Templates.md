@@ -1,3 +1,8 @@
+# Templates
+- [User Story Template](#user-story-template)
+- [Bug Template](#bug-template)
+- [PR Review Template](#pr-review-template)
+
 ### User Story Template
 ```markdown
 As a <stakeholder>, I want to <feature> so that <value>.
