@@ -61,7 +61,7 @@ import renderer from "react-test-renderer"
 import BuildingLocation from "../src/components/building-location/building-location.component";
 
 describe("BuildingLocation component", () => {
-  it("BuildingLocation: snapshot renders correctly", () => {
+  it("renders snapshot correctly", () => {
     const tree = renderer.create(<BuildingLocation />).toJSON();
     expect(tree).toMatchSnapshot();
   });
