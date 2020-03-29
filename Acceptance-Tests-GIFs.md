@@ -18,7 +18,16 @@ Links to [AT-2](https://github.com/RGPosadas/WayFinder/issues/65).
 ![US-2.gif](https://github.com/RGPosadas/WayFinder/blob/TASK-10/setup-detox/assets/markdown/US-1.gif)
 
 ## US-3
+Links to [AT-3]().
+<br/>
+![US-3.gif](https://github.com/RGPosadas/WayFinder/blob/TASK-10/setup-detox/assets/markdown/US-3.gif)
 
 ## US-4
+Links to [AT-4]().
+<br/>
+![US-4.gif](https://github.com/RGPosadas/WayFinder/blob/TASK-10/setup-detox/assets/markdown/US-4.gif)
 
 ## US-14
+Links to [AT-14]().
+<br/>
+![US-14.gif](https://github.com/RGPosadas/WayFinder/blob/TASK-10/setup-detox/assets/markdown/US-14.gif)
