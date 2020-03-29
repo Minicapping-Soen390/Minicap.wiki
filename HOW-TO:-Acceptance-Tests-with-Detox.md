@@ -57,6 +57,14 @@ beforeEach(async () => {
 
 ### The test structure
 ```ts
+import { by, device, expect, element, waitFor } from "detox";
+
+const { reloadApp } = require("detox-expo-helpers");
+
+beforeAll(async () => {
+  await reloadApp();
+});
+
 describe("US-#: User Story Title", () => {
   it("should do something #1", async () => {
        ...
