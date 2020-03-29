@@ -31,7 +31,7 @@
 * All files are found in the [`e2e` folder](https://github.com/RGPosadas/WayFinder/tree/TASK-10/setup-detox/e2e)
 * Please name your file as `e2e/user-story-#.spec.ts`
 
-### Setting up your import
+### Setting up your file for testing
 * These are the important imports that you need to have for every single acceptance test file:
 ```ts
 // For detox types
@@ -52,6 +52,21 @@ beforeAll(async () => {
 // Reload per test within a file
 beforeEach(async () => {
   await reloadApp();
+});
+```
+
+### The test structure
+```ts
+describe("US-#: User Story Title", () => {
+  it("should do something #1", async () => {
+       ...
+       ...
+  });
+
+  it("should do something #2", async () => {
+       ...
+       ...
+  });
 });
 ```
 
