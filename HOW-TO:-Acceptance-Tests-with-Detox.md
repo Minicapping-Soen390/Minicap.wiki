@@ -13,10 +13,14 @@
 * Currently, most tests cannot run on an Android emulator.
 * The reason: our project mainly deals with the user zooming in and out of the map. The [detox function](https://github.com/wix/Detox/blob/master/docs/APIRef.ActionsOnElement.md#pinchwithangledirection-speed-angle--ios-only) that handles that currently only works for iOS.
 
+## Running Tests on iOS
+1. `npm run setup-bin`
+2. `npm run e2e`
+
 ## What is Detox?
 * Detox is a testing tool specifically used for end-to-end testing. In our project, we are using it for acceptance testing - which you can see as e2e testing on a smaller scale.
 
-## What do I even test for?
+## What Do I Even Test For?
 * You create an acceptance test **per user story**.
 * You mimic a user by following the steps in the `User Flow Acceptance Test` that we have in every user story.
 
