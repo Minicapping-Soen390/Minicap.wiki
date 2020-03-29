@@ -1,6 +1,6 @@
 # Acceptance Test GIFs
 
-Since our acceptance tests can only run on iOS, we made GIFs for those who cannot run them.
+Since our acceptance tests can only run on iOS, we made GIFs for those who cannot run them. Each GIF is also linked to the Acceptance Test (AT-#) issues to be signed by the PO.
   * [US-1](#us-1)
   * [US-2](#us-2)
   * [US-3](#us-3)
