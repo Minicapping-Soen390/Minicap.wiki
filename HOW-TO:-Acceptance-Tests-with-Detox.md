@@ -1,8 +1,9 @@
 # Acceptance Tests with Detox
 
- * [Android Disclaimer](#android-disclaimer)
+  * [Android Disclaimer](#android-disclaimer)
+  * [Running Tests on iOS](#running-tests-on-ios)
   * [What is Detox?](#what-is-detox-)
-  * [What do I even test for?](#what-do-i-even-test-for-)
+  * [What Do I Even Test For?](#what-do-i-even-test-for-)
   * [Writing Tests](#writing-tests)
     + [Setting up your file](#setting-up-your-file)
     + [Setting up your import](#setting-up-your-import)
