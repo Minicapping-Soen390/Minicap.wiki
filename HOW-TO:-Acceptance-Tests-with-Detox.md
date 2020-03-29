@@ -8,6 +8,7 @@
     + [Setting up your file](#setting-up-your-file)
     + [Setting up your import](#setting-up-your-import)
     + [Setting up reloads](#setting-up-reloads)
+    + [The test structure](#the-test-structure)
     + [Your testing tools](#your-testing-tools)
 
 ## Android Disclaimer
