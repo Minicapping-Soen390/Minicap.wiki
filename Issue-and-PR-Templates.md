@@ -35,14 +35,14 @@ Unsure about which strategy to use? Check out [Bug Strategies](https://medium.co
 ### PR Review Template
 ```markdown
 ### DoD
-- [] Documentation present for every component and function
-- [] Unit and snapshot tests are implemented for every component and function
-- [] All tests pass
-- [] Implementation matches the corresponding mockup from Figma
+- [ ] Documentation present for every component and function
+- [ ] Unit and snapshot tests are implemented for every component and function
+- [ ] All tests pass
+- [ ] Implementation matches the corresponding mockup from Figma
 
 ### ACCEPTANCE CRITERIA
-- [] AC 1
+- [ ] AC 1
 
 ### USER FLOW ACCEPTANCE TEST
-- [] User Flow 1
+- [ ] User Flow 1
 ```
