@@ -16,9 +16,7 @@
 * The reason: our project mainly deals with the user zooming in and out of the map. The [detox function](https://github.com/wix/Detox/blob/master/docs/APIRef.ActionsOnElement.md#pinchwithangledirection-speed-angle--ios-only) that handles that currently only works for iOS.
 
 ## Running Tests on iOS
-1. `npm run setup-bin`
-2. `expo r --ios -c`
-3. `npm run e2e`
+Follow the steps [here](https://github.com/RGPosadas/WayFinder/blob/TASK-10/setup-detox/README.md#acceptance-tests).
 
 ## What is Detox?
 * Detox is a testing tool specifically used for end-to-end testing. In our project, we are using it for acceptance testing - which you can see as e2e testing on a smaller scale.
