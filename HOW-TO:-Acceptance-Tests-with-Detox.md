@@ -17,7 +17,8 @@
 
 ## Running Tests on iOS
 1. `npm run setup-bin`
-2. `npm run e2e`
+2. `expo r --ios -c`
+3. `npm run e2e`
 
 ## What is Detox?
 * Detox is a testing tool specifically used for end-to-end testing. In our project, we are using it for acceptance testing - which you can see as e2e testing on a smaller scale.
