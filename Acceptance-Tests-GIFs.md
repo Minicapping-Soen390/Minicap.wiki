@@ -10,24 +10,24 @@ Since our acceptance tests can only run on iOS, we made GIFs for those who canno
 ## US-1
 Links to [AT-1](https://github.com/RGPosadas/WayFinder/issues/64). 
 <br/>
-![US-1.gif](https://github.com/RGPosadas/WayFinder/blob/develop/setup-detox/assets/markdown/US-1.gif)
+![US-1.gif](https://github.com/RGPosadas/WayFinder/blob/develop/assets/markdown/US-1.gif)
 
 ## US-2
 Links to [AT-2](https://github.com/RGPosadas/WayFinder/issues/65).
 <br/>
-![US-2.gif](https://github.com/RGPosadas/WayFinder/blob/develop/setup-detox/assets/markdown/US-2.gif)
+![US-2.gif](https://github.com/RGPosadas/WayFinder/blob/develop/assets/markdown/US-2.gif)
 
 ## US-3
 Links to [AT-3](https://github.com/RGPosadas/WayFinder/issues/76).
 <br/>
-![US-3.gif](https://github.com/RGPosadas/WayFinder/blob/develop/setup-detox/assets/markdown/US-3.gif)
+![US-3.gif](https://github.com/RGPosadas/WayFinder/blob/develop/assets/markdown/US-3.gif)
 
 ## US-4
 Links to [AT-4](https://github.com/RGPosadas/WayFinder/issues/77).
 <br/>
-![US-4.gif](https://github.com/RGPosadas/WayFinder/blob/develop/setup-detox/assets/markdown/US-4.gif)
+![US-4.gif](https://github.com/RGPosadas/WayFinder/blob/develop/assets/markdown/US-4.gif)
 
 ## US-14
 Links to [AT-14](https://github.com/RGPosadas/WayFinder/issues/78).
 <br/>
-![US-14.gif](https://github.com/RGPosadas/WayFinder/blob/develop/setup-detox/assets/markdown/US-14.gif)
+![US-14.gif](https://github.com/RGPosadas/WayFinder/blob/develop/assets/markdown/US-14.gif)
