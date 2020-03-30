@@ -27,6 +27,11 @@ Links to [AT-4](https://github.com/RGPosadas/WayFinder/issues/77).
 <br/>
 ![US-4.gif](https://github.com/RGPosadas/WayFinder/blob/develop/assets/markdown/US-4.gif)
 
+## US-11
+Links to [AT-11](https://github.com/RGPosadas/WayFinder/issues/79).
+<br/>
+![US-11.gif](https://github.com/RGPosadas/WayFinder/blob/develop/assets/markdown/US-11.gif)
+
 ## US-14
 Links to [AT-14](https://github.com/RGPosadas/WayFinder/issues/78).
 <br/>
