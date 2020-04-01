@@ -5,6 +5,7 @@ Since our acceptance tests can only run on iOS, we made GIFs for those who canno
   * [US-2](#us-2)
   * [US-3](#us-3)
   * [US-4](#us-4)
+  * [US-11](#us-11)
   * [US-14](#us-14)
 
 ## US-1
