@@ -14,5 +14,6 @@
     * `npm test`
 
 4. Implementation matches the corresponding mockup from Figma
+5. If ticket is a user story, there must exist an automated acceptance test for it
 
 **NOTE**: For templates, please see our [Issue and PR Templates](https://github.com/RGPosadas/WayFinder/wiki/Issue-and-PR-Templates)
