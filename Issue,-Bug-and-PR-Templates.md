@@ -37,8 +37,10 @@ Unsure about which strategy to use? Check out [Bug Strategies](https://medium.co
 ### DoD
 - [ ] Documentation present for every component and function
 - [ ] Unit and snapshot tests are implemented for every component and function
-- [ ] All tests pass
+- [ ] All unit tests pass
 - [ ] Implementation matches the corresponding mockup from Figma
+- [ ] All acceptance tests pass
+- [ ] If ticket is a user story, there must exist an automated acceptance test for it
 
 ### ACCEPTANCE CRITERIA
 - [ ] AC 1
