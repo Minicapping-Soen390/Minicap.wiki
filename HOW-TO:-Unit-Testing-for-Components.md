@@ -1,6 +1,6 @@
 # Unit Testing for Components
 
-  * [1. Testing Template](#1-testing-template)
+  * [1. Testing File Structure](#1-testing-file-structure)
   * [2. Snapshot Testing](#2-snapshot-testing)
   * [3. What Do I Even Test?](#3-what-do-i-even-test-)
   * [4. Finally, the Actual Unit Test!](#4-finally--the-actual-unit-test-)
