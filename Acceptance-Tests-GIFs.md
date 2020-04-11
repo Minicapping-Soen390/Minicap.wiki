@@ -5,6 +5,7 @@ Since our acceptance tests can only run on iOS, we made GIFs for those who canno
   * [US-2](#us-2)
   * [US-3](#us-3)
   * [US-4](#us-4)
+  * [US-5](#us-5)
   * [US-11](#us-11)
   * [US-14](#us-14)
 
@@ -27,6 +28,11 @@ Links to [AT-3](https://github.com/RGPosadas/WayFinder/issues/76).
 Links to [AT-4](https://github.com/RGPosadas/WayFinder/issues/77).
 <br/>
 ![US-4.gif](https://github.com/RGPosadas/WayFinder/blob/develop/assets/markdown/US-4.gif)
+
+## US-5
+Links to [AT-5]().
+<br/>
+![US-5.gif](https://github.com/RGPosadas/WayFinder/blob/TASK-25/easily-recognizable-start-end-markers/assets/markdown/US-5.gif)
 
 ## US-11
 Links to [AT-11](https://github.com/RGPosadas/WayFinder/issues/79).
