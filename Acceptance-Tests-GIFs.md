@@ -32,7 +32,7 @@ Links to [AT-4](https://github.com/RGPosadas/WayFinder/issues/77).
 ## US-5
 Links to [AT-5]().
 <br/>
-![US-5.gif](https://github.com/RGPosadas/WayFinder/blob/TASK-25/easily-recognizable-start-end-markers/assets/markdown/US-5.gif)
+![US-5.gif](https://github.com/RGPosadas/WayFinder/blob/develop/assets/markdown/US-5.gif)
 
 ## US-11
 Links to [AT-11](https://github.com/RGPosadas/WayFinder/issues/79).
