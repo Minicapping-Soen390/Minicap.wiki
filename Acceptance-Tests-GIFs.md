@@ -38,7 +38,7 @@ Links to [AT-5](https://github.com/RGPosadas/WayFinder/issues/105).
 ## US-6
 Links to [AT-6]().
 <br/>
-![US-6.gif](https://github.com/RGPosadas/WayFinder/blob/US-6/destination-building-travel-plan/assets/markdown/US-6.gif)
+![US-6.gif](https://github.com/RGPosadas/WayFinder/blob/develop/assets/markdown/US-6.gif)
 
 ## US-11
 Links to [AT-11](https://github.com/RGPosadas/WayFinder/issues/79).
