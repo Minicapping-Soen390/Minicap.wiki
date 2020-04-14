@@ -50,12 +50,12 @@ Links to [AT-11](https://github.com/RGPosadas/WayFinder/issues/79).
 ## US-12
 Links to [AT-12](https://github.com/RGPosadas/WayFinder/issues/109).
 <br/>
-![US-12.gif](https://github.com/RGPosadas/WayFinder/blob/US-12/Indoor-Shortest-Travel-Route/assets/markdown/US-12.gif)
+![US-12.gif](https://github.com/RGPosadas/WayFinder/blob/develop/assets/markdown/US-12.gif)
 
 ## US-13
 Links to [AT-13](https://github.com/RGPosadas/WayFinder/issues/108).
 <br/>
-![US-13.gif](https://github.com/RGPosadas/WayFinder/blob/US-12/Indoor-Shortest-Travel-Route/assets/markdown/US-13.gif)
+![US-13.gif](https://github.com/RGPosadas/WayFinder/blob/develop/assets/markdown/US-13.gif)
 
 ## US-14
 Links to [AT-14](https://github.com/RGPosadas/WayFinder/issues/78).
