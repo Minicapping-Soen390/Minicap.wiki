@@ -1,16 +1,16 @@
 # Acceptance Test GIFs
 
 Since our acceptance tests can only run on iOS, we made GIFs for those who cannot run them. Each GIF is also linked to the Acceptance Test (AT-#) issues to be signed by the PO.
-  * [US-1](#us-1)
-  * [US-2](#us-2)
-  * [US-3](#us-3)
-  * [US-4](#us-4)
-  * [US-5](#us-5)
-  * [US-6](#us-6)
-  * [US-11](#us-11)
-  * [US-12](#us-12)
-  * [US-13](#us-13)
-  * [US-14](#us-14)
+  * [US-1: Campus Toggle](#us-1)
+  * [US-2: Distinguish Campus Buildings](#us-2)
+  * [US-3: Building Location](#us-3)
+  * [US-4: Additional Campus Building Info](#us-4)
+  * [US-5: Start Building for Travel Plan](#us-5)
+  * [US-6: Destination Building for Travel Plan](#us-6)
+  * [US-11: Search Start and Destination Room](#us-11)
+  * [US-12: Indoor Shortest Travel Route](#us-12)
+  * [US-13: Accessible Indoor Navigation](#us-13)
+  * [US-14: Indoor Points of Interest](#us-14)
 
 ## US-1
 Links to [AT-1](https://github.com/RGPosadas/WayFinder/issues/64). 
