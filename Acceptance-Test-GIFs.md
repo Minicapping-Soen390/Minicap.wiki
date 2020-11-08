@@ -7,4 +7,4 @@ The GIFs below show our project's Cypress E2E Tests. Since Müll is a Progressiv
 ## US-1.1: Create Events
 Links to [AT-1.1](https://github.com/RGPosadas/Mull/issues/37).
 <br/>
-![US-1.1.gif](https://media.giphy.com/media/LH1e5WXHUa1WMYc8P5/giphy.gif)
+![US-1.1.gif](https://media.giphy.com/media/diBdHH0sqYB8ELa175/giphy.gif)
