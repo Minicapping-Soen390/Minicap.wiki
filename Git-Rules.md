@@ -43,6 +43,7 @@ Ex: git checkout TASK-1/Ritchelle-PR
 * The title must contain the issue number for the related issue, if applicable.
 * The title should be under 50 characters (not necessary, but good practice).
 * If you need to further explain details or reasoning behind your commit, include them in a body underneath the title. There must be an extra newline between the title and body of the commit.
+* If your commit includes refactoring, then prefix your commit with `refactor: <commit message here>`
 
 Example commit message:
 ```
