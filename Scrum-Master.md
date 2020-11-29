@@ -20,6 +20,7 @@
 
 ### Sprint Planning with the Team
 1. Take the tickets that were created during the pre-sprint planning meeting and present them to the team to be refined
+1. Create tickets during sprint planning if needed
 1. Once all tickets are refined, then estimate them through planning poker!
 
 ## Breaking Down Tickets
