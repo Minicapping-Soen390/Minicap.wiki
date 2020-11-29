@@ -20,9 +20,9 @@
 
 ### Sprint Planning with the Team
 1. Take the tickets that were created during the pre-sprint planning meeting and present them to the team to be refined
-2. Once all tickets are refined, then estimate them through planning poker!
+1. Once all tickets are refined, then estimate them through planning poker!
 
 ## Breaking Down Tickets
 1. Take a US and split them into two: a frontend ticket and a backend ticket
-2. Each frontend/backend tickets must also implement frontend/backend unit tests
-3. The US ticket will combine the frontend and backend tickets and also implements the E2E test
+1. Each frontend/backend tickets must also implement frontend/backend unit tests
+1. The US ticket will combine the frontend and backend tickets and also implements the E2E test
