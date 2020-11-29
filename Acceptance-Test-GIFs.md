@@ -3,7 +3,7 @@
 The GIFs below show our project's Cypress E2E Tests. Since Müll is a Progressive Web Application (PWA), both tests are run in mobile and desktop view. Each GIF is also linked to the Acceptance Test (AT-#) issues to be signed by the PO.
 
 * [US-1.1: Create Events](#us-11-create-events)
-* [US-1.8: Rreview Event Creation](#us-18-review-event-creation)
+* [US-1.8: Review Event Creation](#us-18-review-event-creation)
 
 ## US-1.1: Create Events
 Links to [AT-1.1](https://github.com/RGPosadas/Mull/issues/37) and [AT-1.2](https://github.com/RGPosadas/Mull/issues/38).
@@ -13,4 +13,4 @@ Links to [AT-1.1](https://github.com/RGPosadas/Mull/issues/37) and [AT-1.2](http
 ## US-1.8: Review Event Creation
 Links to [AT-1.8](https://github.com/RGPosadas/Mull/issues/51).
 <br/>
-<a href="https://drive.google.com/uc?export=view&id=1vAmI8kH284Y2lV0EIATt6DLdVqqkZPG8"><img src="https://drive.google.com/uc?export=view&id=1vAmI8kH284Y2lV0EIATt6DLdVqqkZPG8" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+<a href="https://drive.google.com/uc?export=view&id=1DktmpYrPa1kB2OOEU6kPFofTJZ0FD0Y9"><img src="https://drive.google.com/uc?export=view&id=1DktmpYrPa1kB2OOEU6kPFofTJZ0FD0Y9" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
