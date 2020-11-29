@@ -1,7 +1,6 @@
 # Scrum Master
 
 ## Scrums
-Fall 2020 scrums
 * Tuesdays and Thursdays at 6:30PM
 * Sundays at NOON
 
