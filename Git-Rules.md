@@ -5,8 +5,7 @@ Table of Contents
 * [Commit Messages](#commit-messages)
 * [Making a PR](#making-a-pr)
 * [Keeping Commits Clean](#keeping-commits-clean)
-* [ZenHub User Story Template](#zenhub-user-story-template)
-* [Bug Template](#bug-template)
+
 ## Branches
 * `master`: Production-ready branch. Can only be merged to using the PR model. Only `develop` can be merged to `master`.
 * `develop`: Development branch. Can only be merged to using the PR model. Only tasks, user stories, and bug branches can be merged to `develop`.
