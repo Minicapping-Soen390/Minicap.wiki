@@ -18,6 +18,18 @@
 * Keeping in mind the PO's goals, you pull in the appropriate tickets keeping in mind the team's average sprint velocity
 * Also ensure that you ask the PO for the priority of each ticket
 
+### User Story Points Estimation
+* Please vote according to your skills/opinion.
+* Do NOT vote because "this is what I think the team will put" just to avoid discussion. The point of sprint planning is to discuss differing opinions and come to a conclusion/compromise.
+* Try to understand/explain the ticket as much as we can. If still unsure during voting, please use **?**.
+
+**SCALE**
+* 1: Easy, know exactly what to do, won’t take long
+* 2: Easy, mainly know what to do, won’t take too long
+* 3: Understands what needs to be done, might need to research specific implementation details, not complicated research.
+* 5: Will need to do research
+
+
 ### Sprint Planning with the Team
 1. Take the tickets that were created during the pre-sprint planning meeting and present them to the team to be refined
 1. Create tickets during sprint planning if needed
