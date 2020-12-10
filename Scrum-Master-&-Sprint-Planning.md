@@ -34,6 +34,7 @@
 1. Take the tickets that were created during the pre-sprint planning meeting and present them to the team to be refined
 1. Create tickets during sprint planning if needed
 1. Once all tickets are refined, then estimate them through planning poker!
+1. Pull in `Fix it later` bugs
 
 ## Breaking Down Tickets
 1. Take a US and split them into two: a frontend ticket and a backend ticket
