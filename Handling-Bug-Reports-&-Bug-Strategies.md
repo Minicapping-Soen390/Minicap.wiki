@@ -14,4 +14,4 @@ We have two strategies to handle bugs:
 
 **Strategy #2: `Fix it later`**
 - For bugs that don't break the user's UX
-- For bugs that can be fixed later on in future sprints
+- For bugs that don't need immediate attention and can be pulled into future sprints
