@@ -1,5 +1,3 @@
-# Scrum Master
-
 ## Scrums
 * Tuesdays and Thursdays at 6:30PM
 * Sundays at NOON
@@ -36,7 +34,7 @@
 1. Once all tickets are refined, then estimate them through planning poker!
 1. Pull in `Fix it later` bugs
 
-## Breaking Down Tickets
+### Breaking Down Tickets
 1. Take a US and split them into two: a frontend ticket and a backend ticket
 1. Each frontend/backend tickets must also implement frontend/backend unit tests
 1. The US ticket will combine the frontend and backend tickets and also implements the E2E test
