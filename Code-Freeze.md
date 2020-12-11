@@ -1,5 +1,7 @@
-**What is code freeze?** 
-No more merging PRs to develop.
+**Q: What is code freeze?** 
 
-**When is code freeze?** 
-Saturday at 2PM.
+A: No more merging PRs to develop.
+
+**Q: When is code freeze?** 
+
+A: The last Saturday of the sprint at 2PM so that teammates can work on deliverables docs on time.
