@@ -60,7 +60,7 @@ For further reading about good practices related to commit messages: https://chr
 3. Set your PR description using this template:
 ```
 Example PR description:
-This PR references issue(s) #4
+This PR closes #4
 ```
 4. Fix any merge conflicts.
 5. At least 1 teammate has to approve the PR before it gets merged.
