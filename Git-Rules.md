@@ -37,20 +37,19 @@ Ex: git checkout TASK-1/Ritchelle-PR
 ```
 
 ## Commit Messages
-* All commits must start with a first line, which will be called the **commit title**
-* The title must start with an action verb in present tense.
-* The title must contain the issue number for the related issue, if applicable.
-* The title should be under 50 characters (not necessary, but good practice).
-* If you need to further explain details or reasoning behind your commit, include them in a body underneath the title. There must be an extra newline between the title and body of the commit.
-* If your commit includes refactoring, then prefix your commit with `refactor: <very specificc refactoring message here>`
-  * Remember that refactoring commits should not include functionality change, and should only cleanup/move code around.
+All commits must follow the conventional commits [specification](https://www.conventionalcommits.org/en/v1.0.0/).
+
+### Conventional Commits Tooling:
+* [commitizen cli](https://github.com/commitizen/cz-cli)
+* [VSCode conventional commits extension](https://marketplace.visualstudio.com/items?itemName=vivaxy.vscode-conventional-commits)
 
 Example commit message:
 ```
-Update README.md #4
+feat(mull-api): authenticate user before mutations or queries
 
-The README had outdated information, so it was changed 
-to reflect recent modifications to the code.
+secures our endpoint by checking the request header for authorization tokens before making a query or mutation
+
+Refs #133
 ```
 
 For further reading about good practices related to commit messages: https://chris.beams.io/posts/git-commit/
