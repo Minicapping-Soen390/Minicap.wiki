@@ -24,7 +24,7 @@
 **SCALE**
 * 1: Easy, know exactly what to do, won’t take long
 * 2: Easy, mainly know what to do (some research expected), won’t take too long
-* 3: Understands what needs to be done, might need to research specific implementation details, not complicated research.
+* 3: Understands what needs to be done, might need to research specific implementation details, not complicated research. OR you know what to do, but you know it will take long.
 * 5: Will need to do research
 
 
