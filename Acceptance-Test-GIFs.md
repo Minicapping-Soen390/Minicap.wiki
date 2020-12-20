@@ -4,6 +4,7 @@ The GIFs below show our project's Cypress E2E Tests. Since Müll is a Progressiv
 
 * [US-1.1: Create Events](#us-11-create-events)
 * [US-1.8: Review Event Creation](#us-18-review-event-creation)
+* [US-7.1: Multiple Registration Options](#us-71-multiple-registration-options)
 
 ## US-1.1: Create Events
 Links to [AT-1.1](https://github.com/RGPosadas/Mull/issues/37) and [AT-1.2](https://github.com/RGPosadas/Mull/issues/38).
@@ -14,3 +15,5 @@ Links to [AT-1.1](https://github.com/RGPosadas/Mull/issues/37) and [AT-1.2](http
 Links to [AT-1.8](https://github.com/RGPosadas/Mull/issues/51).
 <br/>
 <a href="https://drive.google.com/uc?export=view&id=1DktmpYrPa1kB2OOEU6kPFofTJZ0FD0Y9"><img src="https://drive.google.com/uc?export=view&id=1DktmpYrPa1kB2OOEU6kPFofTJZ0FD0Y9" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
+## US-7.1: Multiple Registration Options
