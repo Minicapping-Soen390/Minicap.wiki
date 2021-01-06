@@ -62,8 +62,8 @@ Example PR description:
 This PR closes #4
 ```
 4. Fix any merge conflicts.
-5. At least 1 teammate has to approve the PR before it gets merged.
-6. Once merged, close your GitHub issue.
+5. At least 2 teammates have to approve the PR before it gets merged.
+6. It is up to the discretion of the PR owner if they want a re-approval (by re-requesting reviews). Ensure that the PRs can safely be merged to develop.
 
 ### Before Merging
 Please ensure your commits are clean before your PR is merged.
