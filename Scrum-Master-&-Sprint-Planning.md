@@ -6,9 +6,8 @@
 * You are responsible for the progress of the sprint backlog
   * The PO owns the product backlog, and you are helping the PO realize their sprint-iterative goals
 * You facilitate scrums
-* Meet up with the PO as needed during the sprint to update them
-* You create tickets and mark them as `waiting-for-refinement` and bring them to the team to be estimated
-  * 
+* You meet up with the PO as needed during the sprint to update them
+* Take the `waiting-for-refinement` tickets and bring them to the team during the meetings to be estimated
 
 ## Sprint Planning
 ### Pre-Sprint Planning Meeting
@@ -37,6 +36,6 @@
 1. Pull in `Fix it later` bugs
 
 ### Breaking Down Tickets
-1. Take a US and split them into two: a frontend ticket and a backend ticket
+1. Take a US and split them into two: a frontend task and a backend task
 1. Each frontend/backend tickets must also implement frontend/backend unit tests
 1. The US ticket will combine the frontend and backend tickets and also implements the E2E test
