@@ -6,7 +6,9 @@
 * You are responsible for the progress of the sprint backlog
   * The PO owns the product backlog, and you are helping the PO realize their sprint-iterative goals
 * You facilitate scrums
+* Meet up with the PO as needed during the sprint to update them
 * You create tickets and mark them as `waiting-for-refinement` and bring them to the team to be estimated
+  * 
 
 ## Sprint Planning
 ### Pre-Sprint Planning Meeting
