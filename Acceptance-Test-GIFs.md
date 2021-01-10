@@ -25,4 +25,4 @@ Links to [AT-2.1](https://github.com/RGPosadas/Mull/issues/67).
 ## US-7.1: Multiple Registration Options
 Links to [AT-7.1.1](https://github.com/RGPosadas/Mull/issues/41) and [AT-7.1.2](https://github.com/RGPosadas/Mull/issues/142).
 <br/>
-<a href="https://drive.google.com/uc?export=view&id="><img src="https://drive.google.com/uc?export=view&id=" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+<a href="https://drive.google.com/uc?export=view&id=1KdURBAVQIOJtKvKbnX-13QbfKaIYdHmf"><img src="https://drive.google.com/uc?export=view&id=1KdURBAVQIOJtKvKbnX-13QbfKaIYdHmf" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
