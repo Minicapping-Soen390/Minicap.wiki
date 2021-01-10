@@ -1,6 +1,7 @@
 ## Scrums
-* Tuesdays and Thursdays at 6:30PM
-* Sundays at NOON
+* Sundays at NOON on Discord
+* Wednesdays at 8:30 on Teams
+* Friday on Slack as thread updates
 
 ## Scrum Master Responsibilities
 * You are responsible for the progress of the sprint backlog
