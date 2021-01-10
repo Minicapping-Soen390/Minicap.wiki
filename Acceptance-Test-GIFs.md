@@ -19,7 +19,10 @@ Links to [AT-1.8](https://github.com/RGPosadas/Mull/issues/51).
 
 ## US-2.1: Show Events as a List on Discover Page
 Links to [AT-2.1](https://github.com/RGPosadas/Mull/issues/67).
-
+<br/>
+<a href="https://drive.google.com/uc?export=view&id=1HF5PIWzacm7InBcn3xs_-uE7U1EdfrZ_"><img src="https://drive.google.com/uc?export=view&id=1HF5PIWzacm7InBcn3xs_-uE7U1EdfrZ_" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 ## US-7.1: Multiple Registration Options
 Links to [AT-7.1.1](https://github.com/RGPosadas/Mull/issues/41) and [AT-7.1.2](https://github.com/RGPosadas/Mull/issues/142).
+<br/>
+<a href="https://drive.google.com/uc?export=view&id="><img src="https://drive.google.com/uc?export=view&id=" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
