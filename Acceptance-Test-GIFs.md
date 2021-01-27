@@ -28,7 +28,7 @@ Links to [AT-2.1](https://github.com/RGPosadas/Mull/issues/67).
 ## US-2.8: Joining Events
 Links to [AT-2.8](https://github.com/RGPosadas/Mull/issues/68).
 <br/>
-<a href="https://drive.google.com/uc?export=view&id=1"><img src="https://drive.google.com/uc?export=view&id=" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+<a href="https://drive.google.com/uc?export=view&id=1j4I4VAIsO_oN4syQK5tkXb3a7U_fSN4j"><img src="https://drive.google.com/uc?export=view&id=1j4I4VAIsO_oN4syQK5tkXb3a7U_fSN4j" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 ## US-7.1: Multiple Registration Options
 Links to [AT-7.1.1](https://github.com/RGPosadas/Mull/issues/41) and [AT-7.1.2](https://github.com/RGPosadas/Mull/issues/142).
@@ -38,4 +38,4 @@ Links to [AT-7.1.1](https://github.com/RGPosadas/Mull/issues/41) and [AT-7.1.2](
 ## US-7.6: Login as a User
 Links to [AT-7.6](https://github.com/RGPosadas/Mull/issues/101).
 <br/>
-<a href="https://drive.google.com/uc?export=view&id="><img src="https://drive.google.com/uc?export=view&id=" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+<a href="https://drive.google.com/uc?export=view&id=1TdpwPS-GgPoGyWkTvW5ec9phtwf1Wpvx"><img src="https://drive.google.com/uc?export=view&id=1TdpwPS-GgPoGyWkTvW5ec9phtwf1Wpvx" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
