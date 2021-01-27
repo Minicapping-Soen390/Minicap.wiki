@@ -2,13 +2,12 @@
 
 The GIFs below show our project's Cypress E2E Tests. Since Müll is a Progressive Web Application (PWA), both tests are run in mobile and desktop view. Each GIF is also linked to the Acceptance Test (AT-#) issues to be signed by the PO.
 
-- [Acceptance Test GIFs](#acceptance-test-gifs)
-  * [US-1.1: Create Events](#us-11--create-events)
-  * [US-1.8: Review Event Creation](#us-18--review-event-creation)
-  * [US-2.1: Show Events as a List on Discover Page](#us-21--show-events-as-a-list-on-discover-page)
-  * [US-2.8: Joining Events](#us-28--joining-events)
-  * [US-7.1: Multiple Registration Options](#us-71--multiple-registration-options)
-  * [US-7.6: Login as a User](#us-76--login-as-a-user)
+* [US-1.1: Create Events](#us-11-create-events)
+* [US-1.8: Review Event Creation](#us-18-review-event-creation)
+* [US-2.1: Show Events as a List on Discover Page](#us-21-show-events-as-a-list-on-discover-page)
+* [US-2.8: Joining Events](#us-28-joining-events)
+* [US-7.1: Multiple Registration Options](#us-71-multiple-registration-options)
+* [US-7.6: Login as a User](#us-71-login-as-a-user)
 
 
 ## US-1.1: Create Events
