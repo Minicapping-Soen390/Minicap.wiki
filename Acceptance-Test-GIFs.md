@@ -7,7 +7,7 @@ The GIFs below show our project's Cypress E2E Tests. Since Müll is a Progressiv
 * [US-2.1: Show Events as a List on Discover Page](#us-21-show-events-as-a-list-on-discover-page)
 * [US-2.8: Joining Events](#us-28-joining-events)
 * [US-7.1: Multiple Registration Options](#us-71-multiple-registration-options)
-* [US-7.6: Login as a User](#us-71-login-as-a-user)
+* [US-7.6: Login as a User](#us-76-login-as-a-user)
 
 
 ## US-1.1: Create Events
