@@ -8,6 +8,7 @@ The GIFs below show our project's Cypress E2E Tests. Since Müll is a Progressiv
 * [US-2.8: Joining Events](#us-28-joining-events)
 * [US-7.1: Multiple Registration Options](#us-71-multiple-registration-options)
 * [US-7.6: Login as a User](#us-76-login-as-a-user)
+* [US-7.1 and US-7.6: OAuth Registration and Login](#us-71-and-us-76-oauth-registration-and-login)
 
 
 ## US-1.1: Create Events
@@ -30,12 +31,18 @@ Links to [AT-2.8](https://github.com/RGPosadas/Mull/issues/68).
 <br/>
 <a href="https://drive.google.com/uc?export=view&id=1j4I4VAIsO_oN4syQK5tkXb3a7U_fSN4j"><img src="https://drive.google.com/uc?export=view&id=1j4I4VAIsO_oN4syQK5tkXb3a7U_fSN4j" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
-## US-7.1: Multiple Registration Options
-Links to [AT-7.1.1](https://github.com/RGPosadas/Mull/issues/41) and [AT-7.1.2](https://github.com/RGPosadas/Mull/issues/142).
+## US-7.1: Multiple Registration Options (Local GIF)
+Links to [AT-7.1.1](https://github.com/RGPosadas/Mull/issues/41).
 <br/>
 <a href="https://drive.google.com/uc?export=view&id=1KdURBAVQIOJtKvKbnX-13QbfKaIYdHmf"><img src="https://drive.google.com/uc?export=view&id=1KdURBAVQIOJtKvKbnX-13QbfKaIYdHmf" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
-## US-7.6: Login as a User
-Links to [AT-7.6](https://github.com/RGPosadas/Mull/issues/101).
+## US-7.6: Login as a User (Local GIF)
+Links to [AT-7.6.1](https://github.com/RGPosadas/Mull/issues/101).
 <br/>
 <a href="https://drive.google.com/uc?export=view&id=1TdpwPS-GgPoGyWkTvW5ec9phtwf1Wpvx"><img src="https://drive.google.com/uc?export=view&id=1TdpwPS-GgPoGyWkTvW5ec9phtwf1Wpvx" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
+## US-7.1 and US-7.6: OAuth Registration and Login
+Links to [AT-7.1.2 and AT-7.6.2](https://github.com/RGPosadas/Mull/issues/142).
+<a href="https://drive.google.com/uc?export=view&id=1tToezuWbuG-dFuafGBSVIjL3KH-fWNxH"><img src="https://drive.google.com/uc?export=view&id=1tToezuWbuG-dFuafGBSVIjL3KH-fWNxH" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+<a href="https://drive.google.com/uc?export=view&id=1BHA2LVvPdXE6R32hmHCB_uLiNZSinnDV"><img src="https://drive.google.com/uc?export=view&id=1BHA2LVvPdXE6R32hmHCB_uLiNZSinnDV" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+<br/>
