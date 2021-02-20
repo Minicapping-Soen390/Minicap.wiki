@@ -8,7 +8,7 @@ The GIFs below show our project's Cypress E2E Tests. Since Müll is a Progressiv
 * [US-2.7: Event Preview](#us-27-event-preview)
 * [US-2.8: Joining Events](#us-28-joining-events)
 * [US-7.1: Multiple Registration Options](#us-71-multiple-registration-options)
-* [US-7.2: Müll Profile](#us-72-m-ll-profile)
+* [US-7.2: Müll Profile](#us-72-müll-profile)
 * [US-7.6: Login as a User](#us-76-login-as-a-user)
 * [US-7.1 and US-7.6: OAuth Registration and Login](#us-71-and-us-76-oauth-registration-and-login)
 
