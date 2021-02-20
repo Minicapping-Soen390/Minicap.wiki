@@ -27,7 +27,7 @@ Links to [AT-2.1](https://github.com/RGPosadas/Mull/issues/67).
 <br/>
 <a href="https://drive.google.com/uc?export=view&id=1HF5PIWzacm7InBcn3xs_-uE7U1EdfrZ_"><img src="https://drive.google.com/uc?export=view&id=1HF5PIWzacm7InBcn3xs_-uE7U1EdfrZ_" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
-## US-2.7: Event Previiew
+## US-2.7: Event Preview
 Links to [AT-2.7](https://github.com/RGPosadas/Mull/issues/100).
 <br/>
 <a href="https://drive.google.com/uc?export=view&id=1AZBijo5fuivi0Mkbs4YZMCVm1D_-Hefv"><img src="https://drive.google.com/uc?export=view&id=1AZBijo5fuivi0Mkbs4YZMCVm1D_-Hefv" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
