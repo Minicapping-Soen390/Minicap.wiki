@@ -7,6 +7,7 @@ The GIFs below show our project's Cypress E2E Tests. Since Müll is a Progressiv
 * [US-2.1: Show Events as a List on Discover Page](#us-21-show-events-as-a-list-on-discover-page)
 * [US-2.7: Event Preview](#us-27-event-preview)
 * [US-2.8: Joining Events](#us-28-joining-events)
+* [US-3.1: Announcements Page](#us-31-announcements-page)
 * [US-7.1: Multiple Registration Options](#us-71-multiple-registration-options)
 * [US-7.2: Müll Profile](#us-72-müll-profile)
 * [US-7.6: Login as a User](#us-76-login-as-a-user)
@@ -37,6 +38,16 @@ Links to [AT-2.7](https://github.com/RGPosadas/Mull/issues/100).
 Links to [AT-2.8](https://github.com/RGPosadas/Mull/issues/68).
 <br/>
 <a href="https://drive.google.com/uc?export=view&id=1j4I4VAIsO_oN4syQK5tkXb3a7U_fSN4j"><img src="https://drive.google.com/uc?export=view&id=1j4I4VAIsO_oN4syQK5tkXb3a7U_fSN4j" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
+## US-3.1: Announcements Page
+Links to [AT-3.1](https://github.com/rgposadas/mull/issues/192).
+<br/>
+<a href="https://drive.google.com/uc?export=view&id=17Jw6o8184sZgX4mIE_EcFyvi5IH41H7e"><img src="https://drive.google.com/uc?export=view&id=17Jw6o8184sZgX4mIE_EcFyvi5IH41H7e" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
+## US-3.2: Group Chat Page
+Links to [AT-3.2](https://github.com/RGPosadas/Mull/issues/193).
+<br/>
+<a href="https://drive.google.com/uc?export=view&id=1gDsNjeXmiLUAX65vxGhMCnXELZkayeVY"><img src="https://drive.google.com/uc?export=view&id=1gDsNjeXmiLUAX65vxGhMCnXELZkayeVY" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 ## US-7.1: Multiple Registration Options (Local GIF)
 Links to [AT-7.1.1](https://github.com/RGPosadas/Mull/issues/41).
