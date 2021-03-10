@@ -67,7 +67,7 @@ Links to [AT-7.6.1](https://github.com/RGPosadas/Mull/issues/101).
 
 ## US-7.1 and US-7.6: OAuth Registration and Login
 Links to [AT-7.1.2 and AT-7.6.2](https://github.com/RGPosadas/Mull/issues/142).
-<br/>
+<br/>Mobile view:<br/>
 <a href="https://drive.google.com/uc?export=view&id=1tToezuWbuG-dFuafGBSVIjL3KH-fWNxH"><img src="https://drive.google.com/uc?export=view&id=1tToezuWbuG-dFuafGBSVIjL3KH-fWNxH" style="width: 500px; max-width: 50%%; max-height: 50%" title="Click for the larger version." /></a>
-<br/>
+<br/>Desktop view:<br/>
 <a href="https://drive.google.com/uc?export=view&id=1BHA2LVvPdXE6R32hmHCB_uLiNZSinnDV"><img src="https://drive.google.com/uc?export=view&id=1BHA2LVvPdXE6R32hmHCB_uLiNZSinnDV" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
