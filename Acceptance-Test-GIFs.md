@@ -9,6 +9,7 @@ The GIFs below show our project's Cypress E2E Tests. Since Müll is a Progressiv
 * [US-2.8: Joining Events](#us-28-joining-events)
 * [US-3.1: Announcements Page](#us-31-announcements-page)
 * [US-3.2: Group Chat Page](#us-32-group-chat-page)
+* [US-5.1: Tool To Identify Types Of Waste](#us-Tool-To-Identify-Types-Of-Waste)
 * [US-7.1: Multiple Registration Options](#us-71-multiple-registration-options)
 * [US-7.2: Müll Profile](#us-72-müll-profile)
 * [US-7.6: Login as a User](#us-76-login-as-a-user)
@@ -50,6 +51,13 @@ Links to [AT-3.2](https://github.com/RGPosadas/Mull/issues/193).
 <br/>
 <a href="https://drive.google.com/uc?export=view&id=1gDsNjeXmiLUAX65vxGhMCnXELZkayeVY"><img src="https://drive.google.com/uc?export=view&id=1gDsNjeXmiLUAX65vxGhMCnXELZkayeVY" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
+## US-5.1: Tool To Identify Types Of Waste
+Links to [AT-5.1](https://github.com/RGPosadas/Mull/issues/40).
+<br/>Mobile view:<br/>
+<a href="https://drive.google.com/uc?export=view&id=1tToezuWbuG-dFuafGBSVIjL3KH-fWNxH"><img src="https://drive.google.com/uc?export=view&id=1tToezuWbuG-dFuafGBSVIjL3KH-fWNxH" style="width: 500px; max-width: 50%%; max-height: 50%" title="Click for the larger version." /></a>
+<br/>Desktop view:<br/><br/>
+<a href="https://drive.google.com/uc?export=view&id=1BHA2LVvPdXE6R32hmHCB_uLiNZSinnDV"><img src="https://drive.google.com/uc?export=view&id=1BHA2LVvPdXE6R32hmHCB_uLiNZSinnDV" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
 ## US-7.1: Multiple Registration Options (Local GIF)
 Links to [AT-7.1.1](https://github.com/RGPosadas/Mull/issues/41).
 <br/>
@@ -69,5 +77,5 @@ Links to [AT-7.6.1](https://github.com/RGPosadas/Mull/issues/101).
 Links to [AT-7.1.2 and AT-7.6.2](https://github.com/RGPosadas/Mull/issues/142).
 <br/>Mobile view:<br/>
 <a href="https://drive.google.com/uc?export=view&id=1tToezuWbuG-dFuafGBSVIjL3KH-fWNxH"><img src="https://drive.google.com/uc?export=view&id=1tToezuWbuG-dFuafGBSVIjL3KH-fWNxH" style="width: 500px; max-width: 50%%; max-height: 50%" title="Click for the larger version." /></a>
-<br/>Desktop view:<br/>
+<br/>Desktop view:<br/><br/>
 <a href="https://drive.google.com/uc?export=view&id=1BHA2LVvPdXE6R32hmHCB_uLiNZSinnDV"><img src="https://drive.google.com/uc?export=view&id=1BHA2LVvPdXE6R32hmHCB_uLiNZSinnDV" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
