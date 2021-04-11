@@ -13,6 +13,7 @@ The GIFs below show our project's Cypress E2E Tests. Since Müll is a Progressiv
 * [US-3.4: DMs Page](#us-34-dms-page)
 * [US-3.5: Photos In Posts](#us-35-photos-in-posts)
 * [US-5.1: Tool To Identify Types Of Waste](#us-51-Tool-To-Identify-Types-Of-Waste)
+* [US-5.2: Showing More Information About Identified Trash](#us-52-showing-more-information-about-identified-trash)
 * [US-7.1: Multiple Registration Options](#us-71-multiple-registration-options)
 * [US-7.2: Müll Profile](#us-72-müll-profile)
 * [US-7.3: User Portfolio](#us-73-user-portfolio)
@@ -75,6 +76,13 @@ Links to [AT-3.5](https://github.com/RGPosadas/Mull/issues/235).
 
 ## US-5.1: Tool To Identify Types Of Waste
 Links to [AT-5.1](https://github.com/RGPosadas/Mull/issues/40).
+<br/>Mobile view:<br/>
+<a href="https://drive.google.com/uc?export=view&id=1KSWszrqDfYk8NQ1VFhDd793KY4uSBPAy"><img src="https://drive.google.com/uc?export=view&id=1KSWszrqDfYk8NQ1VFhDd793KY4uSBPAy" style="width: 500px; max-width: 50%%; max-height: 50%" title="Click for the larger version." /></a>
+<br/>Desktop view:<br/><br/>
+<a href="https://drive.google.com/uc?export=view&id=1DNCb7XuZMYWR9daDNnuF2XhGUhIVTK8q"><img src="https://drive.google.com/uc?export=view&id=1DNCb7XuZMYWR9daDNnuF2XhGUhIVTK8q" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
+## US-5.2: Showing More Information About Identified Trash
+Links to [AT-5.2](https://github.com/RGPosadas/Mull/issues/288).
 <br/>Mobile view:<br/>
 <a href="https://drive.google.com/uc?export=view&id=1KSWszrqDfYk8NQ1VFhDd793KY4uSBPAy"><img src="https://drive.google.com/uc?export=view&id=1KSWszrqDfYk8NQ1VFhDd793KY4uSBPAy" style="width: 500px; max-width: 50%%; max-height: 50%" title="Click for the larger version." /></a>
 <br/>Desktop view:<br/><br/>
