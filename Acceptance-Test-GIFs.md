@@ -16,6 +16,7 @@ The GIFs below show our project's Cypress E2E Tests. Since Müll is a Progressiv
 * [US-7.1: Multiple Registration Options](#us-71-multiple-registration-options)
 * [US-7.2: Müll Profile](#us-72-müll-profile)
 * [US-7.3: User Portfolio](#us-73-user-portfolio)
+* [US-7.4: View Other User Portfolios](#us-74-view-other-user-profiles)
 * [US-7.6: Login as a User](#us-76-login-as-a-user)
 * [US-7.1 and US-7.6: OAuth Registration and Login](#us-71-and-us-76-oauth-registration-and-login)
 
@@ -91,6 +92,11 @@ Links to [AT-7.2](https://github.com/RGPosadas/Mull/issues/221).
 Links to [AT-7.3](https://github.com/RGPosadas/Mull/issues/268).
 <br/>
 <a href="https://drive.google.com/uc?export=view&id=1C1h8D8qvEX9PcYRZ3HnogmzAVoSWBmYB"><img src="https://drive.google.com/uc?export=view&id=1C1h8D8qvEX9PcYRZ3HnogmzAVoSWBmYB" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
+## US-7.4: View Other User Profiles
+Links to [AT-7.4](https://github.com/RGPosadas/Mull/issues/271).
+<br/>
+<a href="https://drive.google.com/uc?export=view&id=1wEV3cLtT3Zk4YmycQYD6JOnH1w4QmHO2"><img src="https://drive.google.com/uc?export=view&id=1wEV3cLtT3Zk4YmycQYD6JOnH1w4QmHO2" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 ## US-7.6: Login as a User (Local GIF)
 Links to [AT-7.6.1](https://github.com/RGPosadas/Mull/issues/101).
