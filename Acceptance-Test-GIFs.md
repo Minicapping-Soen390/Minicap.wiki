@@ -19,6 +19,8 @@ The GIFs below show our project's Cypress E2E Tests. Since Müll is a Progressiv
 * [US-7.4: View Other User Portfolios](#us-74-view-other-user-profiles)
 * [US-7.6: Login as a User](#us-76-login-as-a-user)
 * [US-7.1 and US-7.6: OAuth Registration and Login](#us-71-and-us-76-oauth-registration-and-login)
+* [US-8.1: Add Friends](#us-81-add-friends)
+* [US-8.5: Friends List](#us-85-friends-list)
 
 
 ## US-1.1: Create Events
@@ -109,3 +111,13 @@ Links to [AT-7.1.2 and AT-7.6.2](https://github.com/RGPosadas/Mull/issues/142).
 <a href="https://drive.google.com/uc?export=view&id=1tToezuWbuG-dFuafGBSVIjL3KH-fWNxH"><img src="https://drive.google.com/uc?export=view&id=1tToezuWbuG-dFuafGBSVIjL3KH-fWNxH" style="width: 500px; max-width: 50%%; max-height: 50%" title="Click for the larger version." /></a>
 <br/>Desktop view:<br/><br/>
 <a href="https://drive.google.com/uc?export=view&id=1BHA2LVvPdXE6R32hmHCB_uLiNZSinnDV"><img src="https://drive.google.com/uc?export=view&id=1BHA2LVvPdXE6R32hmHCB_uLiNZSinnDV" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
+## US-8.1: Add Friends
+Links to [AT-8.1](https://github.com/RGPosadas/Mull/issues/274).
+<br/>
+<a href="https://drive.google.com/uc?export=view&id=1HIZsCnBBM2iaV4x2DLPN8WcGp18rd1FQ"><img src="https://drive.google.com/uc?export=view&id=1HIZsCnBBM2iaV4x2DLPN8WcGp18rd1FQ" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
+## US-8.5: Friends List
+Links to [AT-1.6](https://github.com/RGPosadas/Mull/issues/256).
+<br/>
+<a href="https://drive.google.com/uc?export=view&id=1KWzhNpC6fFgMQaXW5b8X0UHq9WDG0j7E"><img src="https://drive.google.com/uc?export=view&id=1KWzhNpC6fFgMQaXW5b8X0UHq9WDG0j7E" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
