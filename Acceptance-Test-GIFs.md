@@ -84,9 +84,9 @@ Links to [AT-5.1](https://github.com/RGPosadas/Mull/issues/40).
 ## US-5.2: Showing More Information About Identified Trash
 Links to [AT-5.2](https://github.com/RGPosadas/Mull/issues/288).
 <br/>Mobile view:<br/>
-<a href="https://drive.google.com/uc?export=view&id=1KSWszrqDfYk8NQ1VFhDd793KY4uSBPAy"><img src="https://drive.google.com/uc?export=view&id=1KSWszrqDfYk8NQ1VFhDd793KY4uSBPAy" style="width: 500px; max-width: 50%%; max-height: 50%" title="Click for the larger version." /></a>
+<a href="https://drive.google.com/uc?export=view&id=1NQuDc1HEbc7JsaBp5CgN65BF_3s8Qr0a"><img src="https://drive.google.com/uc?export=view&id=1NQuDc1HEbc7JsaBp5CgN65BF_3s8Qr0a" style="width: 500px; max-width: 50%%; max-height: 50%" title="Click for the larger version." /></a>
 <br/>Desktop view:<br/><br/>
-<a href="https://drive.google.com/uc?export=view&id=1DNCb7XuZMYWR9daDNnuF2XhGUhIVTK8q"><img src="https://drive.google.com/uc?export=view&id=1DNCb7XuZMYWR9daDNnuF2XhGUhIVTK8q" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+<a href="https://drive.google.com/uc?export=view&id=1ekNhGPWbAHdyH8b6A6BxU56FWTGOA53i"><img src="https://drive.google.com/uc?export=view&id=1ekNhGPWbAHdyH8b6A6BxU56FWTGOA53i" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 ## US-7.1: Multiple Registration Options (Local GIF)
 Links to [AT-7.1.1](https://github.com/RGPosadas/Mull/issues/41).
