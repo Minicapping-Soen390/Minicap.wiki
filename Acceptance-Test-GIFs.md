@@ -118,6 +118,6 @@ Links to [AT-8.1](https://github.com/RGPosadas/Mull/issues/274).
 <a href="https://drive.google.com/uc?export=view&id=1HIZsCnBBM2iaV4x2DLPN8WcGp18rd1FQ"><img src="https://drive.google.com/uc?export=view&id=1HIZsCnBBM2iaV4x2DLPN8WcGp18rd1FQ" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 ## US-8.5: Friends List
-Links to [AT-1.6](https://github.com/RGPosadas/Mull/issues/256).
+Links to [AT-8.5](https://github.com/RGPosadas/Mull/issues/280).
 <br/>
 <a href="https://drive.google.com/uc?export=view&id=1KWzhNpC6fFgMQaXW5b8X0UHq9WDG0j7E"><img src="https://drive.google.com/uc?export=view&id=1KWzhNpC6fFgMQaXW5b8X0UHq9WDG0j7E" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
