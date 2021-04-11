@@ -82,15 +82,15 @@ Links to [AT-7.1.1](https://github.com/RGPosadas/Mull/issues/41).
 <br/>
 <a href="https://drive.google.com/uc?export=view&id=1KdURBAVQIOJtKvKbnX-13QbfKaIYdHmf"><img src="https://drive.google.com/uc?export=view&id=1KdURBAVQIOJtKvKbnX-13QbfKaIYdHmf" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
-## US-7.3: User Portfolio
-Links to [AT-7.3](https://github.com/RGPosadas/Mull/issues/268).
-<br/>
-<a href="https://drive.google.com/uc?export=view&id=1C1h8D8qvEX9PcYRZ3HnogmzAVoSWBmYB"><img src="https://drive.google.com/uc?export=view&id=1C1h8D8qvEX9PcYRZ3HnogmzAVoSWBmYB" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
-
 ## US-7.2: Müll Profile
 Links to [AT-7.2](https://github.com/RGPosadas/Mull/issues/221).
 <br/>
 <a href="https://drive.google.com/uc?export=view&id=1NdaNvdkY9L8oBduVL_52q4_i1UW77Eud"><img src="https://drive.google.com/uc?export=view&id=1NdaNvdkY9L8oBduVL_52q4_i1UW77Eud" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
+## US-7.3: User Portfolio
+Links to [AT-7.3](https://github.com/RGPosadas/Mull/issues/268).
+<br/>
+<a href="https://drive.google.com/uc?export=view&id=1C1h8D8qvEX9PcYRZ3HnogmzAVoSWBmYB"><img src="https://drive.google.com/uc?export=view&id=1C1h8D8qvEX9PcYRZ3HnogmzAVoSWBmYB" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 ## US-7.6: Login as a User (Local GIF)
 Links to [AT-7.6.1](https://github.com/RGPosadas/Mull/issues/101).
