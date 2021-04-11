@@ -15,6 +15,7 @@ The GIFs below show our project's Cypress E2E Tests. Since Müll is a Progressiv
 * [US-5.1: Tool To Identify Types Of Waste](#us-51-Tool-To-Identify-Types-Of-Waste)
 * [US-7.1: Multiple Registration Options](#us-71-multiple-registration-options)
 * [US-7.2: Müll Profile](#us-72-müll-profile)
+* [US-7.3: User Portfolio](#us-73-user-portfolio)
 * [US-7.6: Login as a User](#us-76-login-as-a-user)
 * [US-7.1 and US-7.6: OAuth Registration and Login](#us-71-and-us-76-oauth-registration-and-login)
 
@@ -80,6 +81,11 @@ Links to [AT-5.1](https://github.com/RGPosadas/Mull/issues/40).
 Links to [AT-7.1.1](https://github.com/RGPosadas/Mull/issues/41).
 <br/>
 <a href="https://drive.google.com/uc?export=view&id=1KdURBAVQIOJtKvKbnX-13QbfKaIYdHmf"><img src="https://drive.google.com/uc?export=view&id=1KdURBAVQIOJtKvKbnX-13QbfKaIYdHmf" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
+## US-7.3: User Portfolio
+Links to [AT-7.3](https://github.com/RGPosadas/Mull/issues/268).
+<br/>
+<a href="https://drive.google.com/uc?export=view&id=1C1h8D8qvEX9PcYRZ3HnogmzAVoSWBmYB"><img src="https://drive.google.com/uc?export=view&id=1C1h8D8qvEX9PcYRZ3HnogmzAVoSWBmYB" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 ## US-7.2: Müll Profile
 Links to [AT-7.2](https://github.com/RGPosadas/Mull/issues/221).
