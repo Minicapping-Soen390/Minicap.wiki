@@ -10,6 +10,7 @@ The GIFs below show our project's Cypress E2E Tests. Since Müll is a Progressiv
 * [US-2.8: Joining Events](#us-28-joining-events)
 * [US-3.1: Announcements Page](#us-31-announcements-page)
 * [US-3.2: Group Chat Page](#us-32-group-chat-page)
+* [US-3.4: DMs Page](#us-34-dms-page)
 * [US-5.1: Tool To Identify Types Of Waste](#us-51-Tool-To-Identify-Types-Of-Waste)
 * [US-7.1: Multiple Registration Options](#us-71-multiple-registration-options)
 * [US-7.2: Müll Profile](#us-72-müll-profile)
@@ -56,6 +57,11 @@ Links to [AT-3.1](https://github.com/rgposadas/mull/issues/192).
 Links to [AT-3.2](https://github.com/RGPosadas/Mull/issues/193).
 <br/>
 <a href="https://drive.google.com/uc?export=view&id=1gDsNjeXmiLUAX65vxGhMCnXELZkayeVY"><img src="https://drive.google.com/uc?export=view&id=1gDsNjeXmiLUAX65vxGhMCnXELZkayeVY" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
+## US-3.4: DMs Page
+Links to [AT-3.4](https://github.com/RGPosadas/Mull/issues/234).
+<br/>
+<a href="https://drive.google.com/uc?export=view&id=16qCp29U8OzIYe9B4wqARQvixpcdmLVVy"><img src="https://drive.google.com/uc?export=view&id=16qCp29U8OzIYe9B4wqARQvixpcdmLVVy" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 ## US-5.1: Tool To Identify Types Of Waste
 Links to [AT-5.1](https://github.com/RGPosadas/Mull/issues/40).
