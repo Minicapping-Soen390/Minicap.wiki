@@ -1,3 +1,6 @@
+# Are you from Dr. Tsantalis's SOEN390/SOEN490 class?
+If so, I suggest you check out our [capstone repo](https://github.com/RGPosadas/Mull/wiki/Acceptance-Test-GIFs) for our improved processes and workflows!
+
 # Acceptance Test GIFs
 
 Since our acceptance tests can only run on iOS, we made GIFs for those who cannot run them. Each GIF is also linked to the Acceptance Test (AT-#) issues to be signed by the PO.
