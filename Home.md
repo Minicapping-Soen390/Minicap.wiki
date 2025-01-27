@@ -1,2 +1,3 @@
 # Welcome to team MiniCappin's SOEN390 wiki!
-We try our best to adhere to the set of rules and guidelines that we've come up as a team in order to have an efficient workflow. Feel free to check them out on the sidebar! 
+
+This wiki contains our practices and attempts at process improvement along with changelogs. Also contains meeting notes and all relevant resources. what it doesn'tt have are the sprint and release reporst, thats submitted to slack and present in the sprint reports folder 
