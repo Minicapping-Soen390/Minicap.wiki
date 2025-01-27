@@ -4,7 +4,9 @@ This wiki contains our practices and attempts at process improvement along with 
 
 ## Directory
 
-* [Meeting Notes Home](./meeting-notes)
-  * [Meeting Notes Release 1](./meeting-note/release-1)
-
-*[QA Home](./QA)
+* QA Team
+  * [Acceptance Test Gifs](./QA/Acceptance-Test-GIFs.md)
+* UI-UX Team
+  * [Personas](./UI-UX/Personas.md)
+  * Wireframes
+    * [Release 1](./UI-UX/Wireframe-release-1.md)
