@@ -9,11 +9,13 @@
     * [Persona 5: Elena, The Stressed Student](#persona-5-elena-the-stressed-student)
 * [Wireframes](#wireframes)
     * [Feature 1](#feature-1)
+        * [US Static Prototypes](#static-prototypes)
         * [US 1.1 Prototype](#us-11-prototype)
         * [US 1.2 Prototype](#us-12-prototype)
         * [US 1.3 Prototype](#us-13-prototype)
         * [US 1.4 Prototype](#us-14-prototype)
         * [US 1.5 Prototype](#us-15-prototype)
+
 
 ---
 
@@ -187,6 +189,12 @@
 ## Wireframes <a name="wireframes"></a>
 
 ### Feature 1 <a name="feature-1"></a>
+
+#### Static Prototypes <a name="static-prototypes"></a>
+![Screen 1 - Home View  v1](https://github.com/user-attachments/assets/64be93c4-d0ae-4dae-bc63-97087bb1be29)
+
+![Screen 2 - Map View  v1](https://github.com/user-attachments/assets/5c2e05dd-e3c8-4773-84e1-4d91ef0d3ee4)
+
 
 #### US 1.1 Prototype <a name="us-11-prototype"></a>
 
