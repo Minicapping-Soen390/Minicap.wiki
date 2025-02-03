@@ -57,7 +57,9 @@ class Event {
 class Course extends Event {
 ' Course ISA Event
   - courseCode: String
+  - prerequisites: List<Course>
   + getCourseCode(): String
+  + getPrerequisites(): List<Course>
 
 ' Inherits attributes and methods from Event
 }
@@ -193,13 +195,12 @@ class POI {
 class Weather {
   - city: String
 ' City name
-  - date: LocalDate
-' Date for the forecast
-  - weatherType: String
-' e.g., "daily", "hourly"
+  - date: LocalDate  ' Primary key in ERD
+  - weatherType: String  ' daily/hourly
   - temperature: Float
   - precipitation: Float
   - condition: String
+  - data: String  ' JSON data as per ERD
   + getWeatherForecast(city: String, date: LocalDate): Weather
 ' Static factory or service method
 }
