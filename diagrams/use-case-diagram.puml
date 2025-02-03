@@ -1,0 +1,91 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+' Actors
+actor "Guest" as guest
+actor "User" as user
+actor "Administrator" as admin
+
+' Main package
+rectangle "Campus Guide System" {
+
+  rectangle "Guest Features" {
+    usecase "login" as login
+    usecase "register" as register
+  }
+
+  rectangle "Registered User Features" {
+    usecase "viewTasks" as viewTasks
+    usecase "manageProfile" as manageProfile
+    usecase "managePlanner" as managePlanner
+    usecase "manageCalendar" as manageCalendar
+    ' Sub use cases
+    usecase "viewClassSchedule" as viewClassSchedule
+    usecase "createTasks" as createTasks
+    usecase "importExternalCalendar" as importExternalCalendar
+    usecase "getOptimizedNavigation" as getOptimizedNavigation
+  }
+
+  rectangle "All Users" {
+    usecase "getNavigation" as getNavigation
+    usecase "viewCampusMap" as viewCampusMap
+    usecase "viewFloorplan" as viewFloorplan
+    usecase "checkWeather" as checkWeather
+    usecase "viewBuildingDetails" as viewBuildingDetails
+    usecase "searchPOIs" as searchPOIs
+
+    ' Navigation sub use cases
+    usecase "findIndoorRoute" as findIndoorRoute
+    usecase "findOutdoorRoute" as findOutdoorRoute
+    usecase "findAccessibleRoute" as findAccessibleRoute
+  }
+
+  rectangle "Admin Features" {
+    usecase "manageBuildingInfo" as manageBuildingInfo
+    usecase "updatePOIData" as updatePOIData
+    usecase "manageSystem" as manageSystem
+    usecase "manageUserData" as manageUserData
+  }
+}
+
+' Guest connections
+guest --> login
+guest --> register
+guest --> getNavigation
+guest --> viewCampusMap
+
+' User connections (inherits guest access plus more)
+user --> getOptimizedNavigation
+user --> manageProfile
+user --> viewCampusMap
+
+' Admin connections (full system access)
+admin --> manageBuildingInfo
+admin --> updatePOIData
+admin --> manageSystem
+admin --> manageUserData
+
+' Include relationships
+manageProfile ..> managePlanner : include
+manageProfile ..> manageCalendar : include
+managePlanner ..> createTasks : include
+managePlanner ..> viewTasks : include
+managePlanner ..> getOptimizedNavigation : include
+manageCalendar ..> viewClassSchedule : include
+manageCalendar ..> importExternalCalendar : include
+
+viewCampusMap ..> searchPOIs : include
+viewCampusMap ..> checkWeather : include
+viewCampusMap ..> viewBuildingDetails : include
+viewCampusMap ..> viewFloorplan : include
+
+getOptimizedNavigation ..> getNavigation : extends
+getOptimizedNavigation ..> viewTasks : include
+
+' Extend relationships
+findIndoorRoute ..> getNavigation : extends
+findOutdoorRoute ..> getNavigation : extends
+findAccessibleRoute ..> getNavigation : extends
+
+@enduml

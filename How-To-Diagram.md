@@ -1,13 +1,18 @@
 # Guide to System Diagrams
 
+# Guide to System Diagrams
+
 ## Overview
 
-System diagrams are maintained in PlantUML format directly in the System-Diagrams.md file. To update a diagram:
-
-1. Locate the diagram section in System-Diagrams.md
-2. Edit the PlantUML code between the ```plantuml tags
-3. Commit your changes
-4. The PlantUML code will automatically render when viewed
+System diagrams are now maintained externally as separate .puml files under the "plantuml/src" folder.
+A new processing system is in place:
+1. Edit the individual .puml files (e.g., plantuml/src/use-case-diagram.puml).
+2. Run the script:
+   ```bash
+   ./generate-diagrams.sh
+   ```
+   This will generate the corresponding PNG images in plantuml/img/.
+3. The markdown files (e.g., System-Diagrams.md) reference these generated images using the path plantuml/img/{diagram-name}.png.
 
 ## Design Philosophy
 
