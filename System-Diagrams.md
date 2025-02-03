@@ -21,6 +21,7 @@ rectangle "Guest Features" {
 }
 
 rectangle "Registered User Features" {
+      usecase "viewTasks" as viewTasks
   usecase "manageProfile" as manageProfile
   usecase "managePlanner" as managePlanner
   usecase "manageCalendar" as manageCalendar
@@ -28,24 +29,21 @@ rectangle "Registered User Features" {
       usecase "viewClassSchedule" as viewClassSchedule
   usecase "createTasks" as createTasks
   usecase "importExternalCalendar" as importExternalCalendar
-
+  usecase "getOptimizedNavigation" as getOptimizedNavigation
 }
 
 rectangle "All Users"{
-
   usecase "getNavigation" as getNavigation
-    usecase "checkWeather" as checkWeather
-
-  usecase "getOptimizedNavigation" as getOptimizedNavigation
-  usecase "viewTasks" as viewTasks
-
-  ' Sub use cases
   usecase "viewCampusMap" as viewCampusMap
+  usecase "viewFloorplan" as viewFloorplan
+  usecase "checkWeather" as checkWeather
+  usecase "viewBuildingDetails" as viewBuildingDetails
+  usecase "searchPOIs" as searchPOIs
+  
+  ' Navigation sub use cases
   usecase "findIndoorRoute" as findIndoorRoute
   usecase "findOutdoorRoute" as findOutdoorRoute
   usecase "findAccessibleRoute" as findAccessibleRoute
-  usecase "viewBuildingDetails" as viewBuildingDetails
-  usecase "searchPOIs" as searchPOIs
 }
 
   rectangle "Admin Features" {
@@ -60,38 +58,40 @@ rectangle "All Users"{
 guest --> login
 guest --> register
 guest --> getNavigation
+guest --> viewCampusMap
 
 ' User connections (inherits guest access plus more)
-user --> managePlanner
-user --> manageCalendar
 user --> getOptimizedNavigation
 user --> manageProfile
+user --> viewCampusMap
 
 ' Admin connections (full system access)
 admin --> manageBuildingInfo
 admin --> updatePOIData
 admin --> manageSystem
 admin --> manageUserData
-admin --> manageProfile
 
 ' Include relationships
+manageProfile ..> managePlanner : include
+manageProfile ..> manageCalendar : include
 managePlanner ..> createTasks : include
+managePlanner ..> viewTasks : include
 managePlanner ..> getOptimizedNavigation : include
 manageCalendar ..> viewClassSchedule : include
 manageCalendar ..> importExternalCalendar : include
-getNavigation ..> viewCampusMap : include
-getNavigation ..> searchPOIs : include
-getNavigation ..> checkWeather : include
+
+viewCampusMap ..> searchPOIs : include
+viewCampusMap ..> checkWeather : include
+viewCampusMap ..> viewBuildingDetails : include
+viewCampusMap ..> viewFloorplan : include
 
 getOptimizedNavigation ..> getNavigation : extends
 getOptimizedNavigation ..> viewTasks : include
 
 ' Extend relationships
-findIndoorRoute ..> getOptimizedNavigation : extends
-findOutdoorRoute ..> getOptimizedNavigation : extends
-findAccessibleRoute ..> findIndoorRoute : extends
-findAccessibleRoute ..> findOutdoorRoute : extends
-viewBuildingDetails ..> viewCampusMap : extends
+findIndoorRoute ..> getNavigation : extends
+findOutdoorRoute ..> getNavigation : extends
+findAccessibleRoute ..> getNavigation : extends
 
 @enduml
 ```
