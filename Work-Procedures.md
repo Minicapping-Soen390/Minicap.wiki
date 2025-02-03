@@ -44,6 +44,25 @@ Roles are assigned per release. Discuss role changes with Scrum Masters.
 * **Backend Developer (2):** API development/maintenance,data model, data persistence
 * **QA Team (2)**: Unit tests, system tests (TDD) and code quality reports
 
+## Story Points and Task Assignment
+
+### Story Point System
+
+* 1 Story Point = ~1 day of work (relative to student workload)
+* Points reflect complexity and time needed
+* Most stories should be 3 points or less (completable within one sprint)
+* Scrum Masters discuss point estimates with developers
+* If a story is > 3 points, break it down into smaller stories
+
+### Task Assignment Process
+
+* Scrum Masters create and assign tasks in `Sprint Backlog`
+* Scrum Masters discuss with developers to:
+  * Verify point estimates are accurate
+  * Ensure developer has capacity
+  * Adjust points if needed based on developer feedback
+* Once assigned, Scrum Master moves task to `In Progress` and creates GitHub branch
+
 ## General Procedures
 
 ![Relevant Zenhub Pipelines For General Devs](image/1737907587354.png)
@@ -51,8 +70,8 @@ Pipelines relevant for general devs
 
 ### **Working with Sprint Backlog (Zenhub):**
 
-* Scrum Masters populate `Sprint Backlog`.
-* Assign task to yourself, move to `In Progress`, create GitHub branch.
+* Scrum Masters populate and assign tasks in `Sprint Backlog`
+* Once assigned, move to `In Progress` and create GitHub branch
 * **Pull Requests & Code Reviews:**
   * Anyone can open a Pull Request (PR) for completed tasks.
   * Move task to `Ready for Review/QA` in Zenhub when PR is opened.
@@ -105,4 +124,5 @@ To ensure clarity and consistency across all tasks, use the following naming con
 
 ## Changelog
 
+* **2025-02-02 Story Point Update:** Team member Minh met with a professional Scrum Master who shared industry practices. **Changes:** Story points now explicitly defined (1 point = ~1 day of student work), Scrum Masters discuss point estimates with developers to verify capacity and adjust if needed.
 * **2025-01-25 Initial Doc:** After Sprint 1 review. Issues: Tasks were too big, weekly meetings insufficient to catch mistakes early. **Changes:** Tasks sized for 1-2 people, 3-day target; bi-weekly PR closing for better sprint visibility.
