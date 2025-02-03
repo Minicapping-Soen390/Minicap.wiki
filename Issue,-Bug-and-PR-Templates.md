@@ -1,19 +1,22 @@
 # Templates
+
 - [User Story Template](#user-story-template)
 - [Bug Template](#bug-template)
 - [PR Review Template](#pr-review-template)
 
 ### User Story Template
+
 ```markdown
 As a <stakeholder>, I want to <feature> so that <value>.
 
 ACCEPTANCE CRITERIA:
-* Specific criteria for user story
-* Must follow [DoD](https://github.com/RGPosadas/WayFinder/wiki/Definition-of-Done)
+[ ] Specific criteria for user story
+* Must follow Code Standards
 * Must match [Mockup](link)
 ```
 
 ### Bug Template
+
 ```markdown
 ### Bug Description
 
@@ -30,9 +33,11 @@ ACCEPTANCE CRITERIA:
 
 ### Additional Details/Screenshots
 ```
+
 Unsure about which strategy to use? Check out [Bug Strategies](https://medium.com/agilelab/strategies-for-dealing-with-bugs-during-sprint-b30f29d8659d)
 
 ### PR Review Template
+
 ```markdown
 ### DoD
 - [ ] Documentation present for every component and function

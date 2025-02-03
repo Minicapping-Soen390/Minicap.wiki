@@ -1,4 +1,4 @@
-# Team Work Procedures (Updated - 2025-01-26)
+# Team Work Procedures (Updated - 2025-02-02)
 
 ## Introduction
 
@@ -50,7 +50,7 @@ Roles are assigned per release. Discuss role changes with Scrum Masters.
 
 * 1 Story Point = ~1 day of work (relative to student workload)
 * Points reflect complexity and time needed
-* Most stories should be 3 points or less (completable within one sprint)
+* Most stories should be 3 points or less (completable within one biweekly)
 * Scrum Masters discuss point estimates with developers
 * If a story is > 3 points, break it down into smaller stories
 
@@ -107,5 +107,5 @@ Pipelines relevant for general devs
 
 ## Changelog
 
-* **2025-02-02 Story Point Update:** Team member Minh met with a professional Scrum Master who shared industry practices. **Changes:** Story points now explicitly defined (1 point = ~1 day of student work), Scrum Masters discuss point estimates with developers to verify capacity and adjust if needed.
+* **2025-02-02 Story Point Update:** Team member met with a professional Scrum Master who shared industry practices. **Changes:** Story points now explicitly defined (1 point = ~1 day of student work), Scrum Masters discuss point estimates with developers to verify capacity and adjust if needed.
 * **2025-01-25 Initial Doc:** After Sprint 1 review. Issues: Tasks were too big, weekly meetings insufficient to catch mistakes early. **Changes:** Tasks sized for 1-2 people, 3-day target; bi-weekly PR closing for better sprint visibility.
