@@ -68,29 +68,24 @@ Roles are assigned per release. Discuss role changes with Scrum Masters.
 ![Relevant Zenhub Pipelines For General Devs](image/1737907587354.png)
 Pipelines relevant for general devs
 
-### **Working with Sprint Backlog (Zenhub):**
+### Working with Sprint Backlog (Zenhub)
 
 * Scrum Masters populate and assign tasks in `Sprint Backlog`
 * Once assigned, move to `In Progress` and create GitHub branch
-* **Pull Requests & Code Reviews:**
-  * Anyone can open a Pull Request (PR) for completed tasks.
-  * Move task to `Ready for Review/QA` in Zenhub when PR is opened.
-  * *Formal code reviews are primarily conducted collaboratively by the Panel of Peers during bi-weekly meetings.*  However, *anyone* in the team is welcome and encouraged to add code reviews to any PR at any time to contribute their expertise and improve code quality.
-* **Scrum Master - Project Manager Meetings:** Weekly updates and feedback.
-* **Subteam Meetings:**  Team Lead scheduled as needed. Tasks sized for ~3 days for sprint momentum.
+* Move task to `Ready for Review/QA` when PR is opened
+* *Formal code reviews are primarily conducted collaboratively by the Panel of Peers during bi-weekly meetings*
+* Anyone in the team is welcome to add code reviews to any PR
 
-### **Bi-weekly Meetings (Panel Review & PR Management):**
+### Meetings
 
-* **Purpose:** Team Leads present tasks ready for Pull Requests (PRs) to the *Panel of Peers* (Team Leads and Scrum Masters) for collaborative review and merging.
-* **Agenda:**
-  * Team Leads present completed tasks and associated PRs.
-  * Panel discusses each task/PR, focusing on code quality and alignment with sprint goals.
-  * Panel members conduct code reviews *during the meeting* to ensure consistent standards and share knowledge.
-  * Panel merges approved PRs or provides feedback and keeps PR open for revisions.
-* **Panel Definition:** The *Panel of Peers* consists of Team Leads and Scrum Masters, fostering shared responsibility for code quality.
-* **Attendance:** Open to all team members, but Team Leads *must* attend to present their team's tasks and participate in the peer review Panel. Anyone needing to present a task to the Panel should also attend.
-* **Outcome:** Progress review, PR merging, issue resolution, and sprint alignment. Approximates sprint burndown management.
-* **PR Closing:** PRs can only be merged and closed during these sessions by panelists.
+* **Scrum Master - Project Manager Meetings:** Weekly updates and feedback
+* **Subteam Meetings:** Team Lead scheduled as needed. Tasks sized for ~3 days for sprint momentum
+* **Bi-weekly Meetings (Panel Review & PR Management):**
+  * **Purpose:** Team Leads present tasks ready for Pull Requests (PRs) to the *Panel of Peers* for collaborative review and merging
+  * **Panel Definition:** Team Leads and Scrum Masters, fostering shared responsibility for code quality
+  * **Attendance:** Open to all team members, but Team Leads *must* attend to present their team's tasks and participate in the peer review Panel
+  * **Outcome:** Progress review, PR merging, issue resolution, and sprint alignment
+  * **PR Closing:** PRs can only be merged and closed during these sessions by panelists
 
 ## Design Phase Procedures
 
@@ -103,24 +98,12 @@ Pipelines relevant for general devs
 * **Pair Programming (Recommended):** Tasks sized for pairs (ideally with a Team Lead or Scrum Master in each pair). Team leads must present at the biweekly, so if there's no team lead in the sub unit, you must come to the biweekly.
 * **Unit Testing - "Implement then Test, Immediately":** After implementing, *immediately* write unit tests (Jest). Create "Write Unit Tests" sub-task in Zenhub for tracking.
 
-Got it.  Here's the updated section with the changes you requested:
-
 ## Scrum Master Guidelines
 
 * **Design Phase Task Size:** Solvable by one person to minimize dependencies and ensure fast design phase in Sprint 1.
 * **Development Phase Task Size:** For teams of two, completable within Sprint 1 & early Sprint 2.
 * **Unit Testing Sub-tasks:** Add "Write Unit Tests" sub-tasks to track unit testing. Once PR is done
 * **Scrum Masters will ensure task dependencies and parent/child issue relationships are properly defined and managed.**
-
-**Task Naming Conventions:**
-
-To ensure clarity and consistency across all tasks, use the following naming conventions incorporating your task types and numbering system `{featureNumber}.{userStory}.{taskNumber}`:
-
-* **User Story (US):** `[US] {featureNumber}.{userStory} - {Concise User Story Title or Description}`
-* **Testing (Test):** `[Test] {featureNumber}.{userStory}.{taskNumber} - {Specific Test Type} - {Task Name}`
-* **Concrete Programming Task (Task):** `[Task] {featureNumber}.{userStory}.{taskNumber} - {Action Verb} - {Component or Feature}`
-* **Bug (Bug):** `[Bug] {BugNumber} - {Concise Bug Description}`
-* **Documentation (Doc):** `[Doc] - {Documentation Type} - {What is being documented}`
 
 ## Changelog
 
