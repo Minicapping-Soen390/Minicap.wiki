@@ -46,6 +46,8 @@ A new processing system is in place:
 
 #### Class Notation
 
+![Basic Elements](plantuml/img/basic-elements.png)
+
 ```plantuml
 @startuml
 abstract        abstract
@@ -70,6 +72,8 @@ struct          struct
 
 #### Relationships
 
+![Relationships](plantuml/img/relationships.png)
+
 | Type           | Symbol | Purpose                                       |
 |----------------|--------|-----------------------------------------------|
 | Extension      | <\|--  | Specialization of a class in hierarchy        |
@@ -83,6 +87,8 @@ Replace -- with .. for dotted lines.
 
 #### Examples
 
+![Relationships Example](plantuml/img/relationships.png)
+
 ```plantuml
 @startuml
 Class01 <|-- Class02    
@@ -94,6 +100,8 @@ Class09 -- Class10
 ```
 
 #### Association Classes
+
+![Association Classes](plantuml/img/association-classes.png)
 
 ```plantuml
 @startuml
@@ -110,6 +118,8 @@ Enrollment "many" -- "1" Course
 ```
 
 ### Styling
+
+![Styling](plantuml/img/styling.png)
 
 #### Skinparam Settings
 
@@ -141,6 +151,8 @@ Common skinparam options:
 
 #### Labels and Cardinality
 
+![Labels](plantuml/img/labels.png)
+
 ```plantuml
 @startuml
 Class01 "1" *-- "many" Class02 : contains
@@ -150,6 +162,8 @@ Class05 --> "1" Class06
 ```
 
 #### Visibility Modifiers
+
+![Visibility](plantuml/img/visibility.png)
 
 - `-` private
 - `#` protected
@@ -169,17 +183,21 @@ class Dummy {
 
 #### Notes
 
+![Notes](plantuml/img/notes.png)
+
 ```plantuml
 @startuml
 class Foo
 note left: A note can be\nplaced left
 note right: Or right
-note top: Or on top
+note top: Or top
 note bottom: Or below
 @enduml
 ```
 
 #### Stereotypes
+
+![Stereotypes](plantuml/img/stereotypes.png)
 
 ```plantuml
 @startuml
@@ -192,6 +210,8 @@ class Order << value object >>
 ### Layout Tips
 
 #### Direction
+
+![Direction](plantuml/img/direction.png)
 
 ```plantuml
 @startuml
@@ -211,6 +231,8 @@ C --> D
 
 #### Grouping
 
+![Grouping](plantuml/img/grouping.png)
+
 ```plantuml
 @startuml
 together {
@@ -222,6 +244,8 @@ A --> B
 ```
 
 #### Hidden Links
+
+![Hidden](plantuml/img/hidden.png)
 
 Use [hidden] to force layout without showing relationship:
 
@@ -236,6 +260,8 @@ A -[hidden]-> B
 ## Use Case Diagrams
 
 ### Complete Example
+
+![Use Case](plantuml/img/use-case.png)
 
 ```plantuml
 @startuml
