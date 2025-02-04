@@ -1,12 +1,13 @@
 @startuml
 
-title ER diagram (Crow's Foot) (updated 2025-02-02)
+title ER diagram (Crow's Foot) (updated 2025-02-03)
 
 
 ' --- Entities ---
 entity "User" as User {
     id: UUID <<key>>
     name: VARCHAR
+    data: ?
 }
 
 entity "Calendar" as Calendar {
@@ -128,14 +129,14 @@ note right of Weather: Stores a rolling 7-day forecast\nfor the specified city. 
 
 ' --- Relationships ---
 User "1" -- "1" Planner : "uses"
-Calendar "*" -- "*" Event 
+Calendar "1" -- "*" Event : aggregates
 Calendar "*" -- "*" User 
 Course --|> Event : "is a"  
 
 Planner "1" -- "*" Task : "aggregates"
 
-Event "1" -- "*" Location : "at"
-Task "1" -- "*" Location : "at"
+Event "*" -- "1" Location : "at"
+Task "*" -- "1" Location : "at"
 Route "1" -- "*" RouteSegment : aggregates
 RouteSegment "1" -- "1" Location : "start location"
 RouteSegment "1" -- "1" Location : "end location"
@@ -147,8 +148,8 @@ Floor "1" -- "*" Room
 
 
 Building "1" -- "1" Location : "at"
-POI "1" -- "0..1" Location: "at"
-Room "1" -- "1" FloorplanLocation : "an"
+POI "*" -- "1" Location: "at"
+Room "1" -- "1" FloorplanLocation : "at" 
 Floor "1" -- "1" Floorplan
 Floorplan "1" -- "*" FloorplanLocation : "contains"
 

@@ -1,5 +1,5 @@
 @startuml
-title UML domain model (updated 2025-01-27)
+title UML domain model (updated 2025-02-03)
 
 abstract class Location {
   - id: UUID
@@ -33,7 +33,6 @@ class Calendar {
   - id: UUID
   - events: List<Event>
   - users: List<User>
-  ' For M:N relationship
   + getEvents(): List<Event>
   + fetchEventsFromExternalSource(): void
 }
@@ -42,7 +41,6 @@ class Event {
   - id: UUID
   - name: String
   - location: Location
-  ' Generic location for events for now
   - startTime: DateTime
   - endTime: DateTime
   - duration: Duration
@@ -61,7 +59,6 @@ class Task {
   - id: UUID
   - description: String
   - location: Location
-  ' Optional location, could be outdoor or indoor now
   - indoorTask: Boolean
   - emergencyTask: Boolean
   - needsDisplay: Boolean
@@ -198,7 +195,7 @@ Floor o-- Room : aggregates
 Building --> Location : has location
 Floor --> Floorplan : has floorplan
 Floorplan o-- FloorplanLocation : contains
-Room --> Location : location
+Room --> FloorplanLocation : location
 POI --> Location : location
 
 @enduml
