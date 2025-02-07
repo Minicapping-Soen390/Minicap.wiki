@@ -1,6 +1,6 @@
 @startuml
 
-title ER diagram (Crow's Foot) (updated 2025-02-03)
+title ER diagram (Crow's Foot) (updated 2025-02-06)
 
 
 ' --- Entities ---
@@ -54,6 +54,8 @@ entity Location {
 entity "OutdoorLocation" as OutdoorLocation {
     latitude: DOUBLE
     longitude: DOUBLE
+    latitudeDelta: DOUBLE   
+    longitudeDelta: DOUBLE 
 }
 
 entity "FloorplanLocation" as FloorplanLocation {
@@ -141,13 +143,15 @@ Route "1" -- "*" RouteSegment : aggregates
 RouteSegment "1" -- "1" Location : "start location"
 RouteSegment "1" -- "1" Location : "end location"
 
-
 Campus "1" -- "*" Building
+
+Campus "1" -- "1" OutdoorLocation : "has"
+Building "1" -- "1" OutdoorLocation : "at"
+
+' Existing relationships
 Building "1" -- "*" Floor 
 Floor "1" -- "*" Room
 
-
-Building "1" -- "1" Location : "at"
 POI "*" -- "1" Location: "at"
 Room "1" -- "1" FloorplanLocation : "at" 
 Floor "1" -- "1" Floorplan
