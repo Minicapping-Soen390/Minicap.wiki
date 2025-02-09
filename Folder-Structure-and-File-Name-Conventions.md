@@ -1,5 +1,12 @@
 # Project Structure
 
+## Environment Variables
+Contained within a `.env` file in project root and in secrets in the Github Repo.
+
+### Name Conventions
+- `MONGO_URI`: MongoDB connection string
+- `MAPS_API_KEY`: Google Maps API key
+
 ## Core Directories
 
 ### `/src`
