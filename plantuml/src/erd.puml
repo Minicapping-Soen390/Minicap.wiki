@@ -5,20 +5,20 @@ title ER diagram (Crow's Foot) (updated 2025-02-06)
 
 ' --- Entities ---
 entity "User" as User {
-    id: UUID <<key>>
+    id: ObjectId <<key>>
     name: VARCHAR
     data: ?
 }
 
 entity "Calendar" as Calendar {
-    id: UUID <<key>>
+    id: ObjectId <<key>>
   
 ' ... Calendar specific attributes if needed
 }
 
 
 entity "Event" as Event {
-    id: UUID <<key>>
+    id: ObjectId <<key>>
     name: VARCHAR
     location_type: ENUM   
     start_time: TIMESTAMP
@@ -34,7 +34,7 @@ entity "Course" as Course {
 Course --> Course : prerequisite
 
 entity "Task" as Task {
-    id: UUID <<key>>
+    id: ObjectId <<key>>
     description: TEXT
     location_type: ENUM  
     emergency_task: BOOLEAN
@@ -42,13 +42,13 @@ entity "Task" as Task {
 }
 
 entity "Planner" as Planner {
-    id: UUID <<key>>
+    id: ObjectId <<key>>
   
 ' ... other planner attributes if needed
 }
 
 entity Location {
-    id: UUID <<key>>
+    id: ObjectId <<key>>
 }
 
 entity "OutdoorLocation" as OutdoorLocation {
@@ -68,12 +68,12 @@ OutdoorLocation --|> Location: "is a"
 
 
 entity "Route" as Route {
-    id: UUID <<key>>
+    id: ObjectId <<key>>
     accessible: BOOLEAN
 }
 
 entity "RouteSegment" as RouteSegment {
-    route_id: UUID <<key>> <<FK>>
+    route_id: ObjectId <<key>> <<FK>>
     order: INT <<key>> <<FK>>
     transportation_mode: ENUM
     path: ?
@@ -81,18 +81,18 @@ entity "RouteSegment" as RouteSegment {
 
 
 entity "Room" as Room {
-    id: UUID <<key>>
+    id: ObjectId <<key>>
     number: VARCHAR
     type: VARCHAR
 }
 
 entity "Campus" as Campus {
-    id: UUID <<key>>
+    id: ObjectId <<key>>
     name: VARCHAR
 }
 
 entity "Building" as Building {
-    id: UUID <<key>>
+    id: ObjectId <<key>>
     name: VARCHAR
      polygon_shape: ?
     description: TEXT
@@ -101,7 +101,7 @@ entity "Building" as Building {
 }
 
 entity "Floor" as Floor {
-    id: UUID <<key>>
+    id: ObjectId <<key>>
     number: INT
     is_wheelchair_accessible: BOOLEAN
     has_elevator_access: BOOLEAN
@@ -109,19 +109,19 @@ entity "Floor" as Floor {
 }
 
 entity "Floorplan" as Floorplan {
-    id: UUID <<key>>
+    id: ObjectId <<key>>
     data: ?
 }
 
 
 entity "POI" as POI {
-    id: UUID <<key>>
+    id: ObjectId <<key>>
     type: ENUM
     description: Text
 }
 
 entity "Weather" as Weather {
-    id: UUID <<key>>
+    id: ObjectId <<key>>
     date: DATE <<key>>
     data: ?
 }

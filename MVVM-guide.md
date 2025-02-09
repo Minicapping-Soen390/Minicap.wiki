@@ -15,7 +15,6 @@ Models are TypeScript interfaces that define what our data looks like. Think of 
 Example:
 ```typescript
 interface User {
-  id: UUID;
   name: string;
   email: string;
   createdAt: string;
@@ -35,9 +34,9 @@ Repositories define HOW we talk to APIs or databases. They're interfaces that sa
 Example:
 ```typescript
 interface UserRepository {
-  findById(id: UUID): Promise<User>;
+  findById(id: ObjectId): Promise<User>;
   create(data: Omit<User, 'id'>): Promise<User>;
-  update(id: UUID, data: Partial<User>): Promise<User>;
+  update(id: ObjectId, data: Partial<User>): Promise<User>;
 }
 ```
 
@@ -62,7 +61,7 @@ class UserViewModel extends BaseViewModel<User> {
     super();
   }
 
-  async loadUser(id: UUID): Promise<void> {
+  async loadUser(id: ObjectId): Promise<void> {
     try {
       this.setLoading(true);
       const user = await this.repository.findById(id);
@@ -84,7 +83,6 @@ Here's how it flows:
 ```typescript
 // models/User.ts
 interface User {
-  id: UUID;
   name: string;
 }
 ```
@@ -93,7 +91,7 @@ interface User {
 ```typescript
 // repositories/UserRepository.ts
 interface UserRepository {
-  findById(id: UUID): Promise<User>;
+  findById(id: ObjectId): Promise<User>;
 }
 ```
 
@@ -103,7 +101,7 @@ interface UserRepository {
 class UserViewModel {
   constructor(private repo: UserRepository) {}
   
-  async loadUser(id: UUID) {
+  async loadUser(id: ObjectId) {
     const user = await this.repo.findById(id);
     this.setData(user);
   }

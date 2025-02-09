@@ -2,7 +2,7 @@
 title UML domain model (updated 2025-02-03)
 
 abstract class Location {
-  - id: UUID
+  - id: ObjectId
   + getLocation(): Location
 }
 class OutdoorLocation extends Location {
@@ -20,7 +20,7 @@ class FloorplanLocation extends Location {
 }
 
 class User {
-  - id: UUID
+  - id: ObjectId
   - name: String
   - currentLocation: Location
   - planner: Planner
@@ -30,7 +30,7 @@ class User {
 }
 
 class Calendar {
-  - id: UUID
+  - id: ObjectId
   - events: List<Event>
   - users: List<User>
   + getEvents(): List<Event>
@@ -38,7 +38,7 @@ class Calendar {
 }
 
 class Event {
-  - id: UUID
+  - id: ObjectId
   - name: String
   - location: Location
   - startTime: DateTime
@@ -56,7 +56,7 @@ class Course extends Event {
 }
 
 class Task {
-  - id: UUID
+  - id: ObjectId
   - description: String
   - location: Location
   - indoorTask: Boolean
@@ -67,7 +67,7 @@ class Task {
 }
 
 class Planner {
-  - id: UUID
+  - id: ObjectId
   - user: User
   - tasks: List<Task>
   + optimizePlan(): List<Task>
@@ -75,7 +75,7 @@ class Planner {
 }
 
 class Route {
-  - id: UUID
+  - id: ObjectId
   - accessible: Boolean
   - routeSegments: List<RouteSegment>
   + calculateShortestPath(mode: TransportationMode): Route
@@ -84,7 +84,7 @@ class Route {
 }
 
 class RouteSegment {
-  - id: UUID
+  - id: ObjectId
   - order: Int
   - startLocation: Location
   - endLocation: Location
@@ -102,7 +102,7 @@ enum TransportationMode {
 }
 
 class Room {
-  - id: UUID
+  - id: ObjectId
   - number: String
   - type: TaskType
   - floor: Floor
@@ -114,7 +114,7 @@ class Room {
 }
 
 class Campus {
-  - id: UUID
+  - id: ObjectId
   - name: String
   - buildings: List<Building>
   + getBuildingInfo(buildingName: String): Building
@@ -123,7 +123,7 @@ class Campus {
 }
 
 class Building {
-  - id: UUID
+  - id: ObjectId
   - name: String
   - campus: Campus
   - location: Location
@@ -140,7 +140,7 @@ class Building {
 }
 
 class Floor {
-  - id: UUID
+  - id: ObjectId
   - floorNumber: Int
   - building: Building
   - floorplan: Floorplan
@@ -154,14 +154,14 @@ class Floor {
 }
 
 class Floorplan {
-  - id: UUID
+  - id: ObjectId
   - data: String
   - floorplanLocations: List<FloorplanLocation>
   + getFloorplanLocations(): List<FloorplanLocation>
 }
 
 class POI {
-  - id: UUID
+  - id: ObjectId
   - type: String
   - location: Location
   + getLocation(): Location
