@@ -7,175 +7,118 @@ Three key parts working together:
 2. ViewModels: Business logic 
 3. Views: UI components
 
-## 1. Models
+## Deep Dive into Each Layer
 
-Models are TypeScript interfaces defining our data structures. From our actual code:
+### 1. Models & Why They Matter
+Models are TypeScript interfaces that act as contracts for our data structures. Think of them as blueprints that everyone agrees to follow:
+- They enforce data consistency across the app
+- TypeScript catches mistakes at compile time
+- Different teams can work independently knowing the data shape
+- We can change data sources without breaking dependent code
+
+### 2. Repositories (The "API Contracts" 🤝)
+Repositories are interfaces that define HOW we interact with data sources:
+- They abstract away the actual data access
+- Make testing easier (we can swap real APIs for mocks)
+- Create a clear contract between frontend and backend
+- Allow us to change implementations without touching business logic
+
+### 3. ViewModels (The "Brain" 🧠)
+ViewModels are where the actual work happens:
+- They implement repository interfaces
+- Handle all business logic and data transformations
+- Manage loading/error states
+- Keep views updated with latest data
+
+## The Pattern in Action
+
+Here's how all pieces work together using a Building example:
+
+### 1. Model (What our data looks like)
 ```typescript
-interface Building {
-  id: string;
-  name: string;
+interface Building extends Audit {
+  name: string;  
   address: string;
-  campusId: string;
+  description: string;
+  polygonShape?: any;  // Type TBD
+  openingHours?: string;
+  floors: ObjectId; 
+  outdoorLocation: ObjectId; 
 }
 ```
 
-Why interfaces?
-- They're like a blueprint - everyone agrees what fields exist
-- TypeScript checks we're using the right fields
-- We can change the actual data source without breaking code
-- Different parts of the app know exactly what data to expect
-
-## Repositories (The "API Contracts" 🤝)
-
-Repositories define HOW we talk to APIs or databases. They're interfaces that say "here's what goes in, here's what comes out".
-
-Example:
+### 2. Repository Interface (How we access data)
 ```typescript
 interface BuildingRepository {
-  findById(id: string): Promise<Building>;
-  create(data: Omit<Building, 'id'>): Promise<Building>;
-  update(id: string, data: Partial<Building>): Promise<Building>;
+  findBuildingById(id: ObjectId): Promise<Building>;
+  findBuildingsByCampus(campusId: ObjectId): Promise<Building[]>;
+  getAllBuildings(): Promise<Building[]>;
 }
 ```
 
-Why repository interfaces?
-- We agree on method names and parameters
-- We can swap implementations (real API, mock data, etc.)
-- Easy to test because we can fake the responses
-- Clear separation between "what we want to do" and "how we do it"
-
-## ViewModels (The "Brain" 🧠)
-
-ViewModels implement the actual logic. They:
-1. Use repositories to get/save data
-2. Handle business logic
-3. Keep track of loading/error states
-4. Tell the view when to update
-
-Example:
+### 3. ViewModel (Business Logic)
 ```typescript
-class BuildingViewModel extends BaseViewModel<Building> {
-  constructor(private repository: BuildingRepository) {
-    super();
+class BuildingViewModel extends BaseViewModel<Building> implements BuildingRepository {
+  private readonly COLLECTION_NAME = "buildings";
+
+  async findBuildingById(id: ObjectId): Promise<Building> {
+    return this.withCollection(this.COLLECTION_NAME, async (collection) => {
+      const doc = await collection.findOne({ _id: id });
+      if (!doc) throw new Error(`Building with id ${id} not found`);
+      return this.mapToDTO(doc);
+    });
   }
-
-  async loadBuilding(id: string): Promise<void> {
-    try {
-      this.setLoading(true);
-      const building = await this.repository.findById(id);
-      this.setData(building);
-    } catch (error) {
-      this.setError(error);
-    } finally {
-      this.setLoading(false);
-    }
-  }
+  // ...other repository methods...
 }
 ```
 
-## Putting It All Together 🎯
-
-Here's how it flows:
-
-1. Define what data looks like (Model interface):
-```typescript
-// models/Building.ts
-interface Building {
-  id: string;
-  name: string;
-  address: string;
-  campusId: string;
-}
-```
-
-2. Define how to get/save data (Repository interface):
-```typescript
-// repositories/BuildingRepository.ts
-interface BuildingRepository {
-  findById(id: string): Promise<Building>;
-}
-```
-
-3. Implement the logic (ViewModel):
-```typescript
-// viewmodels/BuildingViewModel.ts
-class BuildingViewModel {
-  constructor(private repo: BuildingRepository) {}
-  
-  async loadBuilding(id: string) {
-    const building = await this.repo.findById(id);
-    this.setData(building);
-  }
-}
-```
-
-4. Use in a component:
-```typescript
-// components/BuildingProfile.tsx
-function BuildingProfile() {
-  const { viewModel, data, loading } = useViewModel(BuildingViewModel);
-  
-  useEffect(() => {
-    viewModel.loadBuilding('123');
-  }, []);
-
-  if (loading) return <Loading />;
-  
-  return <Text>{data.name}</Text>;
-}
-```
 
 ## Why This Pattern Rules 👑
 
-1. **Flexibility**: Change implementations without breaking other code
-   - Switch from REST API to GraphQL? Just create new repository implementation
-   - Need to mock data for tests? Create test repository
-   - Add caching? Wrap repository with cache layer
+1. **Type Safety & Interfaces**
+   - TypeScript ensures data consistency
+   - Interfaces define clear contracts
+   - IDE support and autocomplete
+   - Catch errors before they hit production
 
-2. **Type Safety**: TypeScript ensures data shape matches everywhere
-   - Can't forget required fields
-   - Can't misspell property names
-   - IDE shows exactly what fields exist
+2. **Separation of Concerns**
+   - Models: Pure data structures (no logic)
+   - Repositories: Data access only (no business rules)
+   - ViewModels: Business logic (no UI stuff)
+   - Views: Pure UI (no business logic)
 
-3. **Testing**: Easy to test each part separately
-   - Test business logic without real API calls
-   - Mock repositories for predictable data
-   - Test UI with fake ViewModels
+3. **Testability**
+   - Mock repositories for unit tests
+   - Test business logic in isolation
+   - UI testing with fake data
+   - Easy to set up test scenarios
 
-4. **Clean Code**: Each part has clear responsibility
-   - Models: What data looks like
-   - Repositories: How to get/save data
-   - ViewModels: Business logic
-   - Components: How to display
+## Best Practices 🔄
 
-## Common Patterns 🔄
+1. **Always handle loading and error states**
+   - Users should never see blank screens
+   - Clear error messages help debugging
+   - Loading states improve UX
 
-1. **Loading States**:
-```typescript
-if (loading) return <Loading />;
-if (error) return <Error message={error.message} />;
-return <Data data={data} />;
-```
+2. **Use repository interfaces**
+   - Never access APIs directly from components
+   - Keep data access patterns consistent
+   - Makes testing and mocking easier
 
-2. **Error Handling**:
-```typescript
-try {
-  this.setLoading(true);
-  await this.repository.doSomething();
-} catch (error) {
-  this.setError(error);
-} finally {
-  this.setLoading(false);
-}
-```
+3. **Keep ViewModels focused**
+   - One responsibility per ViewModel
+   - Share logic through composition
+   - Keep methods small and focused
 
-3. **Data Updates**:
-```typescript
-// In ViewModel
-async updateBuilding(data: Partial<Building>) {
-  const updated = await this.repository.update(this.data.id, data);
-  this.setData(updated);
-}
-```
+4. **Leverage TypeScript**
+   - Use strict mode
+   - Define clear interfaces
+   - Let the compiler catch errors
 
-Remember: The goal is to make code predictable and maintainable. Interfaces are our friends - they help us agree on how things should work before we build them! 🎉
+Pro Tips:
+- Start with interfaces before implementation
+- Write tests alongside new features
+- Document your ViewModels
+- Use dependency injection for better testing
+
+Remember: The goal is maintainable, predictable code through clear separation of concerns! 🎉
