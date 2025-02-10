@@ -1,129 +1,216 @@
-# Code Standards 
+# Code Standards
 
-## Pre-commit Standards
+## General Standards
 
-We use pre-commit for coding standards.
+### Version Control
+1. Branch naming: `feature/`, `bugfix/`, `hotfix/`
+2. Commit messages follow conventional commits
+3. Pull requests required for all changes
+4. CI checks must pass before merge
 
-### Installation
+### Documentation
+1. All public methods require JSDoc
+2. README.md for each major directory
+3. Update wiki for architectural changes
+4. Include examples in documentation
 
-1. Install here: https://pre-commit.com/#install
-2. `pre-commit install`
-3. Once there exists a `.pre-commit-config.yaml` file, you can run `pre-commit run -a`
+### Testing
+1. Unit tests for business logic
+2. Integration tests for APIs
+3. E2E tests for critical paths
+4. Test coverage minimum: 80%
 
-### How does it work?
+## Backend Standards
 
-* Pre-commit is a local Git hook that runs when you do a `git commit ...` command
-* Your commit will pass if all pre-commit checks have passed
-* Otherwise, pre-commit will make the changes for you so that the checks will pass, and you have to re-commit
+### Database
+1. Collections
+   - PascalCase names
+   - Include indexes definition
+   - Document schema changes
 
-### Benefits
+2. Models
+   - Must extend `Audit`
+   - Use `ObjectId` for references
+   - Define strict types
+   ```typescript
+   interface Entity extends Audit {
+       name: string;         // Required
+       description?: string; // Optional
+       parentId: ObjectId;   // Reference
+   }
+   ```
 
-* Enforces coding standards automatically
-* **First layer of code protection**: running pre-commit locally to pass all checks
-* **Second layer of code protection**: running pre-commit checks on Travis
-* **Third layer of code protection**: you cannot merge any PR unless all Travis builds have passed
+3. ViewModels
+   - Extend `BaseViewModel<T>`
+   - Implement repository interface
+   - Use `withCollection` wrapper
+   - Handle all errors properly
+   - Map DTOs consistently
 
-## UI Component Standards
+4. Error Handling
+   - Use custom error types
+   - Include error context
+   - Log errors appropriately
+   - Return proper status codes
+
+5. Authentication
+   - Validate JWT in middleware
+   - Check roles for protected routes
+   - Refresh tokens properly
+   - Secure password storage
+
+### Audit System
+1. Model Requirements
+   ```typescript
+   // Every model must extend Audit
+   interface Audit {
+       _id: ObjectId;
+       createdAtUTC?: Date;
+       updatedAtUTC?: Date;
+       createdBy?: ObjectId;
+       updatedBy?: ObjectId;
+   }
+   ```
+
+2. ViewModel Implementation
+   - Must implement `updateAudit`
+   - Track creation and updates
+   - Store user IDs for accountability
+   - Maintain UTC timestamps
+
+3. Audit Updates
+   ```typescript
+   // Required pattern for all audit updates
+   protected async updateAudit(
+       existingAudit: Partial<Audit> | null, 
+       userId: ObjectId
+   ): Promise<Audit>
+   ```
+
+### Authentication & Authorization
+1. JWT Structure
+   ```typescript
+   interface JWTPayload {
+       userId: ObjectId;
+       roles: string[];
+       exp: number;
+   }
+   ```
+
+2. Token Management
+   - Generate using `generateToken(payload, secret)`
+   - Verify using `verifyToken(token, secret)`
+   - Include expiration time
+   - Store in Authorization header
+
+3. Role-Based Access
+   - Define role enums
+   - Use middleware for role checks
+   - Implement role hierarchy
+   - Document required roles
+
+### BaseViewModel Standards
+1. Database Connection
+   ```typescript
+   // Required pattern for DB operations
+   protected async withCollection<R>(
+       collectionName: string,
+       operation: (collection: Collection) => Promise<R>
+   ): Promise<R>
+   ```
+
+2. Required Implementations
+   - `mapToDTO(doc: any): T`
+   - `updateAudit()`
+   - Error handling
+   - Type safety
+
+3. Connection Management
+   - Singleton client
+   - Connection pooling
+   - Proper cleanup
+   - Error recovery
+
+4. Error Standards
+   - Use custom error types
+   - Include stack traces
+   - Log all errors
+   - Handle cleanup
+
+## Frontend Standards
 
 ### Centralized Styling
-
-All styling should be managed through:
-
-1. **global.css** - For app-wide styles and utility classes
-2. **tailwind.config.js** - For theme configuration
-3. **gluestack-ui-provider/config.ts** - For component-specific theme variables
+1. All styling should be managed through:
+   - **global.css** - For app-wide styles and utility classes
+   - **tailwind.config.js** - For theme configuration
+   - **gluestack-ui-provider/config.ts** - For component-specific theme variables
 
 ### Component Guidelines
-
 1. **Use Tailwind Classes**
 
-```tsx
-// Good
-<View className="flex-1 items-center justify-center bg-background-0">
+### Components
+1. Structure
+   ```typescript
+   // Single responsibility
+   // Props interface
+   // Functional component
+   // Hooks at top
+   // JSX at bottom
+   ```
 
-// Avoid
-<View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
-```
+2. State Management
+   - Use React Query for API data
+   - Context for global state
+   - Local state for UI
+   - Avoid prop drilling
 
-2. **Create Reusable Patterns in global.css**
+3. Styling
+   - Use Tailwind classes
+   - Follow design system
+   - Mobile-first approach
+   - Consistent spacing
 
-```css
-@layer components {
-  .safe-area-view {
-    @apply flex-1 bg-white;
-  }
+4. Performance
+   - Memoize when needed
+   - Lazy load routes
+   - Optimize images
+   - Monitor bundle size
 
-  .centered-container {
-    @apply flex-1 items-center justify-center;
-  }
-}
-```
+### Data Handling
+1. API Calls
+   - Use custom hooks
+   - Handle loading states
+   - Error boundaries
+   - Type responses
 
-3. **Use Theme Variables**
+2. Forms
+   - Form validation
+   - Error messages
+   - Loading states
+   - Success feedback
 
-```tsx
-// Good - Uses theme colors
-<Text className="text-typography-900">
+### TypeScript
+1. Strict mode enabled
+2. No `any` types
+3. Define interfaces
+4. Use generics appropriately
 
-// Avoid - Hardcoded colors
-<Text className="text-[#000000]">
-```
+## Quality Assurance
 
-4. **Component Props**
-   When passing properties to a component, names must match:
+### Pre-commit Checks
+1. Linting
+2. Type checking
+3. Unit tests
+4. Format verification
 
-```tsx
-// Good
-<Component propertyName={propertyName}/>
+### Code Review
+1. Architecture review
+2. Security review
+3. Performance review
+4. Accessibility check
 
-// Avoid
-<Component propertyname={propertyName}/>
-```
-
-### Theme Customization
-
-1. Edit `gluestack-ui-provider/config.ts` for:
-
-   - Color palettes
-   - Typography scales
-   - Spacing values
-   - Component-specific themes
-2. Edit `tailwind.config.js` for:
-
-   - Extended theme values
-   - Custom plugins
-   - Safelist patterns
-
-## Definition of Done
-
-### Documentation Requirements
-
-1. Every component and function must have JSDoc documentation:
-
-```ts
-/**
- * Description of Function/Component
- *
- * @param param1 Description of parameter 1
- * @param param2 Description of parameter 2
- */
-```
-
-### Testing Requirements
-
-1. Unit and snapshot tests for every component and function
-2. All unit tests must pass (`npm test`)
-3. If ticket is a user story, must have automated acceptance test
-4. All acceptance tests must pass (`detox test`)
-
-### Implementation Requirements
-
-1. Implementation matches corresponding Figma mockup
-2. Pre-commit hooks pass
-3. Code review approved
-4. No console errors or warnings
-5. Responsive on all required screen sizes
-
-### PR Requirements
-
-For templates, see [Issue and PR Templates](https://github.com/RGPosadas/WayFinder/wiki/Issue,-Bug-and-PR-Templates)
+### Definition of Done
+1. Tests passing
+2. Documentation updated
+3. PR reviewed
+4. QA approved

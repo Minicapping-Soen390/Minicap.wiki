@@ -1,28 +1,61 @@
 @startuml
 
-title ER diagram (Crow's Foot) (updated 2025-02-06)
+title ER diagram (Crow's Foot) (updated 2024-02-06)
 
+note as AuditNote
+  All entities contain Audit fields:
+  - id: ObjectId
+  - createdAtUTC: Date
+  - updatedAtUTC: Date
+  - createdBy: ObjectId
+  - updatedBy: ObjectId
+end note
+
+enum TransportationMode {
+    WALKING
+    WHEELCHAIR
+    BICYCLE
+    CAR
+    BUS
+    METRO
+    ELEVATOR
+    ESCALATOR
+    STAIRS
+}
+
+enum POICategory {
+    RESTAURANT
+    COFFEE_SHOP
+    BATHROOM
+    LIBRARY
+    OTHER
+}
+
+enum LocationType {
+    OUTDOOR
+    FLOORPLAN
+}
 
 ' --- Entities ---
 entity "User" as User {
-    id: ObjectId <<key>>
+    email: VARCHAR
+    password: VARCHAR
     name: VARCHAR
     data: ?
 }
 
-entity "Calendar" as Calendar {
-    id: ObjectId <<key>>
-  
-' ... Calendar specific attributes if needed
+entity "Administrator" as Administrator {
+    date_granted: Date
 }
 
+entity "Calendar" as Calendar {
+}
 
 entity "Event" as Event {
-    id: ObjectId <<key>>
     name: VARCHAR
-    location_type: ENUM   
-    start_time: TIMESTAMP
-    end_time: TIMESTAMP
+    location_type: ENUM
+    start_time: VARCHAR
+    end_time: VARCHAR
     recurrence: ?
 }
 
@@ -31,77 +64,70 @@ entity "Course" as Course {
     description: VARCHAR
 }
 
-Course --> Course : prerequisite
-
 entity "Task" as Task {
-    id: ObjectId <<key>>
     description: TEXT
-    location_type: ENUM  
+    location_type: VARCHAR
     emergency_task: BOOLEAN
     needs_display: BOOLEAN
 }
 
 entity "Planner" as Planner {
-    id: ObjectId <<key>>
-  
-' ... other planner attributes if needed
 }
 
-entity Location {
-    id: ObjectId <<key>>
+entity "Location" as Location {
+    location_type: ENUM
 }
 
 entity "OutdoorLocation" as OutdoorLocation {
     latitude: DOUBLE
     longitude: DOUBLE
-    latitudeDelta: DOUBLE   
-    longitudeDelta: DOUBLE 
+    latitude_delta: DOUBLE
+    longitude_delta: DOUBLE
 }
 
 entity "FloorplanLocation" as FloorplanLocation {
-    x_coordinate: INT
-    y_coordinate: INT
+    x: INT
+    y: INT
 }
 
-FloorplanLocation --|> Location: "is a"  
-OutdoorLocation --|> Location: "is a"  
-
-
 entity "Route" as Route {
-    id: ObjectId <<key>>
     accessible: BOOLEAN
+    data: ?
 }
 
 entity "RouteSegment" as RouteSegment {
-    route_id: ObjectId <<key>> <<FK>>
-    order: INT <<key>> <<FK>>
+    usage_count: INT
     transportation_mode: ENUM
     path: ?
+    order: INT
 }
 
+entity "IndoorPath" as IndoorPath {
+    node_ids: VARCHAR[]
+}
+
+entity "FloorTransition" as FloorTransition {
+    transition_type: ENUM
+}
 
 entity "Room" as Room {
-    id: ObjectId <<key>>
     number: VARCHAR
     type: VARCHAR
 }
 
 entity "Campus" as Campus {
-    id: ObjectId <<key>>
     name: VARCHAR
 }
 
 entity "Building" as Building {
-    id: ObjectId <<key>>
     name: VARCHAR
-     polygon_shape: ?
-    description: TEXT
     address: VARCHAR
+    description: TEXT
+    polygon_shape: ?
     opening_hours: VARCHAR
 }
 
 entity "Floor" as Floor {
-    id: ObjectId <<key>>
     number: INT
     is_wheelchair_accessible: BOOLEAN
     has_elevator_access: BOOLEAN
@@ -109,53 +135,52 @@ entity "Floor" as Floor {
 }
 
 entity "Floorplan" as Floorplan {
-    id: ObjectId <<key>>
     data: ?
 }
-
 
 entity "POI" as POI {
-    id: ObjectId <<key>>
-    type: ENUM
-    description: Text
+    type: VARCHAR
+    name: VARCHAR
+    category: ENUM
+    description: TEXT
 }
 
-entity "Weather" as Weather {
-    id: ObjectId <<key>>
-    date: DATE <<key>>
-    data: ?
-}
-note right of Weather: Stores a rolling 7-day forecast\nfor the specified city.  Weather type\nindicates if it's daily summary or hourly.\nDate is the forecast date.
-
-
+' --- Inheritance ---
+Administrator --|> User
+FloorplanLocation --|> Location
+OutdoorLocation --|> Location
+Course --|> Event
 
 ' --- Relationships ---
-User "1" -- "1" Planner : "uses"
-Calendar "1" -- "*" Event : aggregates
-Calendar "*" -- "*" User 
-Course --|> Event : "is a"  
+User "*" -- "*" Calendar : subscribes
+Calendar "1" -- "*" Event : contains
+Planner "1" -- "*" Task : contains
+User "1" -- "1" Planner : owns
+User "*" -- "0..1" Location : "current location"
+Event "*" -- "1" Location : occurs at
+Task "*" -- "1" Location : assigned to
 
-Planner "1" -- "*" Task : "aggregates"
+Route "1" -- "*" RouteSegment : composed of
+RouteSegment "1" -- "1" Location : starts at
+RouteSegment "1" -- "1" Location : ends at
+RouteSegment "1" -- "0..1" IndoorPath : uses
+IndoorPath "*" -- "*" FloorTransition : contains
 
-Event "*" -- "1" Location : "at"
-Task "*" -- "1" Location : "at"
-Route "1" -- "*" RouteSegment : aggregates
-RouteSegment "1" -- "1" Location : "start location"
-RouteSegment "1" -- "1" Location : "end location"
+Campus "1" -- "*" Building : contains
+Campus "1" -- "1" OutdoorLocation : located at
+Building "1" -- "1" OutdoorLocation : located at
+Building "1" -- "*" Floor : contains
+Floor "1" -- "*" Room : contains
+Floor "1" -- "1" Floorplan : has
+Floorplan "1" -- "*" FloorplanLocation : defines
+Room "1" -- "1" FloorplanLocation : positioned at
 
-Campus "1" -- "*" Building
+POI "*" -- "1" Location : located at
 
-Campus "1" -- "1" OutdoorLocation : "has"
-Building "1" -- "1" OutdoorLocation : "at"
-
-' Existing relationships
-Building "1" -- "*" Floor 
-Floor "1" -- "*" Room
-
-POI "*" -- "1" Location: "at"
-Room "1" -- "1" FloorplanLocation : "at" 
-Floor "1" -- "1" Floorplan
-Floorplan "1" -- "*" FloorplanLocation : "contains"
-
+' --- Enum Usage ---
+RouteSegment .. TransportationMode
+FloorTransition .. TransportationMode
+POI .. POICategory
+Location .. LocationType
 
 @enduml

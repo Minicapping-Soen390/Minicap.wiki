@@ -1,23 +1,21 @@
-# MVVM Guide for Beginners 🚀
+# MVVM Guide: From Theory to Our Code 🚀
 
-## What's MVVM and Why Do We Care? 
+## What's MVVM?
 
-MVVM (Model-View-ViewModel) helps us organize our code by separating:
-- What the data looks like (Models)
-- How we get/save the data (Repositories)
-- How we handle the data (ViewModels)
-- How we show the data (Views/Components)
+Three key parts working together:
+1. Models: Data structures
+2. ViewModels: Business logic 
+3. Views: UI components
 
-## Models (The "Contracts" 📝)
+## 1. Models
 
-Models are TypeScript interfaces that define what our data looks like. Think of them as contracts or agreements about data shape.
-
-Example:
+Models are TypeScript interfaces defining our data structures. From our actual code:
 ```typescript
-interface User {
+interface Building {
+  id: string;
   name: string;
-  email: string;
-  createdAt: string;
+  address: string;
+  campusId: string;
 }
 ```
 
@@ -33,10 +31,10 @@ Repositories define HOW we talk to APIs or databases. They're interfaces that sa
 
 Example:
 ```typescript
-interface UserRepository {
-  findById(id: ObjectId): Promise<User>;
-  create(data: Omit<User, 'id'>): Promise<User>;
-  update(id: ObjectId, data: Partial<User>): Promise<User>;
+interface BuildingRepository {
+  findById(id: string): Promise<Building>;
+  create(data: Omit<Building, 'id'>): Promise<Building>;
+  update(id: string, data: Partial<Building>): Promise<Building>;
 }
 ```
 
@@ -56,16 +54,16 @@ ViewModels implement the actual logic. They:
 
 Example:
 ```typescript
-class UserViewModel extends BaseViewModel<User> {
-  constructor(private repository: UserRepository) {
+class BuildingViewModel extends BaseViewModel<Building> {
+  constructor(private repository: BuildingRepository) {
     super();
   }
 
-  async loadUser(id: ObjectId): Promise<void> {
+  async loadBuilding(id: string): Promise<void> {
     try {
       this.setLoading(true);
-      const user = await this.repository.findById(id);
-      this.setData(user);
+      const building = await this.repository.findById(id);
+      this.setData(building);
     } catch (error) {
       this.setError(error);
     } finally {
@@ -81,41 +79,44 @@ Here's how it flows:
 
 1. Define what data looks like (Model interface):
 ```typescript
-// models/User.ts
-interface User {
+// models/Building.ts
+interface Building {
+  id: string;
   name: string;
+  address: string;
+  campusId: string;
 }
 ```
 
 2. Define how to get/save data (Repository interface):
 ```typescript
-// repositories/UserRepository.ts
-interface UserRepository {
-  findById(id: ObjectId): Promise<User>;
+// repositories/BuildingRepository.ts
+interface BuildingRepository {
+  findById(id: string): Promise<Building>;
 }
 ```
 
 3. Implement the logic (ViewModel):
 ```typescript
-// viewmodels/UserViewModel.ts
-class UserViewModel {
-  constructor(private repo: UserRepository) {}
+// viewmodels/BuildingViewModel.ts
+class BuildingViewModel {
+  constructor(private repo: BuildingRepository) {}
   
-  async loadUser(id: ObjectId) {
-    const user = await this.repo.findById(id);
-    this.setData(user);
+  async loadBuilding(id: string) {
+    const building = await this.repo.findById(id);
+    this.setData(building);
   }
 }
 ```
 
 4. Use in a component:
 ```typescript
-// components/UserProfile.tsx
-function UserProfile() {
-  const { viewModel, data, loading } = useViewModel(UserViewModel);
+// components/BuildingProfile.tsx
+function BuildingProfile() {
+  const { viewModel, data, loading } = useViewModel(BuildingViewModel);
   
   useEffect(() => {
-    viewModel.loadUser('123');
+    viewModel.loadBuilding('123');
   }, []);
 
   if (loading) return <Loading />;
@@ -171,7 +172,7 @@ try {
 3. **Data Updates**:
 ```typescript
 // In ViewModel
-async updateUser(data: Partial<User>) {
+async updateBuilding(data: Partial<Building>) {
   const updated = await this.repository.update(this.data.id, data);
   this.setData(updated);
 }
