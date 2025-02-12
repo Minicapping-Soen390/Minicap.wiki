@@ -75,43 +75,27 @@ Acceptance testing is documented and approved by the **Teaching Assistant (TA).*
 
 ### 🛡️ 6.6.1 Security Vulnerabilities
 
-- No **security vulnerabilities** found in the codebase.
-- Maintained a **security rating of "A"**, indicating **no vulnerabilities**.
-- No need for **code remediation efforts**.
+![Picture1](https://github.com/user-attachments/assets/99e49dd7-a0a1-4196-bcb9-73f257dc7d6e)
+
+As per SonarQubes analysis, we have no security vulnerabilities in our codebase and have maintained a security rating of “A”, attributed when there are no vulnerabilities. Because we have had no vulnerabilities, we have had no need for code remediation efforts.
 
 ### 🔁 6.6.2 Code Duplication
 
-- **Duplicated code density**: *1.6%*
-- **Duplicated lines**: *505*
-- **Duplicated code blocks**: *23*
-- Most duplication comes from **index.html** files in the **coverage module**.
-- Minimal code duplication; **no immediate need** for further efforts to reduce it.
+![Picture2](https://github.com/user-attachments/assets/ff3fb87c-c2f1-4564-bbfc-634ce0c283a0)
+
+Here we observe a duplicated code density on our overall codebase of 1.6%, with 505 duplicated lines and 23 duplicated code blocks. This is a very strong rating, as our duplication can be traced back to index.html files in our coverage module. This shows we have minimal code duplication, and for now there is no need to divert more effort into ensuring no code duplication. 
+
 
 ### 📊 6.6.3 Code Complexity
 
-- **Cyclomatic Complexity**:
-  - Peaked at **384**
-  - Settled at **243** for the latest release
-  - Highest individual file complexity: **24** (*considered high risk*)
-  - **Complexity sources**:
-    - **ViewModel module**: *106*
-    - **Coverage module**: *64*
-    - **App module**: *46*
-- Complexity is concentrated in a **few key modules and files**, but no urgent concerns.
+![Picture3](https://github.com/user-attachments/assets/7c034a9f-2d37-40e9-b7aa-e16c8e88515c)
+
+This graph shows our cyclomatic code complexity over time, with our complexity peaking at 384, and settling back to 243 for the latest release. The file with the biggest complexity is at 24, which means it is “complex and high risk” (Tom McCabe, Software Quality Metrics to Identify Risk). 106 of our total rating comes from our viewmodel module, 64 from our coverage module and 46 from our app module. This shows that our complexity is highly concentrated in few modules, and few key files, yet our highest file complexitiy sits at 24. As of right now this raises no flags, and no refactoring is needed.
 
 ### 🛠️ 6.6.4 Issues Report
 
-- **Total issues**: *162*
-- **Technical debt**: *1 day 4 hours* (*0.8% ratio*)
-- **Issues per module**:
-  - **Coverage module**: *143*
-  - **High-severity issues**: *21* (*all flagging misuse of `var`; should use `const` or `let` instead*)
-
-#### 🔍 Potential Bugs:
-- **5 potential bugs**:
-  - 4 missing `<th>` headers in tables
-  - 1 missing generic font family
-- Issues impact **clean code attributes** but do not affect **functionality or debugging needs**.
+SonarQube has identified 162 total issues on our latest release, culminating in a technical debt of 1d4h at a ratio of 0.8%. 143 of those issues originate from our coverage module. 62 of those issues are in the file ```Minicap/src/coverage/lcov-report/components/ThemedText.tsx.html``` where SonarQube flags code duplication or intentionality/consistency issues on multiple lines as an attribute which is used many times has been deprecated. This does not affect functionality, and are very minor issues. Only 21 of our SonarQube issues are marked as high severity, all of which flag a misuse of var (and to use const or let instead). As such our issues affect our clean code attribute but not our functionality or debugging needs.
+In our issues we have 5 listed as potential bugs, 4 of which state a missing ```<th>``` header to a table, and the last potential bug flagging a missing generic font family. These are quickly fixable. 
 
 ---
 
