@@ -3,10 +3,45 @@
 ## General Standards
 
 ### Version Control
-1. Branch naming: `feature/`, `bugfix/`, `hotfix/`
-2. Commit messages follow conventional commits
-3. Pull requests required for all changes
-4. CI checks must pass before merge
+1. Branch Creation
+   - Always create branches through GitHub issue interface
+   - Never use command line for branch creation
+   - Branch names auto-formatted as `feature/[issue-number]-description`
+   - All branches must be created from `dev`
+
+2. Commit and PR Standards
+   - Commit messages follow conventional commits
+   - Pull requests required for all changes
+   - CI checks must pass before merge
+   - Reference issue numbers in commits and PRs
+
+### Environment Variables
+1. Location
+   - `.env` file must be in root directory
+   - Never commit `.env` files
+   - Include `.env.example` in repository
+   - Document all required variables
+
+2. Usage
+   - All secrets must be in `.env`
+   - No hardcoded credentials anywhere
+   - Use appropriate naming: `CATEGORY_VARIABLE_NAME`
+   - Load using environment variable loader
+
+3. Required Structure
+   ```plaintext
+   # .env.example
+   # Database
+   DB_CONNECTION_STRING=mongodb://localhost:27017
+   DB_NAME=myapp
+   
+   # Authentication
+   JWT_SECRET=your-secret-here
+   JWT_EXPIRY=24h
+   
+   # API Keys
+   API_KEY=your-api-key
+   ```
 
 ### Documentation
 1. All public methods require JSDoc

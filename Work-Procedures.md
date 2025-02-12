@@ -1,6 +1,31 @@
 # Team Work Procedures (Updated - 2025-02-02)
 
-## Introduction
+## Quick Start for Developers
+
+### Your Tasks
+**View all your tasks here:** https://github.com/users/vibqetowi/projects/4/views/6
+
+### Key Schedule
+* **Bi-weekly PR Review Meetings (Required)**
+  * PRs to `dev` can only be merged during these meetings
+  * Team Leads must attend to present their team's PRs
+  * 3 reviewers required for each PR
+  * Bring your PRs ready for review
+
+### Basic Workflow
+1. Get your task from the project board
+2. Create branch from the issue
+3. Code and test
+4. Open PR to `dev`
+5. Get reviews and merge at bi-weekly
+
+For detailed git procedures, see: [Git Rules](./Git-Rules.md)
+
+---
+
+## Detailed Procedures
+
+### Introduction
 
 For efficient application development with an 11-person team, we use overlapping roles across **Design** and **Development** phases within a 28-day release cycle (2 x 2-week sprints).
 
@@ -38,7 +63,7 @@ Roles are assigned per release. Discuss role changes with Scrum Masters.
 
 * **Scrum Master (3):** Sprint planning, project management, meeting documentation, user stories/tasks, sprint execution, *Report Phase activities*, *Panel member for bi-weekly meetings*.
 * **Team Lead (4):** Subteam communication (to/from Scrum Masters), team progress updates, *Must attend bi-weekly meetings to present tasks and participate in Panel reviews*.
-* **System Designer (3):** System diagrams, operation contracts, ERDs (completed before coding)
+* **System Designer (2):** System diagrams, operation contracts, ERDs (completed before coding)
 * **UI/UX Designer (2):** Wireframes (based on personas, usability, completed before development)
 * **Frontend Developer (6-7):** UI implementation (wireframes, styling, UI library)
 * **Backend Developer (2):** API development/maintenance,data model, data persistence
@@ -56,25 +81,28 @@ Roles are assigned per release. Discuss role changes with Scrum Masters.
 
 ### Task Assignment Process
 
-* Scrum Masters create and assign tasks in `Sprint Backlog`
+* Scrum Masters create and assign tasks in GitHub Projects board
 * Scrum Masters discuss with developers to:
   * Verify point estimates are accurate
   * Ensure developer has capacity
   * Adjust points if needed based on developer feedback
-* Once assigned, Scrum Master moves task to `In Progress` and creates GitHub branch
+* Once assigned, move task to `In Progress` column
 
 ## General Procedures
 
-![Relevant Zenhub Pipelines For General Devs](image/1737907587354.png)
-Pipelines relevant for general devs
+### For Developers
 
-### Working with Sprint Backlog (Zenhub)
+1. View your tasks at: https://github.com/users/vibqetowi/projects/4/views/6
+2. When starting work:
+   * Find your assigned task
+   * Create branch from the issue
+   * Follow [Git Rules](./Git-Rules.md) for all coding work
+3. When finished:
+   * Open PR following Git Rules
+   * Wait for reviews
+   * Address any feedback
 
-* Scrum Masters populate and assign tasks in `Sprint Backlog`
-* Once assigned, move to `In Progress` and create GitHub branch
-* Move task to `Ready for Review/QA` when PR is opened
-* *Formal code reviews are primarily conducted collaboratively by the Panel of Peers during bi-weekly meetings*
-* Anyone in the team is welcome to add code reviews to any PR
+**Note:** Board management and task status updates are handled by Scrum Masters.
 
 ### Meetings
 
@@ -107,5 +135,6 @@ Pipelines relevant for general devs
 
 ## Changelog
 
+* **2025-02-11:** Changed merging rules to ensure completely tested code in main
 * **2025-02-02 Story Point Update:** Team member met with a professional Scrum Master who shared industry practices. **Changes:** Story points now explicitly defined (1 point = ~1 day of student work), Scrum Masters discuss point estimates with developers to verify capacity and adjust if needed.
 * **2025-01-25 Initial Doc:** After Sprint 1 review. Issues: Tasks were too big, weekly meetings insufficient to catch mistakes early. **Changes:** Tasks sized for 1-2 people, 3-day target; bi-weekly PR closing for better sprint visibility.
