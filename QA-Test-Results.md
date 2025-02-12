@@ -41,6 +41,7 @@ For unit testing, we will be using **Jest **with **React Testing Library** as Re
 Code coverage is monitored through **Codecov**.
 
 📊 **[Codecov Report](https://app.codecov.io/gh/AsifAliKhan2001/Minicap?displayType=list)**
+- Screenshots from ```src/coverage/*.html```
 ![image](https://github.com/user-attachments/assets/9ba3f607-620d-424a-9d6f-7f8518c19256)
 
 ---
