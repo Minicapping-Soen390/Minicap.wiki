@@ -27,7 +27,7 @@ For unit testing, we will be using **Jest **with **React Testing Library** as Re
 - **20 unit tests** written covering API calls, components, and Feature 1: *Exploring the map campuses*.
 - Unit tests have been implemented for each issue in the **user stories**.
 - **Sign-up and login features** have not been tested yet as they were not fully completed.
-
+- Test folder: ```https://github.com/vibqetowi/Minicap/tree/108-ut---task-79/src/__test__```
 #### 📄 Unit Tests Report:
 
 - Produced by Worflow: 
@@ -47,6 +47,11 @@ Code coverage is monitored through **Codecov**.
 ---
 
 ## 6.3 Acceptance Testing
+* 1.1 - Support both SGW and Loyola Campus Maps
+* 1.2 - Distinguish Campus Buildings from City Buildings
+* 1.3 - Toggle Between SGW and Loyola Maps
+* 1.4 - Show Current Location Building
+* 1.5 - Show Additional Building Information
 
 Acceptance testing is documented and approved by the **Teaching Assistant (TA).**
 
@@ -58,7 +63,7 @@ Acceptance testing is documented and approved by the **Teaching Assistant (TA).*
 ## 6.4 System Tests
 
 ### 🎥 Video Documentation:
-📌 **[Feature 1 System Test Video](https://github.com/user-attachments/assets/18c05226-a684-4858-a7ee-be7673c9892a)**
+📌 **[Feature 1 System Test Video](https://github.com/user-attachments/assets/c2706b15-7545-45bc-bb8a-baa7ae5e55f3)**
 
 
 
@@ -69,6 +74,30 @@ Acceptance testing is documented and approved by the **Teaching Assistant (TA).*
 - Testing involves interacting with the system itself to verify its behavior under real-world conditions.
 - A set of steps is designed to ensure that each feature (user story) works as expected.
 - Each system test is recorded and stored in the repository for documentation and validation purposes.
+
+
+
+### Acceptance Test GIFs
+
+#### US 1.1
+Links to [US 1.1 issue](https://github.com/vibqetowi/Minicap/issues/20)
+![Test GIF](https://raw.githubusercontent.com/vibqetowi/Minicap/End-to-end-testing/src/maestro/test1-1.gif)
+
+#### US 1.2
+Links to [US 1.2 issue](https://github.com/vibqetowi/Minicap/issues/22)
+
+#### US 1.3
+Links to [US 1.3 issue](https://github.com/vibqetowi/Minicap/issues/23)
+![Test GIF](https://raw.githubusercontent.com/vibqetowi/Minicap/End-to-end-testing/src/maestro/test1-3.gif)
+
+
+#### US 1.4
+Links to [US 1.4 issue](https://github.com/vibqetowi/Minicap/issues/25)
+
+#### US 1.5
+Links to [US 1.5 issue](https://github.com/vibqetowi/Minicap/issues/24)
+
+
 
 ---
 
