@@ -2,9 +2,9 @@
 
 **Table of Contents**
 * [Personas](#personas)
-    * [Persona 1: Sarah, The Freshman](#persona-1-sarah-the-freshman)
-    * [Persona 2: James, The Busy Graduate Student](#persona-2-james-the-busy-graduate-student)
-    * [Persona 3: Amina, The Accessibility Advocate](#persona-3-amina-the-accessibility-advocate)
+  * [Persona 1: Sarah, The Freshman](#persona-1-sarah-the-freshman)
+  * [Persona 2: James, The Busy Graduate Student](#persona-2-james-the-busy-graduate-student)
+  * [Persona 3: Amina, The Accessibility Advocate](#persona-3-amina-the-accessibility-advocate)
     * [Persona 4: Raj, The Tech-Savvy Commuter](#persona-4-raj-the-tech-savvy-commuter)
     * [Persona 5: Elena, The Stressed Student](#persona-5-elena-the-stressed-student)
 * [Wireframes](#wireframes)
@@ -188,51 +188,25 @@
 
 ## Wireframes <a name="wireframes"></a>
 
-#### Static Prototypes <a name="static-prototypes"></a>
-![SGW Default View - Centred + Location](https://github.com/user-attachments/assets/6dbdb540-ce04-4780-89e4-c487fd666426)
+### Current Wireframes (V2)
 
-![Search Building - Click on Building](https://github.com/user-attachments/assets/78b842a0-63d3-4c37-9668-dc6c52dbac70)
+| Screen | Description |
+|--------|-------------|
+| ![SGW Default View](https://github.com/user-attachments/assets/6dbdb540-ce04-4780-89e4-c487fd666426) | SGW Default View - Centred + Location |
+| ![Search Building Click](https://github.com/user-attachments/assets/78b842a0-63d3-4c37-9668-dc6c52dbac70) | Search Building - Click on Building |
+| ![Search Building Default](https://github.com/user-attachments/assets/5303cd89-bb12-43d3-aa9d-eb1e4eaaf84d) | Search Building Tab - Default View |
+| ![Search Building Results](https://github.com/user-attachments/assets/b22e3b8c-5eb0-4432-b7b5-ecf78983caf3) | Search Building Tab - Results View |
+| ![Class Schedule Default](https://github.com/user-attachments/assets/792a4974-49f9-4c4c-9b4c-8a49d0786dff) | Class Schedule - Default View |
+| ![Class Schedule Add](https://github.com/user-attachments/assets/8cf388ff-44fd-4c62-8193-adbc98b76b63) | Class Schedule - Add Task |
+| ![Class Schedule Today](https://github.com/user-attachments/assets/a02bd713-2fc8-429b-ad61-e902ca3a1ec1) | Class Schedule - Today's Schedule |
+| ![Class Schedule Itinerary](https://github.com/user-attachments/assets/58f06643-a2e7-462f-a6d4-ecdd2d0eb2dd) | Class Schedule - Smart Itinerary |
 
-![Search Building Tab - Default View](https://github.com/user-attachments/assets/5303cd89-bb12-43d3-aa9d-eb1e4eaaf84d)
+### Archived Wireframes (V1)
 
-![Search Building Tab - Results View](https://github.com/user-attachments/assets/b22e3b8c-5eb0-4432-b7b5-ecf78983caf3)
-
-![Class Schedule - Default View](https://github.com/user-attachments/assets/792a4974-49f9-4c4c-9b4c-8a49d0786dff)
-
-![Class Schedule - Add Task](https://github.com/user-attachments/assets/8cf388ff-44fd-4c62-8193-adbc98b76b63)
-
-![Class Schedule - Today's Schedule](https://github.com/user-attachments/assets/a02bd713-2fc8-429b-ad61-e902ca3a1ec1)
-
-![Class Schedule - Smart Itinerary](https://github.com/user-attachments/assets/58f06643-a2e7-462f-a6d4-ecdd2d0eb2dd)
-
-### Feature 1 <a name="feature-1"></a>
-
-#### US 1.1 Prototype <a name="us-11-prototype"></a>
-
-[US 1.1 Prototype](https://www.figma.com/design/mRGvjLtdtxhNv0UGJt1QOH/User-Story-1.1---Interactive-Mockups?m=auto&t=4b4VS3OEkrFltPEQ-6)
-
-  ![1737901994744](./image/UI-Wireframes/1737901994744.png)
-
-#### US 1.2 Prototype <a name="us-12-prototype"></a>
-
-[US 1.2 Prototype](https://www.figma.com/design/mAfTskVz9VAoQb2z1WBW6o/User-Story-1.3---Interactive-Mockups?node-id=0-1&t=JXxiJDXwfPNOfXiV-1)
-
-![1737902138950](./image/UI-Wireframes/1737902138950.png)
-
-#### US 1.3 Prototype <a name="us-13-prototype"></a>
-
-[US 1.3 Prototype](https://www.figma.com/design/fAo3VTYSxtCvAlEMW9vzfB/User-Story-1.2---Interactive-Mockups?node-id=0-1&t=V1AYodPqACA3c5AW-1)
-
-![1737902092096](./image/UI-Wireframes/1737902092096.png)
-
-#### US 1.4 Prototype <a name="us-14-prototype"></a>
-
-[US 1.4 Prototype](https://www.figma.com/design/nKHHIhpmiP16ad5k7vowtF/User-Story-1.4---Interactive-Mockups?m=auto&t=4b4VS3OEkrFltPEQ-6)
-
-![1737902198254](./image/UI-Wireframes/1737902198254.png)
-
-#### US 1.5 Prototype <a name="us-15-prototype"></a>
-
-[US 1.5 Prototype](https://www.figma.com/design/pEGcBKFWEEcTGCN9WXVzsJ/User-Story-1.5?node-id=0-1&t=fJLiKe4mLj2eFNJN-1)
-
-![1737902223992](./image/UI-Wireframes/1737902223992.png)
+| User Story | Preview | Link |
+|------------|---------|------|
+| US 1.1 | ![US 1.1](./image/UI-Wireframes/1737901994744.png) | [Interactive Mockup](https://www.figma.com/design/mRGvjLtdtxhNv0UGJt1QOH/User-Story-1.1---Interactive-Mockups?m=auto&t=4b4VS3OEkrFltPEQ-6) |
+| US 1.2 | ![US 1.2](./image/UI-Wireframes/1737902138950.png) | [Interactive Mockup](https://www.figma.com/design/mAfTskVz9VAoQb2z1WBW6o/User-Story-1.3---Interactive-Mockups?node-id=0-1&t=JXxiJDXwfPNOfXiV-1) |
+| US 1.3 | ![US 1.3](./image/UI-Wireframes/1737902092096.png) | [Interactive Mockup](https://www.figma.com/design/fAo3VTYSxtCvAlEMW9vzfB/User-Story-1.2---Interactive-Mockups?node-id=0-1&t=V1AYodPqACA3c5AW-1) |
+| US 1.4 | ![US 1.4](./image/UI-Wireframes/1737902198254.png) | [Interactive Mockup](https://www.figma.com/design/nKHHIhpmiP16ad5k7vowtF/User-Story-1.4---Interactive-Mockups?m=auto&t=4b4VS3OEkrFltPEQ-6) |
+| US 1.5 | ![US 1.5](./image/UI-Wireframes/1737902223992.png) | [Interactive Mockup](https://www.figma.com/design/pEGcBKFWEEcTGCN9WXVzsJ/User-Story-1.5?node-id=0-1&t=fJLiKe4mLj2eFNJN-1) |
