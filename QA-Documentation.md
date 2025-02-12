@@ -88,9 +88,9 @@ We utilize the following tools within GitHub Actions for Continuous Integration 
   * Individual functions.
   * Navigation flows.
 
-### 6.2 System Testing (Appium) `<a name="62-system-testing-appium"></a>`
+### 6.2 System Testing (Maestro) `<a name="62-system-testing-maestro"></a>`
 
-* **Framework**: For system testing, we will use Appium, an open-source automation framework for testing mobile applications. Appium is particularly suited for React Native apps because it directly interacts with native components and supports both iOS and Android platforms. Additionally, it provides robust tools for automating end-to-end workflows.
+* **Framework**: For system testing, we will use Maestro, an open-source automation framework for testing mobile applications. Maestro is especially suited for React Native apps because it interacts directly with native components, supports both iOS and Android platforms, and provides robust tools for automating end-to-end workflows and capturing test execution (e.g., as videos or GIFs).
 * **Purpose**: The goal of system testing is to validate the full functionality of individual features (user stories) by simulating user interactions with the application. This ensures that the app behaves as intended and meets user requirements.
 * **Testing Workflow**:
   For each system test, we will follow these steps:
@@ -101,7 +101,7 @@ We utilize the following tools within GitHub Actions for Continuous Integration 
     Create a series of steps that simulate user behavior:
     * Example: "User opens the app → logs in → searches for a location → navigates to the destination."
   * Write Automated Test Scripts
-    Use Appium to automate these steps. The scripts will:
+    Use Maestro to automate these steps. The scripts will:
     * Launch the app on a simulator/emulator.
     * Interact with UI elements like buttons, text fields, and maps.
     * Validate expected outcomes (e.g., successful login, correct navigation path).
