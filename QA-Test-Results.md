@@ -83,6 +83,8 @@ Links to [US 1.2 issue](https://github.com/vibqetowi/Minicap/issues/22)
 
 #### US 1.3
 Links to [US 1.3 issue](https://github.com/vibqetowi/Minicap/issues/23)
+![Test GIF](https://raw.githubusercontent.com/vibqetowi/Minicap/End-to-end-testing/src/maestro/test1-3.gif)
+
 
 #### US 1.4
 Links to [US 1.4 issue](https://github.com/vibqetowi/Minicap/issues/25)
