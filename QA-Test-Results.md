@@ -76,6 +76,7 @@ Acceptance testing is documented and approved by the **Teaching Assistant (TA).*
 
 #### US 1.1
 Links to [US 1.1 issue](https://github.com/vibqetowi/Minicap/issues/20)
+![Test GIF](https://raw.githubusercontent.com/vibqetowi/Minicap/End-to-end-testing/src/maestro/test1-1.gif)
 
 #### US 1.2
 Links to [US 1.2 issue](https://github.com/vibqetowi/Minicap/issues/22)
