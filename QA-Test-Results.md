@@ -1,5 +1,17 @@
 # Testing Plan and Report
 
+## Table of Contents
+- [6.1 Unit Testing](#61-unit-testing)
+- [6.2 Test Code Coverage](#62-test-code-coverage)
+- [6.3 Acceptance Testing](#63-acceptance-testing)
+- [6.4 System Tests](#64-system-tests)
+- [6.6 SonarQube Report](#66-sonarqube-report)
+  - [6.6.1 Security Vulnerabilities](#661-security-vulnerabilities)
+  - [6.6.2 Code Duplication](#662-code-duplication)
+  - [6.6.3 Code Complexity](#663-code-complexity)
+  - [6.6.4 Issues Report](#664-issues-report)
+
+---
 ## 6.1 Unit Testing
 
 For unit testing, we will be using **Jest** with **React Testing Library** as React Native comes with built-in support for Jest. React Testing Library will be used in tests to:
