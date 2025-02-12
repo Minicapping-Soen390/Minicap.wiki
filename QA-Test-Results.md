@@ -64,10 +64,11 @@ Acceptance testing is documented and approved by the **Teaching Assistant (TA).*
 
 ### System Testing Approach
 
-- Automation tools will be used to develop **system tests**.
-- Testing involves **interacting** with the system itself.
-- A **set of steps** is developed to verify the full functionality of a feature (**user story**).
-- Each system test is **recorded and stored** in the repository.
+- For End-to-End (E2E) testing, we are using Maestro with a GitHub Actions workflow to automate tests and generate GIF videos for each user test.
+- System tests are developed using automation tools to validate the overall system functionality.
+- Testing involves interacting with the system itself to verify its behavior under real-world conditions.
+- A set of steps is designed to ensure that each feature (user story) works as expected.
+- Each system test is recorded and stored in the repository for documentation and validation purposes.
 
 ---
 
