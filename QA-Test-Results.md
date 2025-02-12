@@ -14,26 +14,7 @@
 ---
 ## 6.1 Unit Testing
 
-For unit testing, we will be using **Jest** with **React Testing Library** as React Native comes with built-in support for Jest. React Testing Library will be used in tests to:
-
-- Render React Native components
-- Query elements
-- Simulate user interactions
-
-Tests will include **assertions, snapshot testing, and mocking** functions, database queries, modules, API calls, and dependencies. These tools will be used to test:
-
-- React components
-- API calls
-- Functions
-- Navigation
-
-We will also use diverse practices like **Test-Driven Development (TDD)** and testing techniques such as:
-
-- **IDM (Input Domain Model)**
-- **Monkey Testing**
-- **Graph-Based Testing**
-- **Logic Coverage**
-- **Jest**
+For unit testing, we will be using **Jest **with **React Testing Library** as React Native comes with built-in support for Jest. React Testing Library will be used in tests to render React Native components, querying elements, and simulating user interactions. Tests will include assertions, snapshot testing, and mocking functions, database queries, modules, API calls, and dependencies. We will be using these tools to test React components, API calls, functions, and navigation. We will also be using diverse practices like TDD and testing techniques like IDM, Monkey, Graph, Logic Coverage, and Jest.
 
 ### Sprint 1
 
@@ -49,6 +30,7 @@ We will also use diverse practices like **Test-Driven Development (TDD)** and te
 
 #### 📄 Unit Tests Report:
 [Unit Test Report](https://github.com/vibqetowi/Minicap/actions/runs/13272775553/job/37055902406)
+![image](https://github.com/user-attachments/assets/b1883667-6586-4b82-a4ef-015f0c306550)
 
 ---
 
@@ -57,6 +39,7 @@ We will also use diverse practices like **Test-Driven Development (TDD)** and te
 Code coverage is monitored through **Codecov**.
 
 📊 **[Codecov Report](https://app.codecov.io/gh/AsifAliKhan2001/Minicap?displayType=list)**
+![image](https://github.com/user-attachments/assets/9ba3f607-620d-424a-9d6f-7f8518c19256)
 
 ---
 
@@ -66,12 +49,13 @@ Acceptance testing is documented and approved by the **Teaching Assistant (TA).*
 
 📋 **[Acceptance Testing Document](https://docs.google.com/spreadsheets/d/18Wtc-ROJasvmf_37tXjRKmPG577I3O61qfTMKf7J0ac/edit?gid=0#gid=0)**
 
+
 ---
 
 ## 6.4 System Tests
 
 ### 🎥 Video Documentation:
-📌 **[Feature 1 System Test Video](Minicap/.github/Testing%20Documentation/Feature1.mp4)**
+📌 **[Feature 1 System Test Video](https://github.com/user-attachments/assets/179f9b9a-0a26-4690-89a4-c4d0c9610911)**
 
 ### System Testing Approach
 
