@@ -69,7 +69,7 @@ Acceptance testing is documented and approved by the **Teaching Assistant (TA).*
 
 ### System Testing Approach
 
-- For End-to-End (E2E) testing, we are using Maestro with a GitHub Actions workflow to automate tests and generate GIF videos for each user test.
+- For End-to-End (E2E) testing, we are using Maestro with a GitHub Actions workflow to automate tests (Have an issue currently with the setup) and generate GIF videos for each user test.
 - System tests are developed using automation tools to validate the overall system functionality.
 - Testing involves interacting with the system itself to verify its behavior under real-world conditions.
 - A set of steps is designed to ensure that each feature (user story) works as expected.
