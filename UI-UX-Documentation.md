@@ -189,9 +189,21 @@
 ## Wireframes <a name="wireframes"></a>
 
 #### Static Prototypes <a name="static-prototypes"></a>
-![Screen 1 - Home View  v1](https://github.com/user-attachments/assets/64be93c4-d0ae-4dae-bc63-97087bb1be29)
+![SGW Default View - Centred + Location](https://github.com/user-attachments/assets/6dbdb540-ce04-4780-89e4-c487fd666426)
 
-![Screen 2 - Map View  v1](https://github.com/user-attachments/assets/5c2e05dd-e3c8-4773-84e1-4d91ef0d3ee4)
+![Search Building - Click on Building](https://github.com/user-attachments/assets/78b842a0-63d3-4c37-9668-dc6c52dbac70)
+
+![Search Building Tab - Default View](https://github.com/user-attachments/assets/5303cd89-bb12-43d3-aa9d-eb1e4eaaf84d)
+
+![Search Building Tab - Results View](https://github.com/user-attachments/assets/b22e3b8c-5eb0-4432-b7b5-ecf78983caf3)
+
+![Class Schedule - Default View](https://github.com/user-attachments/assets/792a4974-49f9-4c4c-9b4c-8a49d0786dff)
+
+![Class Schedule - Add Task](https://github.com/user-attachments/assets/8cf388ff-44fd-4c62-8193-adbc98b76b63)
+
+![Class Schedule - Today's Schedule](https://github.com/user-attachments/assets/a02bd713-2fc8-429b-ad61-e902ca3a1ec1)
+
+![Class Schedule - Smart Itinerary](https://github.com/user-attachments/assets/58f06643-a2e7-462f-a6d4-ecdd2d0eb2dd)
 
 ### Feature 1 <a name="feature-1"></a>
 
