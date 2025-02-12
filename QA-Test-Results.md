@@ -47,6 +47,11 @@ Code coverage is monitored through **Codecov**.
 ---
 
 ## 6.3 Acceptance Testing
+1.1 - Support both SGW and Loyola Campus Maps
+1.2 - Distinguish Campus Buildings from City Buildings
+1.3 - Toggle Between SGW and Loyola Maps
+1.4 - Show Current Location Building
+1.5 - Show Additional Building Information
 
 Acceptance testing is documented and approved by the **Teaching Assistant (TA).**
 
