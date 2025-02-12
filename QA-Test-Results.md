@@ -75,7 +75,7 @@ Acceptance testing is documented and approved by the **Teaching Assistant (TA).*
 - A set of steps is designed to ensure that each feature (user story) works as expected.
 - Each system test is recorded and stored in the repository for documentation and validation purposes.
 
-
+E2E Tests: ```https://github.com/vibqetowi/Minicap/tree/End-to-end-testing/src/maestro```
 
 ### Acceptance Test GIFs
 
