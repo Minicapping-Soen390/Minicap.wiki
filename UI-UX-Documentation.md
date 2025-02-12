@@ -8,13 +8,7 @@
     * [Persona 4: Raj, The Tech-Savvy Commuter](#persona-4-raj-the-tech-savvy-commuter)
     * [Persona 5: Elena, The Stressed Student](#persona-5-elena-the-stressed-student)
 * [Wireframes](#wireframes)
-    * [Feature 1](#feature-1)
-        * [US Static Prototypes](#static-prototypes)
-        * [US 1.1 Prototype](#us-11-prototype)
-        * [US 1.2 Prototype](#us-12-prototype)
-        * [US 1.3 Prototype](#us-13-prototype)
-        * [US 1.4 Prototype](#us-14-prototype)
-        * [US 1.5 Prototype](#us-15-prototype)
+  * [Archived Wireframes](#archived-wireframes)
 
 
 ---
@@ -206,7 +200,8 @@
 |----------------------------------|----------------------------------|
 | ![Schedule Today](https://github.com/user-attachments/assets/a02bd713-2fc8-429b-ad61-e902ca3a1ec1) | ![Schedule Itinerary](https://github.com/user-attachments/assets/58f06643-a2e7-462f-a6d4-ecdd2d0eb2dd) |
 
-### Archived Wireframes (V1)
+### Archived Wireframes <a name="archived-wireframes"></a>
+#### (V1) 
 
 | User Story 1.1 | User Story 1.2 |
 |---------------|---------------|
