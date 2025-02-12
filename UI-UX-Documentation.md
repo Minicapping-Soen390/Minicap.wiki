@@ -188,13 +188,12 @@
 
 ## Wireframes <a name="wireframes"></a>
 
-### Feature 1 <a name="feature-1"></a>
-
 #### Static Prototypes <a name="static-prototypes"></a>
 ![Screen 1 - Home View  v1](https://github.com/user-attachments/assets/64be93c4-d0ae-4dae-bc63-97087bb1be29)
 
 ![Screen 2 - Map View  v1](https://github.com/user-attachments/assets/5c2e05dd-e3c8-4773-84e1-4d91ef0d3ee4)
 
+### Feature 1 <a name="feature-1"></a>
 
 #### US 1.1 Prototype <a name="us-11-prototype"></a>
 
