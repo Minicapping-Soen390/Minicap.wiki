@@ -29,9 +29,11 @@ For unit testing, we will be using **Jest **with **React Testing Library** as Re
 - **Sign-up and login features** have not been tested yet as they were not fully completed.
 
 #### 📄 Unit Tests Report:
-[Unit Test Report](https://github.com/vibqetowi/Minicap/actions/runs/13272775553/job/37055902406)
-![image](https://github.com/user-attachments/assets/b1883667-6586-4b82-a4ef-015f0c306550)
 
+- Produced by Worflow: 
+[Unit Test Report](https://github.com/vibqetowi/Minicap/actions/runs/13272775553/job/37055902406)
+- Run ```npm run test```
+![image](https://github.com/user-attachments/assets/6dbf6674-f1fb-49bd-8a85-3a6011dbe809)
 ---
 
 ## 6.2 Test Code Coverage
