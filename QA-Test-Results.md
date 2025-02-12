@@ -70,6 +70,27 @@ Acceptance testing is documented and approved by the **Teaching Assistant (TA).*
 - A set of steps is designed to ensure that each feature (user story) works as expected.
 - Each system test is recorded and stored in the repository for documentation and validation purposes.
 
+
+
+### Acceptance Test GIFs
+
+#### US 1.1
+Links to [US 1.1 issue](https://github.com/vibqetowi/Minicap/issues/20)
+
+#### US 1.2
+Links to [US 1.2 issue](https://github.com/vibqetowi/Minicap/issues/22)
+
+#### US 1.3
+Links to [US 1.3 issue](https://github.com/vibqetowi/Minicap/issues/23)
+
+#### US 1.4
+Links to [US 1.4 issue](https://github.com/vibqetowi/Minicap/issues/25)
+
+#### US 1.5
+Links to [US 1.5 issue](https://github.com/vibqetowi/Minicap/issues/24)
+
+
+
 ---
 
 ## 6.6 SonarQube Report
