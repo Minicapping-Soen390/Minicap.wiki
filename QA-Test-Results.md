@@ -58,7 +58,9 @@ Acceptance testing is documented and approved by the **Teaching Assistant (TA).*
 ## 6.4 System Tests
 
 ### 🎥 Video Documentation:
-📌 **[Feature 1 System Test Video](https://github.com/user-attachments/assets/179f9b9a-0a26-4690-89a4-c4d0c9610911)**
+📌 **[Feature 1 System Test Video](https://github.com/user-attachments/assets/18c05226-a684-4858-a7ee-be7673c9892a)**
+
+
 
 ### System Testing Approach
 
