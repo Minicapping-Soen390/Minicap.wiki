@@ -27,7 +27,7 @@ For unit testing, we will be using **Jest **with **React Testing Library** as Re
 - **20 unit tests** written covering API calls, components, and Feature 1: *Exploring the map campuses*.
 - Unit tests have been implemented for each issue in the **user stories**.
 - **Sign-up and login features** have not been tested yet as they were not fully completed.
-
+- Test folder: ```https://github.com/vibqetowi/Minicap/tree/108-ut---task-79/src/__test__```
 #### 📄 Unit Tests Report:
 
 - Produced by Worflow: 
