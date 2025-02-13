@@ -3,6 +3,7 @@ title Use Case Diagram (updated 2025-02-03)
 
 left to right direction
 skinparam packageStyle rectangle
+skinparam groupInheritance 2
 
 ' Colors
 skinparam actor {

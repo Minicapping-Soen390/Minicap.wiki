@@ -1,5 +1,8 @@
 @startuml
-title UML domain model (updated 2024-02-06)
+skinparam linetype ortho
+skinparam groupInheritance 2
+
+title UML domain model (updated 2024-02-12)
 ' --- Base Classes ---
 abstract class AuditableEntity {
   - id: ObjectId

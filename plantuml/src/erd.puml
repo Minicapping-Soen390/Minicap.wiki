@@ -1,6 +1,8 @@
 @startuml
+skinparam linetype ortho
+skinparam groupInheritance 2
 
-title ER diagram (Crow's Foot) (updated 2024-02-06)
+title ER diagram (Crow's Foot) (updated 2024-02-12)
 
 note as AuditNote
   All entities contain Audit fields:
@@ -44,7 +46,7 @@ entity "User" as User {
     data: ?
 }
 
-entity "Administrator" as Administrator {
+entity Administrator extends User{
     date_granted: Date
 }
 
@@ -59,7 +61,7 @@ entity "Event" as Event {
     recurrence: ?
 }
 
-entity "Course" as Course {
+entity Course extends Event {
     course_code: VARCHAR
     description: VARCHAR
 }
@@ -78,14 +80,14 @@ entity "Location" as Location {
     location_type: ENUM
 }
 
-entity "OutdoorLocation" as OutdoorLocation {
+entity OutdoorLocation extends Location{
     latitude: DOUBLE
     longitude: DOUBLE
     latitude_delta: DOUBLE
     longitude_delta: DOUBLE
 }
 
-entity "FloorplanLocation" as FloorplanLocation {
+entity FloorplanLocation extends Location{
     x: INT
     y: INT
 }
@@ -145,37 +147,32 @@ entity "POI" as POI {
     description: TEXT
 }
 
-' --- Inheritance ---
-Administrator --|> User
-FloorplanLocation --|> Location
-OutdoorLocation --|> Location
-Course --|> Event
 
 ' --- Relationships ---
-User "*" -- "*" Calendar : subscribes
-Calendar "1" -- "*" Event : contains
-Planner "1" -- "*" Task : contains
-User "1" -- "1" Planner : owns
-User "*" -- "0..1" Location : "current location"
-Event "*" -- "1" Location : occurs at
-Task "*" -- "1" Location : assigned to
+User }--{ Calendar : subscribes
+Calendar  --{ Event : contains
+Planner  --{ Task : contains
+User  --  Planner : owns
+User }--o{ Location : "current location"
+Event }--  Location : occurs at
+Task }--  Location : assigned to
 
-Route "1" -- "*" RouteSegment : composed of
-RouteSegment "1" -- "1" Location : starts at
-RouteSegment "1" -- "1" Location : ends at
-RouteSegment "1" -- "0..1" IndoorPath : uses
-IndoorPath "*" -- "*" FloorTransition : contains
+Route  --{ RouteSegment : composed of
+RouteSegment  --  Location : starts at
+RouteSegment  --  Location : ends at
+RouteSegment  --o{ IndoorPath : uses
+IndoorPath }--{ FloorTransition : contains
 
-Campus "1" -- "*" Building : contains
-Campus "1" -- "1" OutdoorLocation : located at
-Building "1" -- "1" OutdoorLocation : located at
-Building "1" -- "*" Floor : contains
-Floor "1" -- "*" Room : contains
-Floor "1" -- "1" Floorplan : has
-Floorplan "1" -- "*" FloorplanLocation : defines
-Room "1" -- "1" FloorplanLocation : positioned at
+Campus  --{ Building : contains
+Campus  --  OutdoorLocation : located at
+Building  --  OutdoorLocation : located at
+Building  --{ Floor : contains
+Floor  --{ Room : contains
+Floor  --  Floorplan : has
+Floorplan  --{ FloorplanLocation : defines
+Room  --  FloorplanLocation : positioned at
 
-POI "*" -- "1" Location : located at
+POI }--  Location : located at
 
 ' --- Enum Usage ---
 RouteSegment .. TransportationMode
