@@ -65,13 +65,13 @@
 
 2. Models
    - Must extend `Audit`
-   - Use `ObjectId` for references
+   - Use `string` for references
    - Define strict types
    ```typescript
    interface Entity extends Audit {
        name: string;         // Required
        description?: string; // Optional
-       parentId: ObjectId;   // Reference
+       parentId: string;   // Reference
    }
    ```
 
@@ -99,11 +99,11 @@
    ```typescript
    // Every model must extend Audit
    interface Audit {
-       _id: ObjectId;
+       _id: string;
        createdAtUTC?: Date;
        updatedAtUTC?: Date;
-       createdBy?: ObjectId;
-       updatedBy?: ObjectId;
+       createdBy?: string;
+       updatedBy?: string;
    }
    ```
 
@@ -118,7 +118,7 @@
    // Required pattern for all audit updates
    protected async updateAudit(
        existingAudit: Partial<Audit> | null, 
-       userId: ObjectId
+       userId: string
    ): Promise<Audit>
    ```
 
@@ -126,7 +126,7 @@
 1. JWT Structure
    ```typescript
    interface JWTPayload {
-       userId: ObjectId;
+       userId: string;
        roles: string[];
        exp: number;
    }

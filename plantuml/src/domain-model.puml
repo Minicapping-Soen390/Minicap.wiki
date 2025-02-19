@@ -5,11 +5,11 @@ skinparam groupInheritance 2
 title UML domain model (updated 2024-02-12)
 ' --- Base Classes ---
 abstract class AuditableEntity {
-  - id: ObjectId
+  - id: string
   - createdAtUTC: Date
   - updatedAtUTC: Date
-  - createdBy: ObjectId
-  - updatedBy: ObjectId
+  - createdBy: string
+  - updatedBy: string
 }
 
 note "All classes extend AuditableEntity" as N1

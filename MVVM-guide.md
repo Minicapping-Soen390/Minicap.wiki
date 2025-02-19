@@ -42,16 +42,16 @@ interface Building extends Audit {
   description: string;
   polygonShape?: any;  // Type TBD
   openingHours?: string;
-  floors: ObjectId; 
-  outdoorLocation: ObjectId; 
+  floors: string; 
+  outdoorLocation: string; 
 }
 ```
 
 ### 2. Repository Interface (How we access data)
 ```typescript
 interface BuildingRepository {
-  findBuildingById(id: ObjectId): Promise<Building>;
-  findBuildingsByCampus(campusId: ObjectId): Promise<Building[]>;
+  findBuildingById(id: string): Promise<Building>;
+  findBuildingsByCampus(campusId: string): Promise<Building[]>;
   getAllBuildings(): Promise<Building[]>;
 }
 ```
@@ -61,7 +61,7 @@ interface BuildingRepository {
 class BuildingViewModel extends BaseViewModel<Building> implements BuildingRepository {
   private readonly COLLECTION_NAME = "buildings";
 
-  async findBuildingById(id: ObjectId): Promise<Building> {
+  async findBuildingById(id: string): Promise<Building> {
     return this.withCollection(this.COLLECTION_NAME, async (collection) => {
       const doc = await collection.findOne({ _id: id });
       if (!doc) throw new Error(`Building with id ${id} not found`);
