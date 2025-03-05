@@ -1,18 +1,37 @@
 # Testing Plan and Report
 
 ## Table of Contents
-- [6.1 Unit Testing](#61-unit-testing)
-- [6.2 Test Code Coverage](#62-test-code-coverage)
-- [6.3 Acceptance Testing](#63-acceptance-testing)
-- [6.4 System Tests](#64-system-tests)
-- [6.6 SonarQube Report](#66-sonarqube-report)
-  - [6.6.1 Security Vulnerabilities](#661-security-vulnerabilities)
-  - [6.6.2 Code Duplication](#662-code-duplication)
-  - [6.6.3 Code Complexity](#663-code-complexity)
-  - [6.6.4 Issues Report](#664-issues-report)
+- [Release 1](#release-1)
+  - [1.6.1 Unit Testing](#161-unit-testing)
+  - [1.6.2 Test Code Coverage](#162-test-code-coverage)
+  - [1.6.3 Acceptance Testing](#163-acceptance-testing)
+  - [1.6.4 System Tests](#164-system-tests)
+  - [1.6.6 SonarQube Report](#166-sonarqube-report)
 
----
-## 6.1 Unit Testing
+- [Release 2](#release-2)
+  - [6.1 Unit Testing](#261-unit-testing)
+  - [6.2 Test Code Coverage](#262-test-code-coverage)
+  - [6.3 Acceptance Testing](#263-acceptance-testing)
+  - [6.4 System Tests](#264-system-tests)
+  - [6.5 Usability Testing](#264-system-tests)
+  - [6.6 SonarQube Report](#266-sonarqube-report)
+
+- [Acceptance Tests](#acceptance-tests)
+  - [1 - Explore Campus Map](#1---explore-campus-map)
+    - [1.1 - Support both SGW and Loyola Campus Maps](#11---support-both-sgw-and-loyola-campus-maps)
+    - [1.2 - Distinguish Campus Buildings from City Buildings](#12---distinguish-campus-buildings-from-city-buildings)
+    - [1.3 - Toggle Between SGW and Loyola Maps](#13---toggle-between-sgw-and-loyola-maps)
+    - [1.4 - Show Current Location Building](#14---show-current-location-building)
+    - [1.5 - Show Additional Building Information](#15---show-additional-building-information)
+  - [2 - Outdoor Directions](#2---outdoor-directions)
+    - [2.1 - Select Start and Destination Building for Outdoor Directions](#21---select-start-and-destination-building-for-outdoor-directions)
+    - [2.2 - Use Current Location as Start for Outdoor Directions](#22---use-current-location-as-start-for-outdoor-directions)
+    - [2.3 - Show Outdoor Directions on Map](#23---show-outdoor-directions-on-map)
+    - [2.4 - Directions from SGW to Loyola and Vice Versa](#24---directions-from-sgw-to-loyola-and-vice-versa)
+    - [2.5 - Support Multiple Transportation Modes](#25---support-multiple-transportation-modes)
+    - [2.6 - Support for the Concordia Shuttle Service Breakdown](#26---support-for-the-concordia-shuttle-service-breakdown)
+
+## 1.6.1 Unit Testing
 
 For unit testing, we will be using **Jest** with **React Testing Library** as React Native comes with built-in support for Jest. React Testing Library will be used in tests to render React Native components, querying elements, and simulating user interactions. Tests will include assertions, snapshot testing, and mocking functions, database queries, modules, API calls, and dependencies. We will be using these tools to test React components, API calls, functions, and navigation. We will also be using diverse practices like TDD and testing techniques like IDM, Monkey, Graph, Logic Coverage, and Jest.
 
@@ -36,7 +55,7 @@ For unit testing, we will be using **Jest** with **React Testing Library** as Re
 ![image](https://github.com/user-attachments/assets/6dbf6674-f1fb-49bd-8a85-3a6011dbe809)
 ---
 
-## 6.2 Test Code Coverage
+## 1.6.2 Test Code Coverage
 
 Code coverage is monitored through **Codecov**.
 
@@ -46,7 +65,7 @@ Code coverage is monitored through **Codecov**.
 
 ---
 
-## 6.3 Acceptance Testing
+## 1.6.3 Acceptance Testing
 * 1.1 - Support both SGW and Loyola Campus Maps
 * 1.2 - Distinguish Campus Buildings from City Buildings
 * 1.3 - Toggle Between SGW and Loyola Maps
@@ -60,7 +79,7 @@ Acceptance testing is documented and approved by the **Teaching Assistant (TA).*
 
 ---
 
-## 6.4 System Tests
+## 1.6.4 System Tests
 
 ### 🎥 Video Documentation:
 📌 **[Feature 1 System Test Video](https://github.com/user-attachments/assets/c2706b15-7545-45bc-bb8a-baa7ae5e55f3)**
@@ -101,28 +120,28 @@ Links to [US 1.5 issue](https://github.com/vibqetowi/Minicap/issues/24)
 
 ---
 
-## 6.6 SonarQube Report
+## 1.6.6 SonarQube Report
 
-### 🛡️ 6.6.1 Security Vulnerabilities
+### 🛡️ Security Vulnerabilities
 
 ![Picture1](https://github.com/user-attachments/assets/99e49dd7-a0a1-4196-bcb9-73f257dc7d6e)
 
 As per SonarQubes analysis, we have no security vulnerabilities in our codebase and have maintained a security rating of “A”, attributed when there are no vulnerabilities. Because we have had no vulnerabilities, we have had no need for code remediation efforts.
 
-### 🔁 6.6.2 Code Duplication
+### 🔁 Code Duplication
 
 ![Picture2](https://github.com/user-attachments/assets/ff3fb87c-c2f1-4564-bbfc-634ce0c283a0)
 
 Here we observe a duplicated code density on our overall codebase of 1.6%, with 505 duplicated lines and 23 duplicated code blocks. This is a very strong rating, as our duplication can be traced back to index.html files in our coverage module. This shows we have minimal code duplication, and for now there is no need to divert more effort into ensuring no code duplication. 
 
 
-### 📊 6.6.3 Code Complexity
+### 📊 Code Complexity
 
 ![Picture3](https://github.com/user-attachments/assets/7c034a9f-2d37-40e9-b7aa-e16c8e88515c)
 
 This graph shows our cyclomatic code complexity over time, with our complexity peaking at 384, and settling back to 243 for the latest release. The file with the biggest complexity is at 24, which means it is “complex and high risk” (Tom McCabe, Software Quality Metrics to Identify Risk). 106 of our total rating comes from our viewmodel module, 64 from our coverage module and 46 from our app module. This shows that our complexity is highly concentrated in few modules, and few key files, yet our highest file complexitiy sits at 24. As of right now this raises no flags, and no refactoring is needed.
 
-### 🛠️ 6.6.4 Issues Report
+### 🛠️ Issues Report
 
 SonarQube has identified 162 total issues on our latest release, culminating in a technical debt of 1d4h at a ratio of 0.8%. 143 of those issues originate from our coverage module. 62 of those issues are in the file ```Minicap/src/coverage/lcov-report/components/ThemedText.tsx.html``` where SonarQube flags code duplication or intentionality/consistency issues on multiple lines as an attribute which is used many times has been deprecated. This does not affect functionality, and are very minor issues. Only 21 of our SonarQube issues are marked as high severity, all of which flag a misuse of var (and to use const or let instead). As such our issues affect our clean code attribute but not our functionality or debugging needs.
 In our issues we have 5 listed as potential bugs, 4 of which state a missing ```<th>``` header to a table, and the last potential bug flagging a missing generic font family. These are quickly fixable. 
@@ -130,3 +149,72 @@ In our issues we have 5 listed as potential bugs, 4 of which state a missing ```
 ---
 
 This document provides an **overview of the testing strategy, reports, and analysis** to ensure the **quality and security** of our system throughout development.
+
+# Release 2
+
+## 2.6.1 Unit Testing
+Unit testing details for Release 2.
+
+## 2.6.2 Test Code Coverage
+Test code coverage for Release 2.
+
+## 2.6.3 Acceptance Testing
+Acceptance testing for Release 2.
+
+## 2.6.4 System Tests
+System tests for Release 2.
+
+## 2.6.5 Usability testing
+Usability tests for Release 2.
+
+## 2.6.6 SonarQube Report
+SonarQube details for Release 2.
+
+Issues report for Release 2.
+
+# Acceptance Tests
+
+## 1 - Explore Campus Map
+
+### 1.1 - Support both SGW and Loyola Campus Maps
+Details about supporting campus maps.
+
+### 1.2 - Distinguish Campus Buildings from City Buildings
+Details about distinguishing campus vs. city buildings.
+
+### 1.3 - Toggle Between SGW and Loyola Maps
+Details about toggling between maps.
+
+### 1.4 - Show Current Location Building
+Details about showing the current location.
+
+### 1.5 - Show Additional Building Information
+Details about additional building info.
+
+---
+
+## 2 - Outdoor Directions
+
+### 2.1 - Select Start and Destination Building for Outdoor Directions
+Details about selecting buildings for outdoor navigation.
+
+### 2.2 - Use Current Location as Start for Outdoor Directions
+Details about using the current location as a start point.
+
+### 2.3 - Show Outdoor Directions on Map
+Details about rendering outdoor directions.
+
+### 2.4 - Directions from SGW to Loyola and Vice Versa
+Details about directions between campuses.
+
+### 2.5 - Support Multiple Transportation Modes
+Details about different transportation modes.
+
+### 2.6 - Support for the Concordia Shuttle Service Breakdown
+Details about handling Concordia shuttle breakdowns.
+
+
+
+
+
+
