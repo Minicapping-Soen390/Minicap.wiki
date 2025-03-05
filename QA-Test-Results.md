@@ -16,21 +16,6 @@
   - [6.5 Usability Testing](#264-system-tests)
   - [6.6 SonarQube Report](#266-sonarqube-report)
 
-- [Acceptance Tests](#acceptance-tests)
-  - [1 - Explore Campus Map](#1---explore-campus-map)
-    - [1.1 - Support both SGW and Loyola Campus Maps](#11---support-both-sgw-and-loyola-campus-maps)
-    - [1.2 - Distinguish Campus Buildings from City Buildings](#12---distinguish-campus-buildings-from-city-buildings)
-    - [1.3 - Toggle Between SGW and Loyola Maps](#13---toggle-between-sgw-and-loyola-maps)
-    - [1.4 - Show Current Location Building](#14---show-current-location-building)
-    - [1.5 - Show Additional Building Information](#15---show-additional-building-information)
-  - [2 - Outdoor Directions](#2---outdoor-directions)
-    - [2.1 - Select Start and Destination Building for Outdoor Directions](#21---select-start-and-destination-building-for-outdoor-directions)
-    - [2.2 - Use Current Location as Start for Outdoor Directions](#22---use-current-location-as-start-for-outdoor-directions)
-    - [2.3 - Show Outdoor Directions on Map](#23---show-outdoor-directions-on-map)
-    - [2.4 - Directions from SGW to Loyola and Vice Versa](#24---directions-from-sgw-to-loyola-and-vice-versa)
-    - [2.5 - Support Multiple Transportation Modes](#25---support-multiple-transportation-modes)
-    - [2.6 - Support for the Concordia Shuttle Service Breakdown](#26---support-for-the-concordia-shuttle-service-breakdown)
-
 ## 1.6.1 Unit Testing
 
 For unit testing, we will be using **Jest** with **React Testing Library** as React Native comes with built-in support for Jest. React Testing Library will be used in tests to render React Native components, querying elements, and simulating user interactions. Tests will include assertions, snapshot testing, and mocking functions, database queries, modules, API calls, and dependencies. We will be using these tools to test React components, API calls, functions, and navigation. We will also be using diverse practices like TDD and testing techniques like IDM, Monkey, Graph, Logic Coverage, and Jest.
