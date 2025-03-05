@@ -1,3 +1,4 @@
+## Table of Contents
 - [Acceptance Tests](#acceptance-tests)
   - [1 - Explore Campus Map](#1---explore-campus-map)
     - [1.1 - Support both SGW and Loyola Campus Maps](#11---support-both-sgw-and-loyola-campus-maps)
