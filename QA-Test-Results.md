@@ -157,48 +157,6 @@ SonarQube details for Release 2.
 
 Issues report for Release 2.
 
-# Acceptance Tests
-
-## 1 - Explore Campus Map
-
-### 1.1 - Support both SGW and Loyola Campus Maps
-Details about supporting campus maps.
-
-### 1.2 - Distinguish Campus Buildings from City Buildings
-Details about distinguishing campus vs. city buildings.
-
-### 1.3 - Toggle Between SGW and Loyola Maps
-Details about toggling between maps.
-
-### 1.4 - Show Current Location Building
-Details about showing the current location.
-
-### 1.5 - Show Additional Building Information
-Details about additional building info.
-
----
-
-## 2 - Outdoor Directions
-
-### 2.1 - Select Start and Destination Building for Outdoor Directions
-Details about selecting buildings for outdoor navigation.
-
-### 2.2 - Use Current Location as Start for Outdoor Directions
-Details about using the current location as a start point.
-
-### 2.3 - Show Outdoor Directions on Map
-Details about rendering outdoor directions.
-
-### 2.4 - Directions from SGW to Loyola and Vice Versa
-Details about directions between campuses.
-
-### 2.5 - Support Multiple Transportation Modes
-Details about different transportation modes.
-
-### 2.6 - Support for the Concordia Shuttle Service Breakdown
-Details about handling Concordia shuttle breakdowns.
-
-
 
 
 
