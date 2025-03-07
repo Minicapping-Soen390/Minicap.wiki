@@ -39,7 +39,7 @@ All branches must be created from GitHub issues:
 Example commit message:
 
 ```
-Update README.md #4
+Update README.md
 
 The README had outdated information, so it was changed 
 to reflect recent modifications to the code.
@@ -51,29 +51,17 @@ For further reading about good practices related to commit messages: https://chr
 
 ### Making a PR
 
-1. Go to our main repo page and click on: `New pull request`
+1. Go to the issue you were assigned and open the PR from there.
 2. Base branch should be `dev` (unless you're a Scrum Master merging to `main`)
-3. Set your PR description using this template:
-
-```
-Example PR description:
-This PR references issue(s) #4
-
-Project: My Project
-```
-
+3. Set your PR description by using the repository's template.
 4. Fix any merge conflicts
 5. Requires 3 reviewer approvals before merging
-6. Once merged:
-   * Close the GitHub issue
-   * Move card to `Done` column in project board
+6. Once merged issues will be closed automatically.
 
 ### Before Merging
 
-* Follow the [commit template](#Commit-messages)
-* Squash your commits and keep only the necessary messages
 * All acceptance criteria must be met
 * Panel of Peers (Team Leads and Scrum Masters) conduct collaborative code reviews
 * Anyone can add code reviews to PRs at any time
 * Team Leads must present their team's PRs at the bi-weekly meetings
-* All Travis builds must pass before merging
+
