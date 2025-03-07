@@ -192,12 +192,21 @@
 |----------------------------------|-----------------------------------|
 | ... | ... |
 
+| Search Building Tab - Outdoor Navigation | Search Building Tab - Indoor Navigation |
+|----------------------------------|-----------------------------------|
+| ... | ... |
+
 | Class Schedule - Default View | Class Schedule - Add Task |
 |-----------------------------|--------------------------|
 | ... | ... |
 
 | Class Schedule - Today's Schedule | Class Schedule - Smart Itinerary |
 |----------------------------------|----------------------------------|
+| ... | ... |
+
+
+| Accessibility - High Contrast View | Accessibility - Wheelchair-Friendly View |
+|----------------------------------|-----------------------------------|
 | ... | ... |
 
 ### Archived Wireframes <a name="archived-wireframes"></a>
