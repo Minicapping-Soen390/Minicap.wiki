@@ -182,7 +182,26 @@
 
 ## Wireframes <a name="wireframes"></a>
 
-### Current Wireframes (V2)
+### Current Wireframes (V3)
+
+| SGW Default View - Centred + Location | Search Building - Click on Building |
+|--------------------------------------|-----------------------------------|
+|...  | ... |
+
+| Search Building Tab - Default View | Search Building Tab - Results View |
+|----------------------------------|-----------------------------------|
+| ... | ... |
+
+| Class Schedule - Default View | Class Schedule - Add Task |
+|-----------------------------|--------------------------|
+| ... | ... |
+
+| Class Schedule - Today's Schedule | Class Schedule - Smart Itinerary |
+|----------------------------------|----------------------------------|
+| ... | ... |
+
+### Archived Wireframes <a name="archived-wireframes"></a>
+#### (V2) 
 
 | SGW Default View - Centred + Location | Search Building - Click on Building |
 |--------------------------------------|-----------------------------------|
@@ -200,7 +219,7 @@
 |----------------------------------|----------------------------------|
 | ![Schedule Today](https://github.com/user-attachments/assets/a02bd713-2fc8-429b-ad61-e902ca3a1ec1) | ![Schedule Itinerary](https://github.com/user-attachments/assets/58f06643-a2e7-462f-a6d4-ecdd2d0eb2dd) |
 
-### Archived Wireframes <a name="archived-wireframes"></a>
+
 #### (V1) 
 
 | User Story 1.1 | User Story 1.2 |
