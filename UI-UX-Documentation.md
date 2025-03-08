@@ -188,19 +188,19 @@
 
 | SGW Default View - Centred + Location | High Contrast Version |
 |--------------------------------------|-----------------------------------|
-|![V3 1](https://github.com/user-attachments/assets/17531a1e-f63a-47db-95cc-80015210309d)|![V3HC 1](https://github.com/user-attachments/assets/0efaf45b-7a18-4748-81f1-9a42bfcd3658)|
+|![V3 1](https://github.com/user-attachments/assets/f628cd19-2079-4d9c-a9f9-607294805408)|![V3HC 1](https://github.com/user-attachments/assets/404251a9-09d4-4eb5-b148-010ecb86701c)|
 
 | Search Building - Click on Building | High Contrast Version |
 |----------------------------------|-----------------------------------|
-|![V3 2](https://github.com/user-attachments/assets/b4400c2a-7043-421e-9b1d-90f4a97aee4f)|![V3HC 2](https://github.com/user-attachments/assets/00108ead-4502-4418-99af-0643b10e14bd)|
+|![V3 2](https://github.com/user-attachments/assets/a65a4162-7ea0-4cac-8937-34e0c0ba4bde)|![V3HC 2](https://github.com/user-attachments/assets/628283c5-5158-4243-8b3b-cc62b2ec3bb2)|
 
 | Search Building Tab - Default View | High Contrast Version |
 |----------------------------------|-----------------------------------|
-|![V3 3](https://github.com/user-attachments/assets/7465d593-d98a-4daf-8b05-bdd86dc579b4)| ![V3HC 3](https://github.com/user-attachments/assets/939025a4-6fe7-4820-abce-72ed4f2b6db6) |
+|![V3 3](https://github.com/user-attachments/assets/7584de39-162e-4a2d-8170-7334cb7fb293)|![V3HC 3](https://github.com/user-attachments/assets/cfb642d4-22c3-4961-bd90-14a3fe0bdbfd)|
 
 | Search Building Tab - Results View | High Contrast Version |
 |-----------------------------|--------------------------|
-|![V3 5](https://github.com/user-attachments/assets/d9312f54-f7f0-4569-9b36-3b398f7f6d8b)|![V3HC 5](https://github.com/user-attachments/assets/d41da1f1-1ac1-4266-800c-ae529fc6f17c)|
+|![V3 5](https://github.com/user-attachments/assets/9a71094a-52d5-4b85-a2fd-4ca5bca81468)|![V3HC 5](https://github.com/user-attachments/assets/edf2d998-4b37-453a-899c-d6434e2be027)|
 
 
 
@@ -208,11 +208,11 @@
 
 |  | V1 | V1 - High Contrast | V2 | V2.5 | V3 | V3 - High Contrast |
 |----|----|----|----|----|----|----|
-| SGW Default View - Centred + Location |![V1 1](https://github.com/user-attachments/assets/5bcefb35-575c-44d7-ba00-2e6ea7a970cc)| ![V1HC 1](https://github.com/user-attachments/assets/a1b53691-b366-4ed6-a881-eab6ac7ea499)| ![V2 1](https://github.com/user-attachments/assets/ddd2524a-68ef-4efb-8ab2-a660e78bfc49) | N/A | ![V3 1](https://github.com/user-attachments/assets/37e46696-95ef-4c53-b6de-c1f860c08c42) | ![V3HC 1](https://github.com/user-attachments/assets/c53b729d-ecf4-4e54-939d-f25c1cada6a4) |
-| Search Building - Click on Building | ![V1 2](https://github.com/user-attachments/assets/1fbaa3fe-ccf7-469c-82d1-75ecd3bea662) | ![V1HC 2](https://github.com/user-attachments/assets/dabde2dd-bc3b-4193-bab4-bb426aab24bb) | ![V2 2](https://github.com/user-attachments/assets/afb144eb-129c-4283-9212-b3a33aeff68e) | ![V2 5 _2](https://github.com/user-attachments/assets/f4043746-89f0-46a5-b7c7-cbc6268892d9) | ![V3 2](https://github.com/user-attachments/assets/02fdb402-b95c-4e8d-89eb-637525a807f9) | ![V3HC 2](https://github.com/user-attachments/assets/e6edeed8-5ca3-4b76-91c1-64c74ed22771) |
-| Search Building Tab - Default View | N/A | N/A | ![V2 3](https://github.com/user-attachments/assets/61aae107-4c59-4a0d-92e9-0db8cce6c9ce) | ![V2 5 _3](https://github.com/user-attachments/assets/2ee45e9d-e97b-47a4-bdf0-7fff97df8852) | ![V3 3](https://github.com/user-attachments/assets/5cea68bc-ee05-43d9-bcc7-9726a4fb4140) | ![V3HC 3](https://github.com/user-attachments/assets/d40c33ff-3511-41eb-ad23-105a2eb9b3a2) |
+| SGW Default View - Centred + Location |![V1 1](https://github.com/user-attachments/assets/5bcefb35-575c-44d7-ba00-2e6ea7a970cc)| ![V1HC 1](https://github.com/user-attachments/assets/a1b53691-b366-4ed6-a881-eab6ac7ea499)| ![V2 1](https://github.com/user-attachments/assets/ddd2524a-68ef-4efb-8ab2-a660e78bfc49) | N/A | ![V3 1](https://github.com/user-attachments/assets/f628cd19-2079-4d9c-a9f9-607294805408) | ![V3HC 1](https://github.com/user-attachments/assets/404251a9-09d4-4eb5-b148-010ecb86701c) |
+| Search Building - Click on Building | ![V1 2](https://github.com/user-attachments/assets/1fbaa3fe-ccf7-469c-82d1-75ecd3bea662) | ![V1HC 2](https://github.com/user-attachments/assets/dabde2dd-bc3b-4193-bab4-bb426aab24bb) | ![V2 2](https://github.com/user-attachments/assets/afb144eb-129c-4283-9212-b3a33aeff68e) | ![V2 5 _2](https://github.com/user-attachments/assets/f4043746-89f0-46a5-b7c7-cbc6268892d9) | ![V3 2](https://github.com/user-attachments/assets/a65a4162-7ea0-4cac-8937-34e0c0ba4bde) | ![V3HC 2](https://github.com/user-attachments/assets/e6edeed8-5ca3-4b76-91c1-64c74ed22771) |
+| Search Building Tab - Default View | N/A | N/A | ![V2 3](https://github.com/user-attachments/assets/61aae107-4c59-4a0d-92e9-0db8cce6c9ce) | ![V2 5 _3](https://github.com/user-attachments/assets/2ee45e9d-e97b-47a4-bdf0-7fff97df8852) | ![V3 3](https://github.com/user-attachments/assets/5cea68bc-ee05-43d9-bcc7-9726a4fb4140) | ![V3HC 3](https://github.com/user-attachments/assets/cfb642d4-22c3-4961-bd90-14a3fe0bdbfd) |
 | Search Building Tab - Filters | N/A | N/A | N/A | ![V2 5 _4](https://github.com/user-attachments/assets/c9788da7-1fb1-46dc-aa8a-d0679712399e) | N/A | N/A |
-| Search Building Tab - Results View | N/A | N/A | ![V2 5](https://github.com/user-attachments/assets/e12fd0a7-bb1b-449a-9f11-48fd7530ac2b) | ![V2 5 _5](https://github.com/user-attachments/assets/d6743f51-e74a-4dce-9c96-0aae5ce61828) | ![V3 5](https://github.com/user-attachments/assets/3da844b2-dbee-4627-ac79-fd45dc51a34b) | ![V3HC 5](https://github.com/user-attachments/assets/58b223ac-1cb8-43f5-984b-585010be5306) |
+| Search Building Tab - Results View | N/A | N/A | ![V2 5](https://github.com/user-attachments/assets/e12fd0a7-bb1b-449a-9f11-48fd7530ac2b) | ![V2 5 _5](https://github.com/user-attachments/assets/d6743f51-e74a-4dce-9c96-0aae5ce61828) | ![V3 5](https://github.com/user-attachments/assets/9a71094a-52d5-4b85-a2fd-4ca5bca81468) | ![V3HC 5](https://github.com/user-attachments/assets/edf2d998-4b37-453a-899c-d6434e2be027) |
 | Search Building - Outdoor Navigation | N/A | N/A | N/A | N/A | ... | ... |
 | Search Building - Indoor Navigation | N/A | N/A | N/A | N/A | ... | ... |
 | Class Schedule - Default View | N/A | N/A | ![V2 8](https://github.com/user-attachments/assets/79d15074-f802-487f-aea7-1df30a0d343f) | N/A | ... | ...|
