@@ -8,6 +8,7 @@
     * [Persona 4: Raj, The Tech-Savvy Commuter](#persona-4-raj-the-tech-savvy-commuter)
     * [Persona 5: Elena, The Stressed Student](#persona-5-elena-the-stressed-student)
 * [Wireframes](#wireframes)
+  * [Design Evolution](#design-evolution)
   * [Archived Wireframes](#archived-wireframes)
 
 
@@ -208,6 +209,23 @@
 | Accessibility - High Contrast View | Accessibility - Wheelchair-Friendly View |
 |----------------------------------|-----------------------------------|
 | ... | ... |
+
+### Design Evolution <a name="design-evolution"></a>
+
+|  | V1 | V1 - High Contrast | V2 | V2.5 | V3 | V3 - High Contrast |
+|----|----|----|----|----|----|----|
+| SGW Default View - Centred + Location | ... | ... | ... | N/A | ... | ... |
+| Search Building - Click on Building | ... | ... | ... | ... | ... | ... |
+| Search Building Tab - Default View | N/A | N/A | ... | ... | ... | ... |
+| Search Building Tab - Filters | N/A | N/A | N/A | ... | N/A | N/A |
+| Search Building Tab - Results View | N/A | N/A | ... | ... | ... | ... |
+| Search Building - Outdoor Navigation | N/A | N/A | N/A | N/A | ... | ... |
+| Search Building - Indoor Navigation | N/A | N/A | N/A | N/A | ... | ... |
+| Class Schedule - Default View | N/A | N/A | ... | N/A | ... | ... |
+| Class Schedule - Add Task | N/A | N/A | ... | N/A | ... | ... |
+| Class Schedule - Today's Schedule | N/A | N/A | ... | N/A | ... | ... |
+| Class Schedule - Smart Itinerary | N/A | N/A | ... | N/A | ... | ... |
+
 
 ### Archived Wireframes <a name="archived-wireframes"></a>
 #### (V2) 
