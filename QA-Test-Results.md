@@ -13,7 +13,7 @@
   - [6.2 Test Code Coverage](#262-test-code-coverage)
   - [6.3 Acceptance Testing](#263-acceptance-testing)
   - [6.4 System Tests](#264-system-tests)
-  - [6.5 Usability Testing](#264-system-tests)
+  - [6.5 Usability Testing](#265-system-tests)
   - [6.6 SonarQube Report](#266-sonarqube-report)
 
 ## 1.6.1 Unit Testing
