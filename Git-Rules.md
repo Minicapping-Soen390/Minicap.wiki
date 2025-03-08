@@ -49,6 +49,8 @@ For further reading about good practices related to commit messages: https://chr
 
 ## Pull Request (PR) Process
 
+This is a great example of a properly filled out PR [link](https://github.com/Minicapping-Soen390/Minicap/pull/181)
+
 ### Making a PR
 
 1. Go to the issue you were assigned and open the PR from there.
@@ -64,4 +66,3 @@ For further reading about good practices related to commit messages: https://chr
 * Panel of Peers (Team Leads and Scrum Masters) conduct collaborative code reviews
 * Anyone can add code reviews to PRs at any time
 * Team Leads must present their team's PRs at the bi-weekly meetings
-
