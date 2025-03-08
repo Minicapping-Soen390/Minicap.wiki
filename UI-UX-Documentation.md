@@ -212,21 +212,19 @@
 
 ### Design Evolution <a name="design-evolution"></a>
 
-
-
 |  | V1 | V1 - High Contrast | V2 | V2.5 | V3 | V3 - High Contrast |
 |----|----|----|----|----|----|----|
 | SGW Default View - Centred + Location |![V1 1](https://github.com/user-attachments/assets/5bcefb35-575c-44d7-ba00-2e6ea7a970cc)| ![V1HC 1](https://github.com/user-attachments/assets/a1b53691-b366-4ed6-a881-eab6ac7ea499)| ![V2 1](https://github.com/user-attachments/assets/ddd2524a-68ef-4efb-8ab2-a660e78bfc49) | N/A | ![V3 1](https://github.com/user-attachments/assets/37e46696-95ef-4c53-b6de-c1f860c08c42) | ![V3HC 1](https://github.com/user-attachments/assets/c53b729d-ecf4-4e54-939d-f25c1cada6a4) |
 | Search Building - Click on Building | ![V1 2](https://github.com/user-attachments/assets/1fbaa3fe-ccf7-469c-82d1-75ecd3bea662) | ![V1HC 2](https://github.com/user-attachments/assets/dabde2dd-bc3b-4193-bab4-bb426aab24bb) | ![V2 2](https://github.com/user-attachments/assets/afb144eb-129c-4283-9212-b3a33aeff68e) | ![V2 5 _2](https://github.com/user-attachments/assets/f4043746-89f0-46a5-b7c7-cbc6268892d9) | ![V3 2](https://github.com/user-attachments/assets/02fdb402-b95c-4e8d-89eb-637525a807f9) | ![V3HC 2](https://github.com/user-attachments/assets/e6edeed8-5ca3-4b76-91c1-64c74ed22771) |
-| Search Building Tab - Default View | N/A | N/A | ... | ... | ... | ... |
-| Search Building Tab - Filters | N/A | N/A | N/A | ... | N/A | N/A |
-| Search Building Tab - Results View | N/A | N/A | ... | ... | ... | ... |
+| Search Building Tab - Default View | N/A | N/A | ![V2 3](https://github.com/user-attachments/assets/61aae107-4c59-4a0d-92e9-0db8cce6c9ce) | ![V2 5 _3](https://github.com/user-attachments/assets/2ee45e9d-e97b-47a4-bdf0-7fff97df8852) | ![V3 3](https://github.com/user-attachments/assets/5cea68bc-ee05-43d9-bcc7-9726a4fb4140) | ![V3HC 3](https://github.com/user-attachments/assets/d40c33ff-3511-41eb-ad23-105a2eb9b3a2) |
+| Search Building Tab - Filters | N/A | N/A | N/A | ![V2 5 _4](https://github.com/user-attachments/assets/c9788da7-1fb1-46dc-aa8a-d0679712399e) | N/A | N/A |
+| Search Building Tab - Results View | N/A | N/A | ![V2 5](https://github.com/user-attachments/assets/e12fd0a7-bb1b-449a-9f11-48fd7530ac2b) | ![V2 5 _5](https://github.com/user-attachments/assets/d6743f51-e74a-4dce-9c96-0aae5ce61828) | ![V3 5](https://github.com/user-attachments/assets/3da844b2-dbee-4627-ac79-fd45dc51a34b) | ![V3HC 5](https://github.com/user-attachments/assets/58b223ac-1cb8-43f5-984b-585010be5306) |
 | Search Building - Outdoor Navigation | N/A | N/A | N/A | N/A | ... | ... |
 | Search Building - Indoor Navigation | N/A | N/A | N/A | N/A | ... | ... |
-| Class Schedule - Default View | N/A | N/A | ... | N/A | ... | ... |
-| Class Schedule - Add Task | N/A | N/A | ... | N/A | ... | ... |
-| Class Schedule - Today's Schedule | N/A | N/A | ... | N/A | ... | ... |
-| Class Schedule - Smart Itinerary | N/A | N/A | ... | N/A | ... | ... |
+| Class Schedule - Default View | N/A | N/A | ![V2 8](https://github.com/user-attachments/assets/79d15074-f802-487f-aea7-1df30a0d343f) | N/A | ... | ...|
+| Class Schedule - Add Task | N/A | N/A | ![V2 9](https://github.com/user-attachments/assets/c1d0a1be-0bb1-473d-844d-96692e35a36b) | N/A | ... | ... |
+| Class Schedule - Today's Schedule | N/A | N/A | ![V2 10](https://github.com/user-attachments/assets/e72a06c1-f7c2-47f4-a815-4ba956ea3b05) | N/A | ... | ... |
+| Class Schedule - Smart Itinerary | N/A | N/A | ![V2 11](https://github.com/user-attachments/assets/f2577aa4-f03a-4b57-9064-0de3ac64ae32) | N/A | ... | ... |
 
 
 ### Archived Wireframes <a name="archived-wireframes"></a>
