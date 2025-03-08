@@ -212,10 +212,12 @@
 
 ### Design Evolution <a name="design-evolution"></a>
 
+
+
 |  | V1 | V1 - High Contrast | V2 | V2.5 | V3 | V3 - High Contrast |
 |----|----|----|----|----|----|----|
-| SGW Default View - Centred + Location | ... | ... | ... | N/A | ... | ... |
-| Search Building - Click on Building | ... | ... | ... | ... | ... | ... |
+| SGW Default View - Centred + Location |![V1 1](https://github.com/user-attachments/assets/5bcefb35-575c-44d7-ba00-2e6ea7a970cc)| ![V1HC 1](https://github.com/user-attachments/assets/a1b53691-b366-4ed6-a881-eab6ac7ea499)| ![V2 1](https://github.com/user-attachments/assets/ddd2524a-68ef-4efb-8ab2-a660e78bfc49) | N/A | ![V3 1](https://github.com/user-attachments/assets/37e46696-95ef-4c53-b6de-c1f860c08c42) | ![V3HC 1](https://github.com/user-attachments/assets/c53b729d-ecf4-4e54-939d-f25c1cada6a4) |
+| Search Building - Click on Building | ![V1 2](https://github.com/user-attachments/assets/1fbaa3fe-ccf7-469c-82d1-75ecd3bea662) | ![V1HC 2](https://github.com/user-attachments/assets/dabde2dd-bc3b-4193-bab4-bb426aab24bb) | ![V2 2](https://github.com/user-attachments/assets/afb144eb-129c-4283-9212-b3a33aeff68e) | ![V2 5 _2](https://github.com/user-attachments/assets/f4043746-89f0-46a5-b7c7-cbc6268892d9) | ![V3 2](https://github.com/user-attachments/assets/02fdb402-b95c-4e8d-89eb-637525a807f9) | ![V3HC 2](https://github.com/user-attachments/assets/e6edeed8-5ca3-4b76-91c1-64c74ed22771) |
 | Search Building Tab - Default View | N/A | N/A | ... | ... | ... | ... |
 | Search Building Tab - Filters | N/A | N/A | N/A | ... | N/A | N/A |
 | Search Building Tab - Results View | N/A | N/A | ... | ... | ... | ... |
