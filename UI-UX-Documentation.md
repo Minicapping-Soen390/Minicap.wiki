@@ -8,6 +8,7 @@
     * [Persona 4: Raj, The Tech-Savvy Commuter](#persona-4-raj-the-tech-savvy-commuter)
     * [Persona 5: Elena, The Stressed Student](#persona-5-elena-the-stressed-student)
 * [Wireframes](#wireframes)
+  * [Current Wireframes](#current-wireframes)
   * [Design Evolution](#design-evolution)
   * [Archived Wireframes](#archived-wireframes)
 
@@ -183,32 +184,25 @@
 
 ## Wireframes <a name="wireframes"></a>
 
-### Current Wireframes (V3)
+### Current Wireframes (V3) <a name="current-wireframes"></a>
 
-| SGW Default View - Centred + Location | Search Building - Click on Building |
+| SGW Default View - Centred + Location | High Contrast Version |
 |--------------------------------------|-----------------------------------|
-|...  | ... |
+|![V3 1](https://github.com/user-attachments/assets/17531a1e-f63a-47db-95cc-80015210309d)|![V3HC 1](https://github.com/user-attachments/assets/0efaf45b-7a18-4748-81f1-9a42bfcd3658)|
 
-| Search Building Tab - Default View | Search Building Tab - Results View |
+| Search Building - Click on Building | High Contrast Version |
 |----------------------------------|-----------------------------------|
-| ... | ... |
+|![V3 2](https://github.com/user-attachments/assets/b4400c2a-7043-421e-9b1d-90f4a97aee4f)|![V3HC 2](https://github.com/user-attachments/assets/00108ead-4502-4418-99af-0643b10e14bd)|
 
-| Search Building Tab - Outdoor Navigation | Search Building Tab - Indoor Navigation |
+| Search Building Tab - Default View | High Contrast Version |
 |----------------------------------|-----------------------------------|
-| ... | ... |
+|![V3 3](https://github.com/user-attachments/assets/7465d593-d98a-4daf-8b05-bdd86dc579b4)| ![V3HC 3](https://github.com/user-attachments/assets/939025a4-6fe7-4820-abce-72ed4f2b6db6) |
 
-| Class Schedule - Default View | Class Schedule - Add Task |
+| Search Building Tab - Results View | High Contrast Version |
 |-----------------------------|--------------------------|
-| ... | ... |
-
-| Class Schedule - Today's Schedule | Class Schedule - Smart Itinerary |
-|----------------------------------|----------------------------------|
-| ... | ... |
+|![V3 5](https://github.com/user-attachments/assets/d9312f54-f7f0-4569-9b36-3b398f7f6d8b)|![V3HC 5](https://github.com/user-attachments/assets/d41da1f1-1ac1-4266-800c-ae529fc6f17c)|
 
 
-| Accessibility - High Contrast View | Accessibility - Wheelchair-Friendly View |
-|----------------------------------|-----------------------------------|
-| ... | ... |
 
 ### Design Evolution <a name="design-evolution"></a>
 
