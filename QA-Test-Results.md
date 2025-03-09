@@ -189,8 +189,8 @@ For unit testing, **Jest** with **React Testing Library** is used as React Nativ
 **Exception handling and error scenarios**
 
 ![image](https://github.com/user-attachments/assets/48bd1df3-481e-4747-bc97-6765ce100496)
-![image](https://github.com/user-attachments/assets/ff85d3a2-eebd-463b-abb8-ad278c28cf48)
-![image](https://github.com/user-attachments/assets/c9f70afc-b731-4cdd-bdcd-a859e01d26b3)
+![image](https://github.com/user-attachments/assets/60ef0b1f-f6d4-4142-a222-8de81f83d411)
+![image](https://github.com/user-attachments/assets/600a7792-b161-4658-aa26-52d0c4386522)
 
 
 ## 2.6.3 Acceptance Testing
