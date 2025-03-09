@@ -167,23 +167,29 @@ For unit testing, **Jest** with **React Testing Library** is used as React Nativ
 - Navigation and Component Testing  
 
 **Sprint 3**
-- **Additional 5 Unit Tests** added for:
-- **Search and filtering buildings**  
-- **Error handling for incorrect user inputs**  
-- **Mocked API failure scenarios**  
-- **Due to constant modification of CampusMap.tsx and refactoring, many tests that were broken were fixed.**
+- Additional 5 Unit Tests** added for:
+- Search and filtering buildings
+- Error handling for incorrect user inputs
+- Mocked API failure scenarios
+- Due to constant modification of CampusMap.tsx and refactoring, many tests that were broken were fixed.
 
 **Sprint 4**
 
-- **16 More Unit Tests** for testing components and edge cases and to cover unexpected cases
-- **Memory leak checks for React Native components**  
+- 16 More Unit Tests for testing components and edge cases and to cover unexpected cases
+- Memory leak checks for React Native components
 - Checked for token expiration handling  
 - Ensured secure API communication using mocks  
 
 ![image](https://github.com/user-attachments/assets/c668d778-1861-409c-b317-01353c2c4ddb)
 
 ## 2.6.2 Test Code Coverage
+
+**Untested Parts:**
+**Google Calendar (native component; requires E2E testing)**
+**Exception handling and error scenarios**
+
 ![image](https://github.com/user-attachments/assets/48bd1df3-481e-4747-bc97-6765ce100496)
+
 
 ## 2.6.3 Acceptance Testing
 Acceptance testing for Release 2.
