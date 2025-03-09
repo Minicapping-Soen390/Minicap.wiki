@@ -137,11 +137,56 @@ This document provides an **overview of the testing strategy, reports, and analy
 
 # Release 2
 
+90% with 7 Test Suites and 36 Unit Tests
+- **Workflows Used**: CodeCov, UT Reports
+- **Untested Parts**:  
+  - Google Calendar (native component; requires E2E testing)  
+  - Exception handling and error scenarios  
+---
+**Tested Features** (User Stories: Edge Cases, Assumptions, Mocking)
+
+**User Stories Covered**
+- ✅ **1.1** - Support both SGW and Loyola Campus Maps  
+- ✅ **1.2** - Distinguish Campus Buildings from City Buildings  
+- ✅ **1.3** - Toggle Between SGW and Loyola Maps  
+- ✅ **1.4** - Show Current Location Building  
+- ✅ **1.5** - Show Additional Building Information  
+- ✅ **2.X** - Search Building feature
+
 ## 2.6.1 Unit Testing
-Unit testing details for Release 2.
+
+For unit testing, **Jest** with **React Testing Library** is used as React Native has built-in support for Jest.  
+
+### React Testing Library Usage:
+- Rendering React Native components  
+- Querying elements and simulating user interactions  
+
+### Test Types:
+- Assertions, Snapshot Testing  
+- Mocking (Functions, Database Queries, Modules, API Calls, and Dependencies)  
+- Navigation and Component Testing  
+
+## Sprint 3
+- **Additional 5 Unit Tests** added for:
+- **Search and filtering buildings**  
+- **Error handling for incorrect user inputs**  
+- **Mocked API failure scenarios**  
+- **Due to constant modification of CampusMap.tsx and refactoring, many tests that were broken were fixed.**
+
+---
+
+## Sprint 4
+
+- **16 More Unit Tests** for testing components and edge cases and to cover unexpected cases
+- **Memory leak checks for React Native components**  
+- Checked for token expiration handling  
+- Ensured secure API communication using mocks  
+
+![image](https://github.com/user-attachments/assets/c668d778-1861-409c-b317-01353c2c4ddb)
 
 ## 2.6.2 Test Code Coverage
 Test code coverage for Release 2.
+![image](https://github.com/user-attachments/assets/48bd1df3-481e-4747-bc97-6765ce100496)
 
 ## 2.6.3 Acceptance Testing
 Acceptance testing for Release 2.
