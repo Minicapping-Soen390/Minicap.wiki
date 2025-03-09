@@ -155,7 +155,8 @@ This document provides an **overview of the testing strategy, reports, and analy
 
 ## 2.6.1 Unit Testing
 
-For unit testing, **Jest** with **React Testing Library** is used as React Native has built-in support for Jest.  
+For unit testing, **Jest** with **React Testing Library** is used as React Native has built-in support for Jest. 
+You can find the test folder: https://github.com/Minicapping-Soen390/Minicap/tree/dev/src/__test__
 
 ### React Testing Library Usage:
 - Rendering React Native components  
@@ -203,9 +204,10 @@ System tests for Release 2.
 Usability tests for Release 2.
 
 ## 2.6.6 SonarQube Report
-SonarQube details for Release 2.
 
-Issues report for Release 2.
+**Please read R1 first: [1.6.6 SonarQube Report](#166-sonarqube-report)**
+
+During the last release, theSonarQube has identified 162 total issues on our latest release, culminating in a technical debt of 1d4h at a ratio of 0.8%. 143 of those issues originate from our coverage module. The coverage module
 
 
 
