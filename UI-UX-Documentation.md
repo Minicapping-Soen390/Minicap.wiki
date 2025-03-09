@@ -202,6 +202,9 @@
 |-----------------------------|--------------------------|
 |![V3 5](https://github.com/user-attachments/assets/9a71094a-52d5-4b85-a2fd-4ca5bca81468)|![V3HC 5](https://github.com/user-attachments/assets/edf2d998-4b37-453a-899c-d6434e2be027)|
 
+| Outdoor Navigation | High Contrast Version |
+|-----------------------------|--------------------------|
+| ![V3 6](https://github.com/user-attachments/assets/f96fb70e-542d-4f14-a03a-ccbdd90e336b) | ![V3HC 6](https://github.com/user-attachments/assets/f96fb70e-542d-4f14-a03a-ccbdd90e336b) |
 
 
 ### Design Evolution <a name="design-evolution"></a>
@@ -213,7 +216,7 @@
 | Search Building Tab - Default View | N/A | N/A | ![V2 3](https://github.com/user-attachments/assets/61aae107-4c59-4a0d-92e9-0db8cce6c9ce) | ![V2 5 _3](https://github.com/user-attachments/assets/2ee45e9d-e97b-47a4-bdf0-7fff97df8852) | ![V3 3](https://github.com/user-attachments/assets/5cea68bc-ee05-43d9-bcc7-9726a4fb4140) | ![V3HC 3](https://github.com/user-attachments/assets/cfb642d4-22c3-4961-bd90-14a3fe0bdbfd) |
 | Search Building Tab - Filters | N/A | N/A | N/A | ![V2 5 _4](https://github.com/user-attachments/assets/c9788da7-1fb1-46dc-aa8a-d0679712399e) | N/A | N/A |
 | Search Building Tab - Results View | N/A | N/A | ![V2 5](https://github.com/user-attachments/assets/e12fd0a7-bb1b-449a-9f11-48fd7530ac2b) | ![V2 5 _5](https://github.com/user-attachments/assets/d6743f51-e74a-4dce-9c96-0aae5ce61828) | ![V3 5](https://github.com/user-attachments/assets/9a71094a-52d5-4b85-a2fd-4ca5bca81468) | ![V3HC 5](https://github.com/user-attachments/assets/edf2d998-4b37-453a-899c-d6434e2be027) |
-| Search Building - Outdoor Navigation | N/A | N/A | N/A | N/A | ... | ... |
+| Search Building - Outdoor Navigation | N/A | N/A | N/A | N/A | ![V3 6](https://github.com/user-attachments/assets/f96fb70e-542d-4f14-a03a-ccbdd90e336b) | ![V3HC 6](https://github.com/user-attachments/assets/f96fb70e-542d-4f14-a03a-ccbdd90e336b) |
 | Search Building - Indoor Navigation | N/A | N/A | N/A | N/A | ... | ... |
 | Class Schedule - Default View | N/A | N/A | ![V2 8](https://github.com/user-attachments/assets/79d15074-f802-487f-aea7-1df30a0d343f) | N/A | ... | ...|
 | Class Schedule - Add Task | N/A | N/A | ![V2 9](https://github.com/user-attachments/assets/c1d0a1be-0bb1-473d-844d-96692e35a36b) | N/A | ... | ... |
