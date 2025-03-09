@@ -112,8 +112,7 @@ class Enrollment {
   grade: String
 }
 
-Student "1" -- "many" Enrollment
-Enrollment "many" -- "1" Course
+(Student,Course) ..Enrollment
 @enduml
 ```
 

@@ -58,6 +58,7 @@ npx expo install --check
 ### Deploying to a Device/Emulator
 
 #### Using an Android Emulator:
+
 1. Open Android Studio
 2. Start an Android emulator
 3. Drag & drop the APK file into the emulator window
@@ -65,6 +66,7 @@ npx expo install --check
 5. Launch the app
 
 #### Using a Physical Android Device:
+
 1. Download the APK file: [Example APK](https://expo.dev/artifacts/eas/8WEZKRbuBgo9Lf28Mp7AGp.apk)
 2. Transfer the APK to your device
 3. Enable "Install from unknown sources" in device settings
@@ -89,6 +91,7 @@ npx expo run:android
 ## Troubleshooting
 
 For issues with deployment:
+
 1. Check the EAS build logs in the Expo dashboard
 2. Verify your environment variables are correctly configured
 3. Make sure all dependencies are properly installed
