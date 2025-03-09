@@ -1,9 +1,12 @@
 @startuml
 skinparam componentStyle uml2
 
+title Component Diagram (updated 2025-03-09)
+
 ' Define Components
 component "User" <<Component>>
 component "Location" <<Infrastructure>>
+component "GoogleMapsAPI" <<ExternalService>>
 component "TransportationMode" <<Infrastructure>>
 component "Route" <<Component>>
 component "Campus" <<Component>>
@@ -16,25 +19,34 @@ component "POI" <<Component>>
 component "Floor" <<Infrastructure>>
 component "AccessibilityInfo" <<Component>>
 component "Room" <<Infrastructure>>
+component "IndoorRouteService" <<Component>> as Route
+component "OutdoorRouteService" <<ExternalAdapter>> as OutdoorRoute
 
 ' Arrange components in a grid to ensure straight connections
 User -right-> Location : "locates"
+Location -right-> GoogleMapsAPI : "references"
 User -down-> TransportationMode 
-TransportationMode -down-> Route 
+TransportationMode -down-> Route : "for indoor\nnavigation"
 User -right-> Campus : "accesses"
 Campus -right-> Building 
 User -right-> MapAPI : "uses"
+MapAPI -down-> GoogleMapsAPI : "integrates"
+MapAPI --> OutdoorRoute : "uses"
+MapAPI --> Route : "uses"
 User -down-> Calendar : "schedules"
 Calendar -right-> Event 
 Building -down-> Room 
 Building -down-> Floor 
 Floor -down-> AccessibilityInfo : "supports"
+Floor --> Route : "provides\nfloorplan data"
 AccessibilityInfo -right-> Building
 User -right-> Task 
 User -down-> POI 
 POI -right-> Route : "leads to"
 POI -right-> Building
 MapAPI -right-> Campus 
+OutdoorRoute -right-> GoogleMapsAPI : "delegates to"
+User -right-> OutdoorRoute : "requests\noutdoor\nroutes"
 
 ' Simplify connections to avoid overlaps and zigzags
 skinparam linetype ortho

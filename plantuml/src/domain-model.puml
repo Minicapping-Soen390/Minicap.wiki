@@ -2,14 +2,10 @@
 skinparam linetype ortho
 skinparam groupInheritance 2
 
-title UML domain model (updated 2024-02-12)
+title UML domain model (updated 2025-03-09)
 ' --- Base Classes ---
 abstract class AuditableEntity {
   - _id: string
-  - createdAtUTC: Date
-  - updatedAtUTC: Date
-  - createdBy: string
-  - updatedBy: string
 }
 
 note "All classes extend AuditableEntity" as N1
@@ -20,12 +16,11 @@ abstract class Location  {
     + getLocation(): Location
 }
 
-class OutdoorLocation extends Location {
-    - latitude: Double
-    - longitude: Double
-    - latitudeDelta: Double
-    - longitudeDelta: Double
-    + getCoordinates(): Coordinates
+class GoogleMapsLocation extends Location {
+    - placeId: String
+    - reference: String
+    - name: String
+    + getGoogleMapsReference(): String
 }
 
 class FloorplanLocation extends Location {
@@ -77,19 +72,19 @@ class Planner  {
 }
 
 ' --- Routes ---
-class Route  {
+class IndoorRoute {
     - accessible: Boolean
-    + calculatePath(): void
+    + calculateIndoorPath(): void
 }
 
-class RouteSegment  {
+class IndoorRouteSegment {
     - transportationMode: TransportationMode
     - usageCount: Int
     - path: String
     - order: Int
 }
 
-class IndoorPath  {
+class IndoorPath {
     - nodeIds: String
 }
 
@@ -130,10 +125,10 @@ class POI  {
 
 ' --- Weather ---
 class Weather  {
-    - latitude: Double
-    - longitude: Double
     - forecast: ForecastData
+    + getForecastForLocation(location: GoogleMapsLocation): ForecastData
 }
+
 
 ' --- Relationships ---
 User "1" -- "1" Planner
@@ -142,10 +137,10 @@ Calendar "1" -- "*" Event
 Planner "1" -- "*" Task
 User "*" -- "0..1" Location : current location
 
-Route "1" -- "*" RouteSegment
-RouteSegment "1" -- "1" Location : starts
-RouteSegment "1" -- "1" Location : ends
-RouteSegment "1" -- "0..1" IndoorPath
+IndoorRoute "1" -- "*" IndoorRouteSegment
+IndoorRouteSegment "1" -- "1" FloorplanLocation : starts
+IndoorRouteSegment "1" -- "1" FloorplanLocation : ends
+IndoorRouteSegment "1" -- "0..1" IndoorPath
 
 Campus "1" -- "*" Building
 Building "1" -- "*" Floor
@@ -155,8 +150,8 @@ Room "1" -- "1" FloorplanLocation
 
 POI "*" -- "1" Location
 
-Building "1" -- "1" OutdoorLocation
-Campus "1" -- "1" OutdoorLocation
+Building "1" -- "1" GoogleMapsLocation
+Campus "1" -- "1" GoogleMapsLocation
 Event "*" -- "1" Location
 Task "*" -- "1" Location
 

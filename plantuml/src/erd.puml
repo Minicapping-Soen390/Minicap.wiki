@@ -2,15 +2,10 @@
 skinparam linetype ortho
 skinparam groupInheritance 2
 
-title ER diagram (Crow's Foot) (updated 2024-02-12)
+title ER diagram (Crow's Foot) (updated 2025-03-09)
 
 note as AuditNote
-  All entities contain Audit fields:
-  - _id: string
-  - createdAtUTC: Date
-  - updatedAtUTC: Date
-  - createdBy: string
-  - updatedBy: string
+  All entities contains _id: string
 end note
 
 enum TransportationMode {
@@ -34,7 +29,7 @@ enum POICategory {
 }
 
 enum LocationType {
-    OUTDOOR
+    GOOGLE_MAPS
     FLOORPLAN
 }
 
@@ -80,11 +75,10 @@ entity "Location" as Location {
     location_type: ENUM
 }
 
-entity OutdoorLocation extends Location{
-    latitude: DOUBLE
-    longitude: DOUBLE
-    latitude_delta: DOUBLE
-    longitude_delta: DOUBLE
+entity GoogleMapsLocation extends Location{
+    place_id: VARCHAR
+    reference: VARCHAR
+    name: VARCHAR
 }
 
 entity FloorplanLocation extends Location{
@@ -92,12 +86,12 @@ entity FloorplanLocation extends Location{
     y: INT
 }
 
-entity "Route" as Route {
+entity IndoorRoute {
     accessible: BOOLEAN
     data: ?
 }
 
-entity "RouteSegment" as RouteSegment {
+entity IndoorRouteSegment {
     usage_count: INT
     transportation_mode: ENUM
     path: ?
@@ -157,15 +151,14 @@ User }--o{ Location : "current location"
 Event }--  Location : occurs at
 Task }--  Location : assigned to
 
-Route  --{ RouteSegment : composed of
-RouteSegment  --  Location : starts at
-RouteSegment  --  Location : ends at
-RouteSegment  --o{ IndoorPath : uses
+IndoorRoute  *-- IndoorRouteSegment : composed of
+IndoorRouteSegment  --  FloorplanLocation : starts at
+IndoorRouteSegment  --  FloorplanLocation : ends at
+IndoorRouteSegment  --o{ IndoorPath : uses
 IndoorPath }--{ FloorTransition : contains
 
-Campus  --{ Building : contains
-Campus  --  OutdoorLocation : located at
-Building  --  OutdoorLocation : located at
+Campus  --  GoogleMapsLocation : located at
+Building  --  GoogleMapsLocation : located at
 Building  --{ Floor : contains
 Floor  --{ Room : contains
 Floor  --  Floorplan : has
@@ -174,8 +167,11 @@ Room  --  FloorplanLocation : positioned at
 
 POI }--  Location : located at
 
+' Additional relationship to clarify Google Maps usage
+GoogleMapsLocation .. "external" : "routes via\nGoogle Maps API"
+
 ' --- Enum Usage ---
-RouteSegment .. TransportationMode
+IndoorRouteSegment .. TransportationMode
 FloorTransition .. TransportationMode
 POI .. POICategory
 Location .. LocationType

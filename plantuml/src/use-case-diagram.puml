@@ -1,5 +1,5 @@
 @startuml
-title Use Case Diagram (updated 2025-02-03)
+title Use Case Diagram (updated 2025-03-09)
 
 left to right direction
 skinparam packageStyle rectangle
@@ -49,9 +49,6 @@ rectangle "Registered User Features" #E3F2FD {
       usecase "viewTasks" as viewTasks
       usecase "createTasks" as createTasks
       usecase "deleteTask" as deleteTask
-      usecase "viewEvents" as viewEvents
-      usecase "createEvent" as createEvent
-      usecase "deleteEvent" as deleteEvent
       usecase "manageProfile" as manageProfile
       usecase "managePlanner" as managePlanner
       usecase "manageCalendar" as manageCalendar
@@ -87,12 +84,10 @@ rectangle "All Users"{
 guest -[#2E8B57]-> login
 guest -[#2E8B57]-> register
 guest -[#2E8B57]-> getNavigation
-guest -[#2E8B57]-> viewCampusMap
 
 ' User connections (blue)
 user -[#4169E1]-> getOptimizedNavigation
 user -[#4169E1]-> manageProfile
-user -[#4169E1]-> viewCampusMap
 
 ' Admin connections (red)
 admin -[#8B0000]-> manageBuildingInfo
@@ -100,29 +95,29 @@ admin -[#8B0000]-> updatePOIData
 admin -[#8B0000]-> manageSystem
 admin -[#8B0000]-> manageUserData
 
-' Include relationships (colored in blue)
-manageProfile ..> managePlanner : include
-manageProfile ..> manageCalendar : include
-managePlanner ..> createTasks : include
-managePlanner ..> viewTasks : include
-managePlanner ..> deleteTask : include
-manageCalendar ..> viewEvents : include
-manageCalendar ..> createEvent : include
-manageCalendar ..> deleteEvent : include
-manageCalendar ..> viewClassSchedule : include
-manageCalendar ..> importExternalCalendar : include
+' Previous relationships with PROPERLY reversed arrows (completely reversed declarations)
+managePlanner ..> manageProfile : extends
+manageCalendar ..> manageProfile : extends
+createTasks ..> managePlanner : extends
+viewTasks ..> managePlanner : extends
+deleteTask ..> managePlanner : extends
+viewClassSchedule ..> manageCalendar : extends
+importExternalCalendar ..> manageCalendar : extends
 
-viewCampusMap ..> searchPOIs : include
-viewCampusMap ..> checkWeather : include
-viewCampusMap ..> viewBuildingDetails : include
-viewCampusMap ..> viewFloorplan : include
+searchPOIs ..> viewCampusMap : extends
+checkWeather ..> viewCampusMap : extends
+viewBuildingDetails ..> viewCampusMap : extends
+viewFloorplan ..> viewCampusMap : extends
 
-getOptimizedNavigation ..> viewTasks : include
+ getOptimizedNavigation ..> viewTasks: includes
+ getNavigation ..> viewCampusMap: includes
 
-' Extend relationships (colored in brown)
+' Extend relationships for getNavigation (these remain unchanged)
 findIndoorRoute ..[#8B4513]> getNavigation : extends
 findOutdoorRoute ..[#8B4513]> getNavigation : extends
 findAccessibleRoute ..[#8B4513]> getNavigation : extends
 getOptimizedNavigation ..[#8B4513]> getNavigation : extends
+
+
 
 @enduml
