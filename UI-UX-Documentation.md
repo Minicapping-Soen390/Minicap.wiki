@@ -206,6 +206,13 @@
 |-----------------------------|--------------------------|
 | ![V3 6](https://github.com/user-attachments/assets/f96fb70e-542d-4f14-a03a-ccbdd90e336b) | ![V3HC 6](https://github.com/user-attachments/assets/f96fb70e-542d-4f14-a03a-ccbdd90e336b) |
 
+| Class Schedule - Default View | High Contrast Version |
+|-----------------------------|--------------------------|
+| ![V3 8](https://github.com/user-attachments/assets/39914d66-fd16-4a7e-8040-5a3a86c1fc60) | ![V3HC 8](https://github.com/user-attachments/assets/2022d076-b1e7-496a-982a-c142810226b8) |
+
+| Class Schedule - Add Task | High Contrast Version |
+|-----------------------------|--------------------------|
+| ![V3 9](https://github.com/user-attachments/assets/edd29bdc-2a53-4299-81ec-c4885241e120) | ![V3HC 9](https://github.com/user-attachments/assets/61e86b9f-75b5-496b-9e6d-191e40e32b09) |
 
 ### Design Evolution <a name="design-evolution"></a>
 
@@ -218,10 +225,10 @@
 | Search Building Tab - Results View | N/A | N/A | ![V2 5](https://github.com/user-attachments/assets/e12fd0a7-bb1b-449a-9f11-48fd7530ac2b) | ![V2 5 _5](https://github.com/user-attachments/assets/d6743f51-e74a-4dce-9c96-0aae5ce61828) | ![V3 5](https://github.com/user-attachments/assets/9a71094a-52d5-4b85-a2fd-4ca5bca81468) | ![V3HC 5](https://github.com/user-attachments/assets/edf2d998-4b37-453a-899c-d6434e2be027) |
 | Search Building - Outdoor Navigation | N/A | N/A | N/A | N/A | ![V3 6](https://github.com/user-attachments/assets/f96fb70e-542d-4f14-a03a-ccbdd90e336b) | ![V3HC 6](https://github.com/user-attachments/assets/f96fb70e-542d-4f14-a03a-ccbdd90e336b) |
 | Search Building - Indoor Navigation | N/A | N/A | N/A | N/A | ... | ... |
-| Class Schedule - Default View | N/A | N/A | ![V2 8](https://github.com/user-attachments/assets/79d15074-f802-487f-aea7-1df30a0d343f) | N/A | ... | ...|
-| Class Schedule - Add Task | N/A | N/A | ![V2 9](https://github.com/user-attachments/assets/c1d0a1be-0bb1-473d-844d-96692e35a36b) | N/A | ... | ... |
-| Class Schedule - Today's Schedule | N/A | N/A | ![V2 10](https://github.com/user-attachments/assets/e72a06c1-f7c2-47f4-a815-4ba956ea3b05) | N/A | ... | ... |
-| Class Schedule - Smart Itinerary | N/A | N/A | ![V2 11](https://github.com/user-attachments/assets/f2577aa4-f03a-4b57-9064-0de3ac64ae32) | N/A | ... | ... |
+| Class Schedule - Default View | N/A | N/A | ![V2 8](https://github.com/user-attachments/assets/79d15074-f802-487f-aea7-1df30a0d343f) | N/A | ![V3 8](https://github.com/user-attachments/assets/39914d66-fd16-4a7e-8040-5a3a86c1fc60) | ![V3HC 8](https://github.com/user-attachments/assets/2022d076-b1e7-496a-982a-c142810226b8) |
+| Class Schedule - Add Task | N/A | N/A | ![V2 9](https://github.com/user-attachments/assets/c1d0a1be-0bb1-473d-844d-96692e35a36b) | N/A | ![V3 9](https://github.com/user-attachments/assets/edd29bdc-2a53-4299-81ec-c4885241e120) | ![V3HC 9](https://github.com/user-attachments/assets/61e86b9f-75b5-496b-9e6d-191e40e32b09) |
+| Class Schedule - Today's Schedule | N/A | N/A | ![V2 10](https://github.com/user-attachments/assets/e72a06c1-f7c2-47f4-a815-4ba956ea3b05) | N/A | N/A | N/A |
+| Class Schedule - Smart Itinerary | N/A | N/A | ![V2 11](https://github.com/user-attachments/assets/f2577aa4-f03a-4b57-9064-0de3ac64ae32) | N/A | N/A | N/A |
 
 
 ### Archived Wireframes <a name="archived-wireframes"></a>
