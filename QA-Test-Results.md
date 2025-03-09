@@ -183,7 +183,7 @@ For unit testing, **Jest** with **React Testing Library** is used as React Nativ
 ![image](https://github.com/user-attachments/assets/c668d778-1861-409c-b317-01353c2c4ddb)
 
 ## 2.6.2 Test Code Coverage
-
+### **CodeCov Report**: [Link](https://app.codecov.io/gh/Minicapping-Soen390/Minicap/tree/unit-testing?search=&displayType=list)
 **Untested Parts:**
 **Google Calendar (native component; requires E2E testing)**
 **Exception handling and error scenarios**
