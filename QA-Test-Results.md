@@ -166,16 +166,14 @@ For unit testing, **Jest** with **React Testing Library** is used as React Nativ
 - Mocking (Functions, Database Queries, Modules, API Calls, and Dependencies)  
 - Navigation and Component Testing  
 
-## Sprint 3
+**Sprint 3**
 - **Additional 5 Unit Tests** added for:
 - **Search and filtering buildings**  
 - **Error handling for incorrect user inputs**  
 - **Mocked API failure scenarios**  
 - **Due to constant modification of CampusMap.tsx and refactoring, many tests that were broken were fixed.**
 
----
-
-## Sprint 4
+**Sprint 4**
 
 - **16 More Unit Tests** for testing components and edge cases and to cover unexpected cases
 - **Memory leak checks for React Native components**  
