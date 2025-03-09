@@ -183,7 +183,6 @@ For unit testing, **Jest** with **React Testing Library** is used as React Nativ
 ![image](https://github.com/user-attachments/assets/c668d778-1861-409c-b317-01353c2c4ddb)
 
 ## 2.6.2 Test Code Coverage
-Test code coverage for Release 2.
 ![image](https://github.com/user-attachments/assets/48bd1df3-481e-4747-bc97-6765ce100496)
 
 ## 2.6.3 Acceptance Testing
