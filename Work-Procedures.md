@@ -9,7 +9,7 @@
 * **Bi-weekly PR Review Meetings (Required)**
   * PRs to `dev` can only be merged during these meetings
   * Team Leads must attend to present their team's PRs
-  * 3 reviewers required for each PR
+  * 2 reviewers required for each PR 
   * Bring your PRs ready for review
 
 ### Basic Workflow
@@ -61,7 +61,7 @@ For efficient application development with an 11-person team, we use overlapping
 
 Roles are assigned per release. Discuss role changes with Scrum Masters.
 
-* **Scrum Master (3):** Sprint planning, project management, meeting documentation, user stories/tasks, sprint execution, *Report Phase activities*, *Panel member for bi-weekly meetings*.
+* **Scrum Master (3):** Sprint planning, project management, meeting documentation, user stories/tasks, sprint execution, *Report Phase activities*, *Panel member for bi-weekly meetings*. May call **mandatory meetings** to ensure team performance.
 * **Team Lead (4):** Subteam communication (to/from Scrum Masters), team progress updates, *Must attend bi-weekly meetings to present tasks and participate in Panel reviews*.
 * **System Designer (2):** System diagrams, operation contracts, ERDs (completed before coding)
 * **UI/UX Designer (2):** Wireframes (based on personas, usability, completed before development)
@@ -92,7 +92,7 @@ Roles are assigned per release. Discuss role changes with Scrum Masters.
 
 ### For Developers
 
-1. View your tasks at: https://github.com/users/vibqetowi/projects/4/views/6
+1. View your tasks at [Your Personalized view](https://github.com/orgs/Minicapping-Soen390/projects/3/views/1)
 2. When starting work:
    * Find your assigned task
    * Create branch from the issue
@@ -114,7 +114,9 @@ Roles are assigned per release. Discuss role changes with Scrum Masters.
   * **Attendance:** Open to all team members, but Team Leads *must* attend to present their team's tasks and participate in the peer review Panel
   * **Outcome:** Progress review, PR merging, issue resolution, and sprint alignment
   * **PR Closing:** PRs can only be merged and closed during these sessions by panelists
-
+* **Additional Mandatory Meetings:** 
+  * Scrum team may schedule additional mandatory individual meetings as needed to ensure project performance
+  * Team members are encouraged to request for meetings with Scrum team to clarify blockers
 ## Design Phase Procedures
 
 * **User Stories & Tasks (Scrum Masters):** Write user stories, break into tasks, planning poker, dependency trees, sprint backlog population. Goal: Design tasks done in first 3 days of Sprint 1.
@@ -135,6 +137,7 @@ Roles are assigned per release. Discuss role changes with Scrum Masters.
 
 ## Changelog
 
+* **2025-02-15:** Reduced PR approval requirements from 3 to 2 reviewers due to response rate issues. Codified enhanced meeting expectations due to people being shy to ask for things.
 * **2025-02-11:** Changed merging rules to ensure completely tested code in main
 * **2025-02-02 Story Point Update:** Team member met with a professional Scrum Master who shared industry practices. **Changes:** Story points now explicitly defined (1 point = ~1 day of student work), Scrum Masters discuss point estimates with developers to verify capacity and adjust if needed.
 * **2025-01-25 Initial Doc:** After Sprint 1 review. Issues: Tasks were too big, weekly meetings insufficient to catch mistakes early. **Changes:** Tasks sized for 1-2 people, 3-day target; bi-weekly PR closing for better sprint visibility.

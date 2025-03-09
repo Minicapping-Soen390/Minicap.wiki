@@ -9,8 +9,8 @@
   * No direct commits or PRs allowed
 * `dev`: Development integration branch
   * All feature branches merge here first
-  * Requires 3 reviewer approvals for PRs
-  * Must pass CI/CD checks
+  * Requires 2 reviewer approvals for PRs
+  * For dependabot PRs, the Scrum team may bypass the 3 approval requirement after manual testing or based on judgement.
 * Feature branches
   * Created from `dev` for all development work
   * created from task issues
