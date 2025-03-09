@@ -20,19 +20,21 @@
 ## 1 - Explore Campus Map
 
 ### 1.1 - Support both SGW and Loyola Campus Maps
-Details about supporting campus maps.
+Links to [US 1.1 issue](https://github.com/vibqetowi/Minicap/issues/20)
+![Test GIF](https://raw.githubusercontent.com/vibqetowi/Minicap/End-to-end-testing/src/maestro/test1-1.gif)
 
 ### 1.2 - Distinguish Campus Buildings from City Buildings
-Details about distinguishing campus vs. city buildings.
+Links to [US 1.2 issue](https://github.com/vibqetowi/Minicap/issues/22)
 
 ### 1.3 - Toggle Between SGW and Loyola Maps
-Details about toggling between maps.
+Links to [US 1.3 issue](https://github.com/vibqetowi/Minicap/issues/23)
+![Test GIF](https://raw.githubusercontent.com/vibqetowi/Minicap/End-to-end-testing/src/maestro/test1-3.gif)
 
 ### 1.4 - Show Current Location Building
-Details about showing the current location.
+Links to [US 1.4 issue](https://github.com/vibqetowi/Minicap/issues/25)
 
 ### 1.5 - Show Additional Building Information
-Details about additional building info.
+Links to [US 1.5 issue](https://github.com/vibqetowi/Minicap/issues/24)
 
 ---
 
