@@ -52,10 +52,7 @@ Code coverage is monitored through **Codecov**.
 
 ## 1.6.3 Acceptance Testing
 * 1.1 - Support both SGW and Loyola Campus Maps
-* 1.2 - Distinguish Campus Buildings from City Buildings
 * 1.3 - Toggle Between SGW and Loyola Maps
-* 1.4 - Show Current Location Building
-* 1.5 - Show Additional Building Information
 
 Acceptance testing is documented and approved by the **Teaching Assistant (TA).**
 
@@ -195,7 +192,15 @@ You can find the test folder: https://github.com/Minicapping-Soen390/Minicap/tre
 
 
 ## 2.6.3 Acceptance Testing
-Acceptance testing for Release 2.
+
+* 1.2 - Distinguish Campus Buildings from City Buildings
+* 1.4 - Show Current Location Building
+* 1.5 - Show Additional Building Information
+
+Acceptance testing is documented and approved by the **Teaching Assistant (TA).**
+
+📋 **[Acceptance Testing Document](https://docs.google.com/spreadsheets/d/18Wtc-ROJasvmf_37tXjRKmPG577I3O61qfTMKf7J0ac/edit?gid=0#gid=0)**
+
 
 ## 2.6.4 System Tests
 System tests for Release 2.
