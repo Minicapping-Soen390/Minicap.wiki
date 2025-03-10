@@ -27,7 +27,8 @@ Links to [US 1.1 issue](https://github.com/vibqetowi/Minicap/issues/20)
 ### 1.2 - Distinguish Campus Buildings from City Buildings
 Links to [US 1.2 issue](https://github.com/vibqetowi/Minicap/issues/22)
 
-![Test GIF](https://github.com/user-attachments/assets/37b903c4-71b6-4c8b-8831-d9081f11ae61)
+![1-21-ezgif com-video-to-gif-converter (1)](https://github.com/user-attachments/assets/b112bdc0-c687-4fc4-9024-a29e57570f30)
+
 
 ### 1.3 - Toggle Between SGW and Loyola Maps
 Links to [US 1.3 issue](https://github.com/vibqetowi/Minicap/issues/23)
