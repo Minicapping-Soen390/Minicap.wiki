@@ -212,7 +212,7 @@ Usability tests for Release 2.
 
 **SonarQube Dashboard**: https://sonarcloud.io/project/overview?id=Minicapping-Soen390_Minicap
 
-**Please read R1 first: [1.6.6 SonarQube Report](#166-sonarqube-report)**
+**Please make sure you read the SonarQube report from Release 1: [1.6.6 SonarQube Report](#166-sonarqube-report)**
 
 
 ### 🛡️ Security Vulnerabilities
