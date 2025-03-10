@@ -206,6 +206,8 @@ Acceptance testing is documented and approved by the **Teaching Assistant (TA).*
 
 1.2 - Distinguish Campus Buildings from City Buildings
 
+https://github.com/user-attachments/assets/37b903c4-71b6-4c8b-8831-d9081f11ae61
+
 1.4 - Show Current Location Building
 
 1.5 - Show Additional Building Information
