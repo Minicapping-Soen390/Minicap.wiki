@@ -3,23 +3,24 @@
 ## Quick Start for Developers
 
 ### Your Tasks
+
 **View all your tasks here:** https://github.com/users/vibqetowi/projects/4/views/6
 
 ### Key Schedule
-* **Bi-weekly PR Review Meetings (Required)**
-  * PRs to `dev` can only be merged during these meetings
-  * Team Leads must attend to present their team's PRs
-  * 2 reviewers required for each PR 
-  * Bring your PRs ready for review
+
+* **Bi-weekly PR Review Sessions**
+  * Dedicated time for PR reviews and questions
+  * Team Leads present their team's PRs when available
+  * 2 reviewers required for each PR
+  * Only mandatory for sprint retrospectives
 
 ### Basic Workflow
+
 1. Get your task from the project board
 2. Create branch from the issue
-3. Code and test
+3. Code and test with your development group
 4. Open PR to `dev`
-5. Get reviews and merge at bi-weekly
-
-For detailed git procedures, see: [Git Rules](./Git-Rules.md)
+5. Get reviews during bi-weekly sessions or asynchronously
 
 ---
 
@@ -61,23 +62,22 @@ For efficient application development with an 11-person team, we use overlapping
 
 Roles are assigned per release. Discuss role changes with Scrum Masters.
 
-* **Scrum Master (3):** Sprint planning, project management, meeting documentation, user stories/tasks, sprint execution, *Report Phase activities*, *Panel member for bi-weekly meetings*. May call **mandatory meetings** to ensure team performance.
-* **Team Lead (4):** Subteam communication (to/from Scrum Masters), team progress updates, *Must attend bi-weekly meetings to present tasks and participate in Panel reviews*.
+* **Scrum Master (3):** Sprint planning, project management, meeting documentation, user stories/tasks, sprint execution, *Report Phase activities*. May directly intervene to ensure team performance when needed.
+* **Team Lead (1-2 per subteam):** Selected based on availability and willingness to engage with Scrum team. Facilitates subteam communication (to/from Scrum Masters), provides team progress updates. Attends bi-weekly sessions when available to present tasks.
 * **System Designer (2):** System diagrams, operation contracts, ERDs (completed before coding)
-* **UI/UX Designer (2):** Wireframes (based on personas, usability, completed before development)
-* **Frontend Developer (6-7):** UI implementation (wireframes, styling, UI library)
-* **Backend Developer (2):** API development/maintenance,data model, data persistence
-* **QA Team (2)**: Unit tests, system tests (TDD) and code quality reports
+* **UI/UX Designer (3):** Wireframes (based on personas, usability, completed before development)
+* **QA Team (3)**: Unit tests, system tests (TDD) and code quality reports
 
 ## Story Points and Task Assignment
 
 ### Story Point System
 
-* 1 Story Point = ~1 day of work (relative to student workload)
+* 1 Story Point = ~half a day of focused work (relative to student workload)
 * Points reflect complexity and time needed
 * Most stories should be 3 points or less (completable within one biweekly)
-* Scrum Masters discuss point estimates with developers
-* If a story is > 3 points, break it down into smaller stories
+* Scrum Masters will initially use planning poker for estimates
+* Developers are now trusted to edit point estimates themselves
+* If point adjustment privileges are abused, this policy will be rolled back
 
 ### Task Assignment Process
 
@@ -108,15 +108,15 @@ Roles are assigned per release. Discuss role changes with Scrum Masters.
 
 * **Scrum Master - Project Manager Meetings:** Weekly updates and feedback
 * **Subteam Meetings:** Team Lead scheduled as needed. Tasks sized for ~3 days for sprint momentum
-* **Bi-weekly Meetings (Panel Review & PR Management):**
-  * **Purpose:** Team Leads present tasks ready for Pull Requests (PRs) to the *Panel of Peers* for collaborative review and merging
-  * **Panel Definition:** Team Leads and Scrum Masters, fostering shared responsibility for code quality
-  * **Attendance:** Open to all team members, but Team Leads *must* attend to present their team's tasks and participate in the peer review Panel
-  * **Outcome:** Progress review, PR merging, issue resolution, and sprint alignment
-  * **PR Closing:** PRs can only be merged and closed during these sessions by panelists
-* **Additional Mandatory Meetings:** 
-  * Scrum team may schedule additional mandatory individual meetings as needed to ensure project performance
-  * Team members are encouraged to request for meetings with Scrum team to clarify blockers
+* **Bi-weekly Sessions (PR Reviews & Questions):**
+  * **Purpose:** Dedicated time for PR reviews and questions
+  * **Attendance:** Optional for team members except for sprint retrospectives which are mandatory
+  * **Outcome:** PR reviews, issue resolution, and general Q&A
+  * **PR Reviews:** Can be handled during these sessions or asynchronously, with 2 reviewers required
+* **Additional Meetings:**
+  * Scrum Masters may directly interfere and schedule additional meetings as needed to address performance issues
+  * Team members are encouraged to request meetings with Scrum team to clarify blockers
+
 ## Design Phase Procedures
 
 * **User Stories & Tasks (Scrum Masters):** Write user stories, break into tasks, planning poker, dependency trees, sprint backlog population. Goal: Design tasks done in first 3 days of Sprint 1.
@@ -125,7 +125,8 @@ Roles are assigned per release. Discuss role changes with Scrum Masters.
 ## Development Phase Procedures
 
 * **Task Assignment & Dependencies (Scrum Masters):** Ensure independent tasks in backlog for parallel development across Sprints 1 & 2 (based on design phase dependencies).
-* **Pair Programming (Recommended):** Tasks sized for pairs (ideally with a Team Lead or Scrum Master in each pair). Team leads must present at the biweekly, so if there's no team lead in the sub unit, you must come to the biweekly.
+* **Development Groups:** Tasks are assigned to groups of 2-3 developers who work well together on synergistic tasks.
+* **Pair Programming (Recommended):** Tasks sized for pairs or small groups.
 * **Unit Testing - "Implement then Test, Immediately":** After implementing, *immediately* write unit tests (Jest). Create "Write Unit Tests" sub-task in Zenhub for tracking.
 
 ## Scrum Master Guidelines
@@ -137,7 +138,8 @@ Roles are assigned per release. Discuss role changes with Scrum Masters.
 
 ## Changelog
 
-* **2025-02-15:** Reduced PR approval requirements from 3 to 2 reviewers due to response rate issues. Codified enhanced meeting expectations due to people being shy to ask for things.
+* **2025-03-09:** Updated development group structure to teams of 2-3 based on synergy. Revised Team Lead selection criteria based on availability. Clarified Scrum Master authority to directly intervene when needed. Made bi-weekly meetings optional except for sprint retrospectives. Point structure more closely reflect what the professional shared with Scrum team  (1 point = half day's work). Developpers now trusted to adjust points estimates.
+* **2025-02-15:** Reduced PR approval requirements from 3 to 2 reviewers due to response rate issues. Codified enhanced meeting expectations due to people being shy to ask for things. Biweeklies are dedicated time to present to Scum team but less rigid in case nothing to present.
 * **2025-02-11:** Changed merging rules to ensure completely tested code in main
-* **2025-02-02 Story Point Update:** Team member met with a professional Scrum Master who shared industry practices. **Changes:** Story points now explicitly defined (1 point = ~1 day of student work), Scrum Masters discuss point estimates with developers to verify capacity and adjust if needed.
+* **2025-02-02 Story Point Update:** Team member met with a professional Scrum Master who shared industry practices. **Changes:** Story points now explicitly defined (1 point = ~1 day of focused work), Developers can talk to Scrum team to adjust these estimates
 * **2025-01-25 Initial Doc:** After Sprint 1 review. Issues: Tasks were too big, weekly meetings insufficient to catch mistakes early. **Changes:** Tasks sized for 1-2 people, 3-day target; bi-weekly PR closing for better sprint visibility.

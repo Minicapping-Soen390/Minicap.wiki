@@ -57,7 +57,7 @@ This is a great example of a properly filled out PR [link](https://github.com/Mi
 2. Base branch should be `dev` (unless you're a Scrum Master merging to `main`)
 3. Set your PR description by using the repository's template.
 4. Fix any merge conflicts
-5. Requires 3 reviewer approvals before merging
+5. Requires 2 reviewer approvals before merging
 6. Once merged issues will be closed automatically.
 
 ### Before Merging
@@ -65,4 +65,3 @@ This is a great example of a properly filled out PR [link](https://github.com/Mi
 * All acceptance criteria must be met
 * Panel of Peers (Team Leads and Scrum Masters) conduct collaborative code reviews
 * Anyone can add code reviews to PRs at any time
-* Team Leads must present their team's PRs at the bi-weekly meetings
