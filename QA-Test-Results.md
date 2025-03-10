@@ -210,12 +210,11 @@ https://github.com/user-attachments/assets/37b903c4-71b6-4c8b-8831-d9081f11ae61
 
 1.4 - Show Current Location Building
 
+https://github.com/user-attachments/assets/7762594c-bcb5-4834-ab89-c0e26b6c8983
+
 1.5 - Show Additional Building Information
 
-2.X - Search Building feature
-
-
-
+https://github.com/user-attachments/assets/f0cff33d-59e9-4870-a9d0-c5fa3d7c04ab
 
 
 ## 2.6.5 Usability testing
