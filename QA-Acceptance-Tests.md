@@ -21,23 +21,31 @@
 
 ### 1.1 - Support both SGW and Loyola Campus Maps
 Links to [US 1.1 issue](https://github.com/vibqetowi/Minicap/issues/20)
+
 ![Test GIF](https://raw.githubusercontent.com/vibqetowi/Minicap/End-to-end-testing/src/maestro/test1-1.gif)
 
 ### 1.2 - Distinguish Campus Buildings from City Buildings
 Links to [US 1.2 issue](https://github.com/vibqetowi/Minicap/issues/22)
+
 ![Test GIF](https://github.com/user-attachments/assets/37b903c4-71b6-4c8b-8831-d9081f11ae61)
 
 ### 1.3 - Toggle Between SGW and Loyola Maps
 Links to [US 1.3 issue](https://github.com/vibqetowi/Minicap/issues/23)
+
 ![Test GIF](https://raw.githubusercontent.com/vibqetowi/Minicap/End-to-end-testing/src/maestro/test1-3.gif)
 
 ### 1.4 - Show Current Location Building
 Links to [US 1.4 issue](https://github.com/vibqetowi/Minicap/issues/25)
-![Test GIF](https://github.com/user-attachments/assets/7762594c-bcb5-4834-ab89-c0e26b6c8983)
+
+![1-21-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/91852d28-dfd9-4c81-9f8e-4633b04aa57b)
+
 
 ### 1.5 - Show Additional Building Information
 Links to [US 1.5 issue](https://github.com/vibqetowi/Minicap/issues/24)
-![Test GIF](https://github.com/user-attachments/assets/f0cff33d-59e9-4870-a9d0-c5fa3d7c04ab)
+
+![1 5-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/db0d3ca0-5a5c-49a7-908e-1cb2b490fcde)
+
+
 ---
 
 ## 2 - Outdoor Directions
