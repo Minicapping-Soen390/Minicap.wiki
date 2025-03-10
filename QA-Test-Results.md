@@ -203,10 +203,24 @@ Acceptance testing is documented and approved by the **Teaching Assistant (TA).*
 
 
 ## 2.6.4 System Tests
-System tests for Release 2.
+
+1.2 - Distinguish Campus Buildings from City Buildings
+
+1.4 - Show Current Location Building
+
+1.5 - Show Additional Building Information
+
+2.X - Search Building feature
+
+
+
+
 
 ## 2.6.5 Usability testing
 Usability tests for Release 2.
+
+
+
 
 ## 2.6.6 SonarQube Report
 
