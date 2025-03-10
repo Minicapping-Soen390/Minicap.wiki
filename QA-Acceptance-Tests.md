@@ -38,7 +38,8 @@ Links to [US 1.3 issue](https://github.com/vibqetowi/Minicap/issues/23)
 ### 1.4 - Show Current Location Building
 Links to [US 1.4 issue](https://github.com/vibqetowi/Minicap/issues/25)
 
-![1-21-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/91852d28-dfd9-4c81-9f8e-4633b04aa57b)
+https://github.com/user-attachments/assets/468b58c4-d594-40a2-a43d-0e5a38f121be
+
 
 
 ### 1.5 - Show Additional Building Information
