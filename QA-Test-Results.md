@@ -210,11 +210,41 @@ Usability tests for Release 2.
 
 ## 2.6.6 SonarQube Report
 
+**SonarQube Dashboard**: https://sonarcloud.io/project/overview?id=Minicapping-Soen390_Minicap
+
 **Please read R1 first: [1.6.6 SonarQube Report](#166-sonarqube-report)**
 
-During the last release, theSonarQube has identified 162 total issues on our latest release, culminating in a technical debt of 1d4h at a ratio of 0.8%. 143 of those issues originate from our coverage module. The coverage module
+
+### 🛡️ Security Vulnerabilities
+
+![image](https://github.com/user-attachments/assets/8a7b9afb-b1b7-47c4-b525-400c555deb88)
+
+According to SonarQube's analysis, our codebase has no security vulnerabilities and maintains a security rating of 'A,' which is assigned when no vulnerabilities are detected. Since we have had no vulnerabilities, no code remediation efforts have been necessary. We have .env file to store our API keys.
+
+### 🔁 Code Duplication
+
+![image](https://github.com/user-attachments/assets/70c9c9cd-8327-42bd-90d4-ea119eae0ce0)
+
+We observe a duplicated code density of 0.4% across our codebase, which consists of 44,000 lines, including 193 duplicated lines and 6 duplicated code blocks. This is a strong rating, as the duplication primarily comes from test files. We were able to resolve duplication in the coverage folder, meaning that the main source of duplication is in unit test files rather than the actual code. This indicates minimal code duplication, and for now, there is no need to allocate additional effort toward eliminating it. We can refactor these unit test files in our next sprint.
 
 
+### 📊 Code Complexity
+
+![image](https://github.com/user-attachments/assets/8766ac89-6595-4121-9db3-c6618aeb35e9)
+
+Over time, we were unable to gain useful insights into our cyclomatic complexity due to management and deployment changes. Specifically, we had to switch the repository owner and create an organization, which broke our repository’s connection to both the SonarQube and CodeCov reports. Our cyclomatic complexity peaked at 292 and has remained constant. The most complex file has a complexity of 60, which falls under the 'Too complex, needs major refactoring' category, as defined by Tom McCabe in Software Quality Metrics to Identify Risk. The files with the highest cyclomatic complexity are: 
+* src/__test__/app/CampusMap.test.tsx 
+* src/app/(tabs)/CampusMap.tsx 
+* src/__test__/app/FindBuilding.test.tsx 
+
+Of our total complexity rating, 145 comes from our unit test files and the CampusMap.tsx file, which contains our code for Feature 1. We have 36 unit tests spread across 7 files, with complexity distributed as follows: 108 from the app module 110 from the __test__ module This analysis indicates that our complexity is highly concentrated in a few key modules and files. We have an ongoing refactoring task aimed at reducing complexity, which is expected to be completed by the end of this release or in our next sprint.
+
+
+### 🛠️ Issues Report
+
+During the last release, SonarQube identified a total of 162 issues, resulting in a technical debt of 1 day and 4 hours at a ratio of 0.8%. Of these, 143 issues originated from our coverage module. The coverage module is only necessary for generating Jest coverage reports and contains HTML files within the lcov-report folder. To resolve these issues, we retained only the essential files for the CI pipeline—junit.xml and lcov.info. for code coverage reporting. All identified issues from the last release have been addressed. We also run the linter regularly to catch errors, enforce coding standards, and improve code quality. Additionally, we use the Prettier extension in VS Code to enforce consistent styling for better readability. 
+
+In this release, SonarQube has identified 33 total issues, reducing our technical debt to 1 hour and 16 minutes, with a ratio of 0.1%—a significant improvement compared to the previous release. The file with the highest technical debt is _layout.tsx, contributing 25 minutes due to 9 code smells. SonarQube flags these as intentionality and consistency issues, primarily because an attribute used multiple times has been deprecated. However, these issues do not affect functionality and are considered minor. Among the identified issues: 14 are marked as medium severity, mostly flagging unused code. 11 are marked as low severity, also primarily due to unused code. These issues impact our clean code quality but do not affect functionality or debugging. Since they are quickly fixable, we will address them in the next iteration.
 
 
 
