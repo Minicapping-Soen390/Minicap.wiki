@@ -25,6 +25,7 @@ Links to [US 1.1 issue](https://github.com/vibqetowi/Minicap/issues/20)
 
 ### 1.2 - Distinguish Campus Buildings from City Buildings
 Links to [US 1.2 issue](https://github.com/vibqetowi/Minicap/issues/22)
+https://github.com/user-attachments/assets/37b903c4-71b6-4c8b-8831-d9081f11ae61
 
 ### 1.3 - Toggle Between SGW and Loyola Maps
 Links to [US 1.3 issue](https://github.com/vibqetowi/Minicap/issues/23)
@@ -32,10 +33,11 @@ Links to [US 1.3 issue](https://github.com/vibqetowi/Minicap/issues/23)
 
 ### 1.4 - Show Current Location Building
 Links to [US 1.4 issue](https://github.com/vibqetowi/Minicap/issues/25)
+https://github.com/user-attachments/assets/7762594c-bcb5-4834-ab89-c0e26b6c8983
 
 ### 1.5 - Show Additional Building Information
 Links to [US 1.5 issue](https://github.com/vibqetowi/Minicap/issues/24)
-
+https://github.com/user-attachments/assets/f0cff33d-59e9-4870-a9d0-c5fa3d7c04ab
 ---
 
 ## 2 - Outdoor Directions
