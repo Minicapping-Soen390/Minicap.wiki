@@ -8,11 +8,11 @@
 
 ### Key Schedule
 
-* **Bi-weekly PR Review Sessions**
-  * Dedicated time for PR reviews and questions
-  * Team Leads present their team's PRs when available
+* **Bi-weekly "Office Hours" Sessions**
+  * Function as office hours where Scrum team guarantees availability
+  * Team Leads can present their team's PRs if needed
   * 2 reviewers required for each PR
-  * Only mandatory for sprint retrospectives
+  * Attendance optional except for sprint retrospectives which are mandatory
 
 ### Basic Workflow
 
@@ -108,8 +108,9 @@ Roles are assigned per release. Discuss role changes with Scrum Masters.
 
 * **Scrum Master - Project Manager Meetings:** Weekly updates and feedback
 * **Subteam Meetings:** Team Lead scheduled as needed. Tasks sized for ~3 days for sprint momentum
-* **Bi-weekly Sessions (PR Reviews & Questions):**
-  * **Purpose:** Dedicated time for PR reviews and questions
+* **Bi-weekly Office Hours:**
+  * **Purpose:** Dedicated time where Scrum team guarantees availability for questions and PR reviews
+  * **Format:** Similar to professor's office hours - drop in when you need help
   * **Attendance:** Optional for team members except for sprint retrospectives which are mandatory
   * **Outcome:** PR reviews, issue resolution, and general Q&A
   * **PR Reviews:** Can be handled during these sessions or asynchronously, with 2 reviewers required
