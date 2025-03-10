@@ -230,10 +230,8 @@ https://github.com/user-attachments/assets/f0cff33d-59e9-4870-a9d0-c5fa3d7c04ab
 
 
 ## 2.6.5 Usability testing
-Usability tests for Release 2.
 
-
-
+[Usability tests for Release 2](https://docs.google.com/document/d/1CgxMvSmgnDNukucPRQ_QCKhEzexdcLv8RW3GG55NQ48/edit?usp=sharing)
 
 ## 2.6.6 SonarQube Report
 
