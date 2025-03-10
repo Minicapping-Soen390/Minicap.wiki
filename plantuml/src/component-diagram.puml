@@ -22,31 +22,41 @@ component "Room" <<Infrastructure>>
 component "IndoorRouteService" <<Component>> as Route
 component "OutdoorRouteService" <<ExternalAdapter>> as OutdoorRoute
 
+' Shuttle Bus Components
+component "ShuttleBusService" <<Component>>
+component "ShuttleBusSchedule" <<Component>>
+component "ShuttleBusStops" <<Component>>
+
 ' Arrange components in a grid to ensure straight connections
 User -right-> Location : "locates"
 Location -right-> GoogleMapsAPI : "references"
-User -down-> TransportationMode 
+User -down-> TransportationMode
 TransportationMode -down-> Route : "for indoor\nnavigation"
 User -right-> Campus : "accesses"
-Campus -right-> Building 
+Campus -right-> Building
 User -right-> MapAPI : "uses"
 MapAPI -down-> GoogleMapsAPI : "integrates"
 MapAPI --> OutdoorRoute : "uses"
 MapAPI --> Route : "uses"
 User -down-> Calendar : "schedules"
-Calendar -right-> Event 
-Building -down-> Room 
-Building -down-> Floor 
+Calendar -right-> Event
+Building -down-> Room
+Building -down-> Floor
 Floor -down-> AccessibilityInfo : "supports"
 Floor --> Route : "provides\nfloorplan data"
 AccessibilityInfo -right-> Building
-User -right-> Task 
-User -down-> POI 
+User -right-> Task
+User -down-> POI
 POI -right-> Route : "leads to"
 POI -right-> Building
-MapAPI -right-> Campus 
+MapAPI -right-> Campus
 OutdoorRoute -right-> GoogleMapsAPI : "delegates to"
 User -right-> OutdoorRoute : "requests\noutdoor\nroutes"
+
+' Connect Shuttle Bus Components
+MapAPI --> ShuttleBusService
+ShuttleBusService --> ShuttleBusSchedule : "manages times"
+ShuttleBusService --> ShuttleBusStops : "manages stops"
 
 ' Simplify connections to avoid overlaps and zigzags
 skinparam linetype ortho
