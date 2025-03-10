@@ -1,6 +1,7 @@
 # Testing Plan and Report
 
 ## Table of Contents
+- [Code Quality Metrics Over Time](#code-quality-metrics-over-time)
 - [Release 1](#release-1)
   - [1.6.1 Unit Testing](#161-unit-testing)
   - [1.6.2 Test Code Coverage](#162-test-code-coverage)
@@ -15,6 +16,17 @@
   - [6.4 System Tests](#264-system-tests)
   - [6.5 Usability Testing](#265-usability-testing)
   - [6.6 SonarQube Report](#266-sonarqube-report)
+
+## Code Quality Metrics Over Time
+
+```csv
+Metric,Last Sprint,Current Sprint
+Security Vulnerabilities,"No vulnerabilities detected, Security rating: A","No vulnerabilities detected, Security rating: A"
+Code Duplication,1.6% (505 duplicated lines and 23 duplicated code blocks),"0.4% duplication (193 duplicated lines, 6 duplicated blocks)"
+Code Complexity,384,Cyclomatic complexity: 292 (most complex file: 60)
+Technical Debt,1 day 4 hours (0.8%),1 hour 16 minutes (0.1%)
+Issues Reported,162 total issues (143 from coverage module),"33 total issues (14 medium, 11 low)"
+```
 
 ## 1.6.1 Unit Testing
 
