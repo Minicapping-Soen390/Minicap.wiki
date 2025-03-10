@@ -52,20 +52,26 @@ Links to [US 1.5 issue](https://github.com/vibqetowi/Minicap/issues/24)
 ## 2 - Outdoor Directions
 
 ### 2.1 - Select Start and Destination Building for Outdoor Directions
-Details about selecting buildings for outdoor navigation.
+Links to [US 2.1 issue](https://github.com/vibqetowi/Minicap/issues/45)
+
 
 ### 2.2 - Use Current Location as Start for Outdoor Directions
-Details about using the current location as a start point.
+Links to [US 2.2 issue](https://github.com/vibqetowi/Minicap/issues/46)
+
 
 ### 2.3 - Show Outdoor Directions on Map
-Details about rendering outdoor directions.
+Links to [US 2.3 issue](https://github.com/vibqetowi/Minicap/issues/47)
+
 
 ### 2.4 - Directions from SGW to Loyola and Vice Versa
-Details about directions between campuses.
+Links to [US 2.4 issue](https://github.com/vibqetowi/Minicap/issues/48)
+
 
 ### 2.5 - Support Multiple Transportation Modes
-Details about different transportation modes.
+Links to [US 2.5 issue](https://github.com/vibqetowi/Minicap/issues/49)
+
 
 ### 2.6 - Support for the Concordia Shuttle Service Breakdown
-Details about handling Concordia shuttle breakdowns.
+Links to [US 2.6 issue](https://github.com/vibqetowi/Minicap/issues/20)
+
 
