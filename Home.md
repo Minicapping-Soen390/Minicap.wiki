@@ -13,8 +13,8 @@ This wiki is the official documentation repository for Team MiniCappin's SOEN 39
 ## 🔗 Quick Links for Developers
 
 - [Project Board - Current Tasks](https://github.com/users/vibqetowi/projects/4)
-- [Main Branch](https://github.com/vibqetowi/Minicap/tree/main)
-- [Development Branch](https://github.com/vibqetowi/Minicap)
+- [Main Branch](https://github.com/Minicapping-Soen390/Minicap/tree/main)
+- [Development Branch](https://github.com/Minicapping-Soen390/Minicap)
 
 **Content Managed in this Wiki:**
 
