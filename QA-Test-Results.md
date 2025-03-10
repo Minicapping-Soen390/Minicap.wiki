@@ -1,6 +1,7 @@
 # Testing Plan and Report
 
 ## Table of Contents
+- [Code Quality Metrics Over Time](#code-quality-metrics-over-time)
 - [Release 1](#release-1)
   - [1.6.1 Unit Testing](#161-unit-testing)
   - [1.6.2 Test Code Coverage](#162-test-code-coverage)
@@ -15,6 +16,17 @@
   - [6.4 System Tests](#264-system-tests)
   - [6.5 Usability Testing](#265-usability-testing)
   - [6.6 SonarQube Report](#266-sonarqube-report)
+
+## Code Quality Metrics Over Time
+
+```csv
+Metric,Last Sprint,Current Sprint
+Security Vulnerabilities,"No vulnerabilities detected, Security rating: A","No vulnerabilities detected, Security rating: A"
+Code Duplication,1.6% (505 duplicated lines and 23 duplicated code blocks),"0.4% duplication (193 duplicated lines, 6 duplicated blocks)"
+Code Complexity,384,Cyclomatic complexity: 292 (most complex file: 60)
+Technical Debt,1 day 4 hours (0.8%),1 hour 16 minutes (0.1%)
+Issues Reported,162 total issues (143 from coverage module),"33 total issues (14 medium, 11 low)"
+```
 
 ## 1.6.1 Unit Testing
 
@@ -206,21 +218,20 @@ Acceptance testing is documented and approved by the **Teaching Assistant (TA).*
 
 1.2 - Distinguish Campus Buildings from City Buildings
 
+https://github.com/user-attachments/assets/37b903c4-71b6-4c8b-8831-d9081f11ae61
+
 1.4 - Show Current Location Building
+
+https://github.com/user-attachments/assets/7762594c-bcb5-4834-ab89-c0e26b6c8983
 
 1.5 - Show Additional Building Information
 
-2.X - Search Building feature
-
-
-
+https://github.com/user-attachments/assets/f0cff33d-59e9-4870-a9d0-c5fa3d7c04ab
 
 
 ## 2.6.5 Usability testing
-Usability tests for Release 2.
 
-
-
+**Google Docs:** [Usability tests for Release 2](https://docs.google.com/document/d/1CgxMvSmgnDNukucPRQ_QCKhEzexdcLv8RW3GG55NQ48/edit?usp=sharing)
 
 ## 2.6.6 SonarQube Report
 
