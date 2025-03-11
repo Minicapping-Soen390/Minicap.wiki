@@ -45,19 +45,19 @@ This section outlines the test procedures for the Quality Assurance (QA) team, i
 
   * **Timeline:** Days 7-25 of the 28-day release cycle (spanning the majority of Code Phase in Sprint 1 and Sprint 2).
   * **Workflow:**
-    1. **PR Opened & Moved to "Review/QA":** Developer completes a task, opens a Pull Request (PR) on GitHub, and moves the corresponding task to the `Review/QA` pipeline in Zenhub.
-    2. **QA Test Issue Creation and Workflow:** Once a Pull Request (PR) is opened and moved to the `Review/QA` pipeline, the Scrum Master will create a dedicated *QA testing issue*.  This is done by generating a *sub-issue* under the original development task within Zenhub, and labeling it "Test - {original issue name}". This "Test" issue becomes available in the `Sprint Backlog` pipeline, signaling to the QA team that they can start testing the code in the PR.  The QA team will then proceed with testing.  If tests pass, QA will submit a Pull Request containing their test code and GIFs demonstrating successful test results. Conversely, if tests fail or bugs are identified, QA will open a new bug issue to document their findings.
-    3. **QA Testing on Sub-Issue:** QA team members take ownership of the sub-issue and perform the following:
-       * **Run Unit Tests:** Execute the unit tests written by developers on the PR branch.
-       * **Perform System Tests:** Run automated system tests (and manual system tests as needed).
-       * **Code Review (Optional):**  Review code changes in the PR for potential quality or testing concerns.
-    4. **QA Decision and Actions:** Based on test results:
-       * **Tests Pass:** If unit tests and system tests pass, and no critical issues are found, QA will:
-         * **Close the QA sub-issue** in Zenhub, indicating testing completion.
-         * **Approve the Pull Request** on GitHub, signaling that the code is ready to be merged.
-       * **Tests Fail or Bugs Found:** If unit tests or system tests fail, or if QA identifies bugs, QA will:
-         * **Open a Bug Report:** Create a new issue in the `Sprint Backlog` pipeline in Zenhub, detailing the bug, steps to reproduce, and failure information.
-         * **Reject/Request Changes to the Pull Request:**  Communicate to the developer via the PR comments the reasons for rejection or requested changes.  The PR remains open for developer updates.
+    1. **Development Process:** Developers complete tasks, open Pull Requests (PRs) on GitHub, and merge to the dev branch upon completion.
+    2. **QA Monitoring:** QA team continuously monitors the dev branch to assess code quality, technical debt, and functionality:
+       * **Run Unit Tests:** Execute existing tests on the dev branch to ensure functionality.
+       * **Perform System Tests:** Run automated system tests to validate core functionality.
+       * **Code Quality Analysis:** Review code for quality concerns, such as high cyclomatic complexity, insufficient test coverage, or potential bugs.
+    3. **QA-Driven Issue Creation:** Based on monitoring, QA independently creates and manages the following types of issues:
+       * **Bug Reports:** When actual bugs or functionality issues are discovered in the dev branch.
+       * **Code Quality Issues:** When technical debt, performance issues, or code quality concerns are identified.
+       * **Test Coverage Improvements:** When areas with insufficient test coverage are discovered.
+    4. **Issue Management:**
+       * QA team governs their own workflow and prioritizes issues based on impact to the product.
+       * QA collaborates with the development team to ensure issues are properly understood and addressed.
+       * High-priority bugs may be escalated for immediate attention.
 * **Phase 3: Quality Reporting (3 Days - Release Preparation) `<a name="phase-3-quality-reporting-3-days---release-preparation"></a>`**
 
   * **Timeline:** Days 25-27 of the 28-day release cycle (Report Phase at the end of Sprint 2).
@@ -65,6 +65,13 @@ This section outlines the test procedures for the Quality Assurance (QA) team, i
     * Generate quality reports for the release presentation.
     * Reports should include metrics from SonarQube and CodeCov, summarizing code quality, test coverage, and identified issues.
     * Compile a summary of testing activities and overall quality assessment for the release.
+
+#### E2E  Testing: 
+Once all the tasks of an user story are finished (see screenshot)
+![1741635084526](image/QA-Documentation/1741635084526.png)
+
+Either Scrum master or QA can create an issue to test that us, using the UT issue template. This is the **only exception** where Scrum Masters will create testing issues, specifically for E2E testing of completed user stories.
+The link to the project board is [here](https://github.com/orgs/Minicapping-Soen390/projects/3/views/2)
 
 ### CI & CD - GitHub Actions `<a name="ci--cd---github-actions"></a>`
 
@@ -158,7 +165,7 @@ Say you have your component ready. The very first thing you want to do is set up
 * `describe`: test suite encompassing individual tests
 * `it`: individual tests
 
-tsx
+```tsx
 describe("Test suite component", () => {
   it("description/expectation of your test #1", () => {
     ...
@@ -169,7 +176,7 @@ describe("Test suite component", () => {
   });
   ...
 });
-
+```
 ### 2. What Do I Even Test? `<a name="2-what-do-i-even-test"></a>`
 
 * You can see multiple example unit tests in our [tests folder](https://github.com/RGPosadas/WayFinder/tree/develop/__tests__).

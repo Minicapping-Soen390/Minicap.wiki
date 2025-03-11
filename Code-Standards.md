@@ -6,7 +6,6 @@
 1. Branch Creation
    - Always create branches through GitHub issue interface
    - Never use command line for branch creation
-   - Branch names auto-formatted as `feature/[issue-number]-description`
    - All branches must be created from `dev`
 
 2. Commit and PR Standards
@@ -88,11 +87,6 @@
    - Log errors appropriately
    - Return proper status codes
 
-5. Authentication
-   - Validate JWT in middleware
-   - Check roles for protected routes
-   - Refresh tokens properly
-   - Secure password storage
 
 ### Audit System
 1. Model Requirements
@@ -100,49 +94,8 @@
    // Every model must extend Audit
    interface Audit {
        _id: string;
-       createdAtUTC?: Date;
-       updatedAtUTC?: Date;
-       createdBy?: string;
-       updatedBy?: string;
    }
    ```
-
-2. ViewModel Implementation
-   - Must implement `updateAudit`
-   - Track creation and updates
-   - Store user IDs for accountability
-   - Maintain UTC timestamps
-
-3. Audit Updates
-   ```typescript
-   // Required pattern for all audit updates
-   protected async updateAudit(
-       existingAudit: Partial<Audit> | null, 
-       userId: string
-   ): Promise<Audit>
-   ```
-
-### Authentication & Authorization
-1. JWT Structure
-   ```typescript
-   interface JWTPayload {
-       userId: string;
-       roles: string[];
-       exp: number;
-   }
-   ```
-
-2. Token Management
-   - Generate using `generateToken(payload, secret)`
-   - Verify using `verifyToken(token, secret)`
-   - Include expiration time
-   - Store in Authorization header
-
-3. Role-Based Access
-   - Define role enums
-   - Use middleware for role checks
-   - Implement role hierarchy
-   - Document required roles
 
 ### BaseViewModel Standards
 1. Database Connection
@@ -176,15 +129,82 @@
 
 ### Centralized Styling
 1. All styling should be managed through:
-   - **global.css** - For app-wide styles and utility classes
+   - **globalStyles.ts** - For app-wide styles, components, and colors
+   - **brandColors** - For all color definitions across the app
    - **tailwind.config.js** - For theme configuration
    - **gluestack-ui-provider/config.ts** - For component-specific theme variables
 
+2. **Color Usage**
+   - Always import and use colors from `brandColors` object
+   - Never use hardcoded color values in components
+   - Define new colors in the `brandColors` object when needed
+   - Use semantic color naming (e.g., `primaryButton`, `errorText`)
+
+3. **Style Reuse**
+   - Import styles from `globalStyles` for common components
+   - Extend base styles rather than duplicating
+   - Use composition for complex styling needs
+   - Follow style naming conventions:
+     ```typescript
+     // Example style naming and usage
+     button: {/* base button styles */},
+     buttonPrimary: {/* extends button */},
+     buttonSecondary: {/* extends button */},
+     ```
+
+4. **Global Style Management**
+   - Define new styles in appropriate categories:
+     - viewStyles - For View components
+     - textStyles - For Text components
+     - imageStyles - For Image components
+     - navigationStyles - For navigation components
+   - Export styles through globalStyles object
+   - Document all new style additions
+
 ### Component Guidelines
-1. **Use Tailwind Classes**
+
+1. **Use Global Styles**
+   ```typescript
+   import { globalStyles, brandColors } from "../styles/globalStyles";
+   
+   // Good
+   <View style={globalStyles.container}>
+     <Text style={globalStyles.headerText}>Title</Text>
+   </View>
+   
+   // Bad
+   <View style={{ 
+     padding: 10, 
+     backgroundColor: '#FFFFFF' // Hardcoded color
+   }}>
+     <Text style={{fontSize: 16}}>Title</Text>
+   </View>
+   ```
+
+2. **Extend Global Styles When Needed**
+   ```typescript
+   // Good
+   <View style={[
+     globalStyles.container, 
+     { marginTop: 10 }
+   ]}>
+   
+   // Bad
+   <View style={{
+     flex: 1,
+     padding: 20,
+     backgroundColor: '#FFFFFF'
+   }}>
+   ```
+
+3. **Custom Component Styling**
+   - Create component-specific styles in a separate file
+   - Import and use brandColors
+   - Follow naming conventions
+   - Document style purpose
 
 ### Components
-1. Structure
+1. **Structure**
    ```typescript
    // Single responsibility
    // Props interface
@@ -193,41 +213,34 @@
    // JSX at bottom
    ```
 
-2. State Management
+2. **Styling**
+   - Follow wireframe designs
+   - Use mobile-first approach
+   - Maintain consistent spacing
+
+3. **State Management**
    - Use React Query for API data
    - Context for global state
    - Local state for UI
    - Avoid prop drilling
 
-3. Styling
-   - Use Tailwind classes
-   - Follow design system
-   - Mobile-first approach
-   - Consistent spacing
-
-4. Performance
-   - Memoize when needed
-   - Lazy load routes
-   - Optimize images
-   - Monitor bundle size
-
 ### Data Handling
-1. API Calls
+1. **API Calls**
    - Use custom hooks
    - Handle loading states
-   - Error boundaries
-   - Type responses
+   - Implement error boundaries
+   - Type all responses
 
-2. Forms
-   - Form validation
-   - Error messages
-   - Loading states
-   - Success feedback
+2. **Forms**
+   - Implement form validation
+   - Display clear error messages
+   - Show loading states
+   - Provide success feedback
 
 ### TypeScript
-1. Strict mode enabled
-2. No `any` types
-3. Define interfaces
+1. Enable strict mode
+2. Avoid using `any` types
+3. Define interfaces for all data structures
 4. Use generics appropriately
 
 ## Quality Assurance
