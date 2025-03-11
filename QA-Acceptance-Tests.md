@@ -51,6 +51,11 @@ Links to [US 1.5 issue](https://github.com/vibqetowi/Minicap/issues/24)
 
 ## 2 - Outdoor Directions
 
+https://github.com/Minicapping-Soen390/Minicap/wiki/QA-Acceptance-Tests#14---show-current-location-building
+
+![Feature2-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/76145802-9305-4d15-a32d-fd6902c93186)
+
+
 ### 2.1 - Select Start and Destination Building for Outdoor Directions
 Links to [US 2.1 issue](https://github.com/vibqetowi/Minicap/issues/45)
 
