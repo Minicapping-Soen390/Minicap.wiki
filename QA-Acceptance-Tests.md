@@ -51,7 +51,7 @@ Links to [US 1.5 issue](https://github.com/vibqetowi/Minicap/issues/24)
 
 ## 2 - Outdoor Directions
 
-https://github.com/Minicapping-Soen390/Minicap/wiki/QA-Acceptance-Tests#14---show-current-location-building
+![image](https://github.com/user-attachments/assets/6ddef517-55cc-4182-a730-d9981e7f5077)
 
 ![Feature2-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/76145802-9305-4d15-a32d-fd6902c93186)
 
