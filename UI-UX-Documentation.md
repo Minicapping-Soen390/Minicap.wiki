@@ -186,49 +186,16 @@
 
 ### Current Wireframes (V3) <a name="current-wireframes"></a>
 
-| SGW Default View - Centred + Location | High Contrast Version |
-|--------------------------------------|-----------------------------------|
-|![V3 1](https://github.com/user-attachments/assets/f628cd19-2079-4d9c-a9f9-607294805408)|![V3HC 1](https://github.com/user-attachments/assets/404251a9-09d4-4eb5-b148-010ecb86701c)|
+#### Default Color Scheme
+| SGW Default View - Centred + Location | Search Building - Click on Building | Search Building Tab - Default View | Search Building Tab - Results View |  Outdoor Navigation | Indoor Navigation | Class Schedule - Default View | Class Schedule - Add Task | Points of Interest | Log In / Sign Up | External Notification |
+|----|----|----|----|----|----|----|----|----|----|----|
+|![V3 1](https://github.com/user-attachments/assets/f628cd19-2079-4d9c-a9f9-607294805408)|![V3 2](https://github.com/user-attachments/assets/a65a4162-7ea0-4cac-8937-34e0c0ba4bde)|![V3 3](https://github.com/user-attachments/assets/7584de39-162e-4a2d-8170-7334cb7fb293)|![V3 5](https://github.com/user-attachments/assets/9a71094a-52d5-4b85-a2fd-4ca5bca81468)|![V3 6](https://github.com/user-attachments/assets/f96fb70e-542d-4f14-a03a-ccbdd90e336b) |![V3 7](https://github.com/user-attachments/assets/511dfadc-4eb7-40ce-9156-8fef53bb218d) | ![V3 8](https://github.com/user-attachments/assets/39914d66-fd16-4a7e-8040-5a3a86c1fc60) |![V3 9](https://github.com/user-attachments/assets/edd29bdc-2a53-4299-81ec-c4885241e120) |![V3 12](https://github.com/user-attachments/assets/1c5b018f-bf90-4396-9225-30ced90b1ac5) |![V3 13](https://github.com/user-attachments/assets/88fb78c3-9e49-496f-a197-00cd9ab8b589) |![V3 14](https://github.com/user-attachments/assets/060ca1df-9def-4280-a90c-e190cc1ccbf5) |
 
-| Search Building - Click on Building | High Contrast Version |
-|----------------------------------|-----------------------------------|
-|![V3 2](https://github.com/user-attachments/assets/a65a4162-7ea0-4cac-8937-34e0c0ba4bde)|![V3HC 2](https://github.com/user-attachments/assets/628283c5-5158-4243-8b3b-cc62b2ec3bb2)|
+#### High Contrast Color Scheme (Accessibility Feature)
+| SGW Default View - Centred + Location | Search Building - Click on Building | Search Building Tab - Default View | Search Building Tab - Results View |  Outdoor Navigation | Indoor Navigation | Class Schedule - Default View | Class Schedule - Add Task | Points of Interest | Log In / Sign Up | External Notification |
+|----|----|----|----|----|----|----|----|----|----|----|
+|![V3HC 1](https://github.com/user-attachments/assets/404251a9-09d4-4eb5-b148-010ecb86701c)|![V3HC 2](https://github.com/user-attachments/assets/628283c5-5158-4243-8b3b-cc62b2ec3bb2)|![V3HC 3](https://github.com/user-attachments/assets/cfb642d4-22c3-4961-bd90-14a3fe0bdbfd)|![V3HC 5](https://github.com/user-attachments/assets/edf2d998-4b37-453a-899c-d6434e2be027)|![V3HC 6](https://github.com/user-attachments/assets/f96fb70e-542d-4f14-a03a-ccbdd90e336b) |![V3HC 7](https://github.com/user-attachments/assets/5aecf608-1543-4138-bccd-ee9fe5564c77) |![V3HC 8](https://github.com/user-attachments/assets/2022d076-b1e7-496a-982a-c142810226b8) |![V3HC 9](https://github.com/user-attachments/assets/61e86b9f-75b5-496b-9e6d-191e40e32b09) |![V3HC 12](https://github.com/user-attachments/assets/fd7715fc-6cdb-42d6-b86a-66b93153e72b) |![V3HC 13](https://github.com/user-attachments/assets/deb2631a-5e7c-4335-89d6-c4ea72f1e449) |![V3 14](https://github.com/user-attachments/assets/060ca1df-9def-4280-a90c-e190cc1ccbf5) |
 
-| Search Building Tab - Default View | High Contrast Version |
-|----------------------------------|-----------------------------------|
-|![V3 3](https://github.com/user-attachments/assets/7584de39-162e-4a2d-8170-7334cb7fb293)|![V3HC 3](https://github.com/user-attachments/assets/cfb642d4-22c3-4961-bd90-14a3fe0bdbfd)|
-
-| Search Building Tab - Results View | High Contrast Version |
-|-----------------------------|--------------------------|
-|![V3 5](https://github.com/user-attachments/assets/9a71094a-52d5-4b85-a2fd-4ca5bca81468)|![V3HC 5](https://github.com/user-attachments/assets/edf2d998-4b37-453a-899c-d6434e2be027)|
-
-| Outdoor Navigation | High Contrast Version |
-|-----------------------------|--------------------------|
-| ![V3 6](https://github.com/user-attachments/assets/f96fb70e-542d-4f14-a03a-ccbdd90e336b) | ![V3HC 6](https://github.com/user-attachments/assets/f96fb70e-542d-4f14-a03a-ccbdd90e336b) |
-
-| Indoor Navigation | High Contrast Version |
-|-----------------------------|--------------------------|
-| ![V3 7](https://github.com/user-attachments/assets/511dfadc-4eb7-40ce-9156-8fef53bb218d) | ![V3HC 7](https://github.com/user-attachments/assets/5aecf608-1543-4138-bccd-ee9fe5564c77) |
-
-| Class Schedule - Default View | High Contrast Version |
-|-----------------------------|--------------------------|
-| ![V3 8](https://github.com/user-attachments/assets/39914d66-fd16-4a7e-8040-5a3a86c1fc60) | ![V3HC 8](https://github.com/user-attachments/assets/2022d076-b1e7-496a-982a-c142810226b8) |
-
-| Class Schedule - Add Task | High Contrast Version |
-|-----------------------------|--------------------------|
-| ![V3 9](https://github.com/user-attachments/assets/edd29bdc-2a53-4299-81ec-c4885241e120) | ![V3HC 9](https://github.com/user-attachments/assets/61e86b9f-75b5-496b-9e6d-191e40e32b09) |
-
-| Points of Interest | High Contrast Version |
-|-----------------------------|--------------------------|
-| ![V3 12](https://github.com/user-attachments/assets/1c5b018f-bf90-4396-9225-30ced90b1ac5) | ![V3HC 12](https://github.com/user-attachments/assets/fd7715fc-6cdb-42d6-b86a-66b93153e72b) |
-
-| Log In / Sign Up | High Contrast Version |
-|-----------------------------|--------------------------|
-| ![V3 13](https://github.com/user-attachments/assets/88fb78c3-9e49-496f-a197-00cd9ab8b589) | ![V3HC 13](https://github.com/user-attachments/assets/deb2631a-5e7c-4335-89d6-c4ea72f1e449) |
-
-| External Notification |
-|-----------------------------|
-| ![V3 14](https://github.com/user-attachments/assets/060ca1df-9def-4280-a90c-e190cc1ccbf5) |
 
 
 ### Design Evolution <a name="design-evolution"></a>
