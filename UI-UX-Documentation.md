@@ -218,6 +218,19 @@
 |-----------------------------|--------------------------|
 | ![V3 9](https://github.com/user-attachments/assets/edd29bdc-2a53-4299-81ec-c4885241e120) | ![V3HC 9](https://github.com/user-attachments/assets/61e86b9f-75b5-496b-9e6d-191e40e32b09) |
 
+| Points of Interest | High Contrast Version |
+|-----------------------------|--------------------------|
+| ![V3 12](https://github.com/user-attachments/assets/1c5b018f-bf90-4396-9225-30ced90b1ac5) | ![V3HC 12](https://github.com/user-attachments/assets/fd7715fc-6cdb-42d6-b86a-66b93153e72b) |
+
+| Log In / Sign Up | High Contrast Version |
+|-----------------------------|--------------------------|
+| ![V3 13](https://github.com/user-attachments/assets/88fb78c3-9e49-496f-a197-00cd9ab8b589) | ![V3HC 13](https://github.com/user-attachments/assets/deb2631a-5e7c-4335-89d6-c4ea72f1e449) |
+
+| External Notification |
+|-----------------------------|
+| ![V3 14](https://github.com/user-attachments/assets/060ca1df-9def-4280-a90c-e190cc1ccbf5) |
+
+
 ### Design Evolution <a name="design-evolution"></a>
 
 |  | V1 | V1 - High Contrast | V2 | V2.5 | V3 | V3 - High Contrast |
@@ -233,7 +246,9 @@
 | Class Schedule - Add Task | N/A | N/A | ![V2 9](https://github.com/user-attachments/assets/c1d0a1be-0bb1-473d-844d-96692e35a36b) | N/A | ![V3 9](https://github.com/user-attachments/assets/edd29bdc-2a53-4299-81ec-c4885241e120) | ![V3HC 9](https://github.com/user-attachments/assets/61e86b9f-75b5-496b-9e6d-191e40e32b09) |
 | Class Schedule - Today's Schedule | N/A | N/A | ![V2 10](https://github.com/user-attachments/assets/e72a06c1-f7c2-47f4-a815-4ba956ea3b05) | N/A | N/A | N/A |
 | Class Schedule - Smart Itinerary | N/A | N/A | ![V2 11](https://github.com/user-attachments/assets/f2577aa4-f03a-4b57-9064-0de3ac64ae32) | N/A | N/A | N/A |
-
+| Points of Interest | N/A |  N/A |  N/A |  N/A | ![V3 12](https://github.com/user-attachments/assets/1c5b018f-bf90-4396-9225-30ced90b1ac5) | ![V3HC 12](https://github.com/user-attachments/assets/fd7715fc-6cdb-42d6-b86a-66b93153e72b) |
+| Log In / Sign Up | N/A |  N/A |  N/A |  N/A | ![V3 13](https://github.com/user-attachments/assets/88fb78c3-9e49-496f-a197-00cd9ab8b589) | ![V3HC 13](https://github.com/user-attachments/assets/deb2631a-5e7c-4335-89d6-c4ea72f1e449) |
+| External Notification | N/A |  N/A |  N/A |  N/A | ![V3 14](https://github.com/user-attachments/assets/060ca1df-9def-4280-a90c-e190cc1ccbf5) |  N/A |
 
 ### Archived Wireframes <a name="archived-wireframes"></a>
 #### (V2) 
