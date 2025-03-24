@@ -319,7 +319,7 @@ You can find the test folder: https://github.com/Minicapping-Soen390/Minicap/tre
 
 ## 3.6.5 Usability testing
 
-**Google Docs:** [Usability tests for Release 2](https://docs.google.com/document/d/1CgxMvSmgnDNukucPRQ_QCKhEzexdcLv8RW3GG55NQ48/edit?usp=sharing)
+**Google Docs:** [Usability tests for Release 3](https://docs.google.com/document/d/1CgxMvSmgnDNukucPRQ_QCKhEzexdcLv8RW3GG55NQ48/edit?usp=sharing)
 
 ## 3.6.6 SonarQube Report
 
