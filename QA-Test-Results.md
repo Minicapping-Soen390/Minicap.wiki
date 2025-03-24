@@ -17,6 +17,14 @@
   - [6.5 Usability Testing](#265-usability-testing)
   - [6.6 SonarQube Report](#266-sonarqube-report)
 
+- [Release 3](#release-3)
+  - [6.1 Unit Testing](#361-unit-testing)
+  - [6.2 Test Code Coverage](#362-test-code-coverage)
+  - [6.3 Acceptance Testing](#363-acceptance-testing)
+  - [6.4 System Tests](#364-system-tests)
+  - [6.5 Usability Testing](#365-usability-testing)
+  - [6.6 SonarQube Report](#366-sonarqube-report)
+
 ## Code Quality Metrics Over Time
 
 ```csv
@@ -270,6 +278,58 @@ Of our total complexity rating, 145 comes from our unit test files and the Campu
 During the last release, SonarQube identified a total of 162 issues, resulting in a technical debt of 1 day and 4 hours at a ratio of 0.8%. Of these, 143 issues originated from our coverage module. The coverage module is only necessary for generating Jest coverage reports and contains HTML files within the lcov-report folder. To resolve these issues, we retained only the essential files for the CI pipeline—junit.xml and lcov.info. for code coverage reporting. All identified issues from the last release have been addressed. We also run the linter regularly to catch errors, enforce coding standards, and improve code quality. Additionally, we use the Prettier extension in VS Code to enforce consistent styling for better readability. 
 
 In this release, SonarQube has identified 33 total issues, reducing our technical debt to 1 hour and 16 minutes, with a ratio of 0.1%—a significant improvement compared to the previous release. The file with the highest technical debt is _layout.tsx, contributing 25 minutes due to 9 code smells. SonarQube flags these as intentionality and consistency issues, primarily because an attribute used multiple times has been deprecated. However, these issues do not affect functionality and are considered minor. Among the identified issues: 14 are marked as medium severity, mostly flagging unused code. 11 are marked as low severity, also primarily due to unused code. These issues impact our clean code quality but do not affect functionality or debugging. Since they are quickly fixable, we will address them in the next iteration.
+
+
+# Release 3
+
+**Tested Features** (User Stories: Edge Cases, Assumptions, Mocking)
+
+**User Stories Covered**
+
+
+## 3.6.1 Unit Testing
+
+For unit testing, **Jest** with **React Testing Library** is used as React Native has built-in support for Jest. 
+You can find the test folder: https://github.com/Minicapping-Soen390/Minicap/tree/dev/src/__test__
+
+### React Testing Library Usage:
+- Rendering React Native components  
+- Querying elements and simulating user interactions  
+
+### Test Types:
+- Assertions, Snapshot Testing  
+- Mocking (Functions, Database Queries, Modules, API Calls, and Dependencies)  
+- Navigation and Component Testing  
+
+**Sprint 5**
+- Additional 5 Unit Tests** added for:
+- Search and filtering buildings
+- Error handling for incorrect user inputs
+- Mocked API failure scenarios
+- Due to constant modification of CampusMap.tsx and refactoring, many tests that were broken were fixed.
+
+**Sprint 6**
+
+
+## 3.6.2 Test Code Coverage
+
+## 3.6.3 Acceptance Testing
+
+## 3.6.4 System Tests
+
+## 3.6.5 Usability testing
+
+**Google Docs:** [Usability tests for Release 2](https://docs.google.com/document/d/1CgxMvSmgnDNukucPRQ_QCKhEzexdcLv8RW3GG55NQ48/edit?usp=sharing)
+
+## 3.6.6 SonarQube Report
+
+### 🛡️ Security Vulnerabilities
+
+### 🔁 Code Duplication
+
+### 📊 Code Complexity
+
+### 🛠️ Issues Report
 
 
 
