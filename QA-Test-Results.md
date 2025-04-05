@@ -315,6 +315,8 @@ You can find the test folder: https://github.com/Minicapping-Soen390/Minicap/tre
 
 ## 3.6.3 Acceptance Testing
 
+https://docs.google.com/spreadsheets/d/18Wtc-ROJasvmf_37tXjRKmPG577I3O61qfTMKf7J0ac/edit?gid=0#gid=0
+
 ## 3.6.4 System Tests
 
 ## 3.6.5 Usability testing
