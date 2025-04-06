@@ -17,6 +17,16 @@
     - [3.1 - View Class Schedule and Classroom Locations](#31---view-class-schedule-and-classroom-locations)  
     - [3.2 - Retrieve Classroom Location from Next Event](#32---retrieve-classroom-location-from-next-event)  
     - [3.3 - Generate Directions to My Next Class](#33---generate-directions-to-my-next-class)
+  - [5 - Indoor Directions](#5---indoor-directions)  
+    - [5.1 - Locate Rooms on a Specific Floor](#51---locate-rooms-on-a-specific-floor)  
+    - [5.2 - Show Shortest Indoor Path Directions](#52---show-shortest-indoor-path-directions)  
+    - [5.3 - Show Indoor Directions for Users with Disabilities](#53---show-indoor-directions-for-users-with-disabilities)  
+    - [5.4 - Highlight Indoor Points of Interest](#54---highlight-indoor-points-of-interest)  
+    - [5.5 - Show Directions Between Rooms on Different Floors](#55---show-directions-between-rooms-on-different-floors)  
+    - [5.6 - Indoor Directions from SGW to Loyola and Vice Versa](#56---indoor-directions-from-sgw-to-loyola-and-vice-versa)  
+  - [6 - Point of Interests](#6---point-of-interests)  
+    - [6.1 - Show Nearest Outdoor Points of Interest](#61---show-nearest-outdoor-points-of-interest)  
+    - [6.2 - Show Directions to a Selected Outdoor Point of Interest](#62---show-directions-to-a-selected-outdoor-point-of-interest)  
 
 # Acceptance Tests
 
@@ -104,3 +114,34 @@ Links to [US 3.2 issue](https://github.com/vibqetowi/Minicap/issues/52)
 
 ### 3.3 - Generate Directions to My Next Class
 Links to [US 3.3 issue](https://github.com/vibqetowi/Minicap/issues/159)
+
+## 5 - Indoor Directions
+
+### 5.1 - Locate Rooms on a Specific Floor  
+Links to [US 5.1 issue](https://github.com/vibqetowi/Minicap/issues/53)  
+
+### 5.2 - Show Shortest Indoor Path Directions  
+Links to [US 5.2 issue](https://github.com/vibqetowi/Minicap/issues/54)  
+
+### 5.3 - Show Indoor Directions for Users with Disabilities  
+Links to [US 5.3 issue](https://github.com/vibqetowi/Minicap/issues/55)  
+
+### 5.4 - Highlight Indoor Points of Interest  
+Links to [US 5.4 issue](https://github.com/vibqetowi/Minicap/issues/56)  
+
+### 5.5 - Show Directions Between Rooms on Different Floors  
+Links to [US 5.5 issue](https://github.com/vibqetowi/Minicap/issues/57)  
+
+### 5.6 - Indoor Directions from SGW to Loyola and Vice Versa  
+Links to [US 5.6 issue](https://github.com/vibqetowi/Minicap/issues/58)  
+
+
+<!-- Point of Interests -->
+
+## 6 - Point of Interests
+
+### 6.1 - Show Nearest Outdoor Points of Interest  
+Links to [US 6.1 issue](https://github.com/vibqetowi/Minicap/issues/59)  
+
+### 6.2 - Show Directions to a Selected Outdoor Point of Interest  
+Links to [US 6.2 issue](https://github.com/vibqetowi/Minicap/issues/60)
