@@ -319,6 +319,7 @@ https://docs.google.com/spreadsheets/d/18Wtc-ROJasvmf_37tXjRKmPG577I3O61qfTMKf7J
 
 ## 3.6.4 System Tests
 
+## 2 - Outdoor Navigation
 #### US 2.1
 Links to [US 2.1 issue](https://github.com/Minicapping-Soen390/Minicap/issues/229)
 
@@ -345,7 +346,51 @@ Links to [US 2.6 issue](https://github.com/Minicapping-Soen390/Minicap/issues/24
 
 https://github.com/user-attachments/assets/d9a4e88b-f914-468d-8289-a21bc0902a38
 
+---
 
+## 3 - Class Schedule & Directions to The Next Class
+
+### 3.1 - View Class Schedule and Classroom Locations
+Links to [US 3.1 issue](https://github.com/vibqetowi/Minicap/issues/51)
+
+
+### 3.2 - Retrieve Classroom Location from Next Event
+Links to [US 3.2 issue](https://github.com/vibqetowi/Minicap/issues/52)
+
+
+### 3.3 - Generate Directions to My Next Class
+Links to [US 3.3 issue](https://github.com/vibqetowi/Minicap/issues/159)
+
+## 5 - Indoor Directions
+
+### 5.1 - Locate Rooms on a Specific Floor  
+Links to [US 5.1 issue](https://github.com/vibqetowi/Minicap/issues/53)  
+
+### 5.2 - Show Shortest Indoor Path Directions  
+Links to [US 5.2 issue](https://github.com/vibqetowi/Minicap/issues/54)  
+
+### 5.3 - Show Indoor Directions for Users with Disabilities  
+Links to [US 5.3 issue](https://github.com/vibqetowi/Minicap/issues/55)  
+
+### 5.4 - Highlight Indoor Points of Interest  
+Links to [US 5.4 issue](https://github.com/vibqetowi/Minicap/issues/56)  
+
+### 5.5 - Show Directions Between Rooms on Different Floors  
+Links to [US 5.5 issue](https://github.com/vibqetowi/Minicap/issues/57)  
+
+### 5.6 - Indoor Directions from SGW to Loyola and Vice Versa  
+Links to [US 5.6 issue](https://github.com/vibqetowi/Minicap/issues/58)  
+
+
+<!-- Point of Interests -->
+
+## 6 - Point of Interests
+
+### 6.1 - Show Nearest Outdoor Points of Interest  
+Links to [US 6.1 issue](https://github.com/vibqetowi/Minicap/issues/59)  
+
+### 6.2 - Show Directions to a Selected Outdoor Point of Interest  
+Links to [US 6.2 issue](https://github.com/vibqetowi/Minicap/issues/60)
 
 ## 3.6.5 Usability testing
 
