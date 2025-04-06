@@ -13,7 +13,10 @@
     - [2.4 - Directions from SGW to Loyola and Vice Versa](#24---directions-from-sgw-to-loyola-and-vice-versa)
     - [2.5 - Support Multiple Transportation Modes](#25---support-multiple-transportation-modes)
     - [2.6 - Support for the Concordia Shuttle Service Breakdown](#26---support-for-the-concordia-shuttle-service-breakdown)
-
+  - [3 - Class Schedule and Directions](#3---class-schedule-and-directions)  
+    - [3.1 - View Class Schedule and Classroom Locations](#31---view-class-schedule-and-classroom-locations)  
+    - [3.2 - Retrieve Classroom Location from Next Event](#32---retrieve-classroom-location-from-next-event)  
+    - [3.3 - Generate Directions to My Next Class](#33---generate-directions-to-my-next-class)
 
 # Acceptance Tests
 
@@ -79,4 +82,25 @@ Links to [US 2.5 issue](https://github.com/vibqetowi/Minicap/issues/49)
 ### 2.6 - Support for the Concordia Shuttle Service Breakdown
 Links to [US 2.6 issue](https://github.com/vibqetowi/Minicap/issues/20)
 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+3.1 - View Class Schedule and Classroom Locations
+--
+3.2 - Retrieve Classroom Location from Next Event
+3.3 - Generate Directions to My Next Class
 
+---
+
+## 3 - Class Schedule & Directions to The Next Class
+
+### 3.1 - View Class Schedule and Classroom Locations
+Links to [US 3.1 issue](https://github.com/vibqetowi/Minicap/issues/51)
+
+
+### 3.2 - Retrieve Classroom Location from Next Event
+Links to [US 3.2 issue](https://github.com/vibqetowi/Minicap/issues/52)
+
+
+### 3.3 - Generate Directions to My Next Class
+Links to [US 3.3 issue](https://github.com/vibqetowi/Minicap/issues/159)
