@@ -326,8 +326,9 @@ Links to [US 2.1 issue](https://github.com/Minicapping-Soen390/Minicap/issues/22
 
 #### US 2.2
 Links to [US 2.2 issue](https://github.com/Minicapping-Soen390/Minicap/issues/231)
-
+App detects that the user is inside a Concordia building and automatically sets up the user's start location  
 ![2 2part1](https://github.com/user-attachments/assets/03c634bb-7893-4c98-af65-2e1ce49b81df)
+App detects that the user is outside a Concordia building and automatically and prompts the user to set up a start location 
 ![2 2part2](https://github.com/user-attachments/assets/a93a5c20-8c2e-4cbb-9e0e-2eae21e80718)
 
 #### US 2.4
