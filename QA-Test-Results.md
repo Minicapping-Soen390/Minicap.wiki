@@ -319,6 +319,26 @@ https://docs.google.com/spreadsheets/d/18Wtc-ROJasvmf_37tXjRKmPG577I3O61qfTMKf7J
 
 ## 3.6.4 System Tests
 
+#### US 2.1
+Links to [US 2.1 issue](https://github.com/Minicapping-Soen390/Minicap/issues/229)
+
+![2-1](https://github.com/user-attachments/assets/31017e31-8b81-4354-ae7f-af2a8929c2f0)
+
+#### US 2.2
+Links to [US 2.2 issue](https://github.com/Minicapping-Soen390/Minicap/issues/231)
+
+![2 2part1](https://github.com/user-attachments/assets/03c634bb-7893-4c98-af65-2e1ce49b81df)
+![2 2part2](https://github.com/user-attachments/assets/a93a5c20-8c2e-4cbb-9e0e-2eae21e80718)
+
+#### US 2.4
+Links to [US 2.4 issue](https://github.com/Minicapping-Soen390/Minicap/issues/228)
+
+![2 4](https://github.com/user-attachments/assets/3575076b-b7b6-4928-96e8-c676e3c57be1)
+
+#### US 2.6
+Links to [US 2.4 issue](https://github.com/Minicapping-Soen390/Minicap/issues/228)
+
+
 ## 3.6.5 Usability testing
 
 **Google Docs:** [Usability tests for Release 3](https://docs.google.com/document/d/1CgxMvSmgnDNukucPRQ_QCKhEzexdcLv8RW3GG55NQ48/edit?usp=sharing)
