@@ -336,7 +336,10 @@ Links to [US 2.4 issue](https://github.com/Minicapping-Soen390/Minicap/issues/22
 ![2 4](https://github.com/user-attachments/assets/3575076b-b7b6-4928-96e8-c676e3c57be1)
 
 #### US 2.6
-Links to [US 2.4 issue](https://github.com/Minicapping-Soen390/Minicap/issues/228)
+Links to [US 2.6 issue](https://github.com/Minicapping-Soen390/Minicap/issues/246)
+
+https://github.com/user-attachments/assets/d9a4e88b-f914-468d-8289-a21bc0902a38
+
 
 
 ## 3.6.5 Usability testing
