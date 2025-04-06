@@ -92,14 +92,6 @@ Links to [US 2.5 issue](https://github.com/vibqetowi/Minicap/issues/49)
 ### 2.6 - Support for the Concordia Shuttle Service Breakdown
 Links to [US 2.6 issue](https://github.com/vibqetowi/Minicap/issues/20)
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-3.1 - View Class Schedule and Classroom Locations
---
-3.2 - Retrieve Classroom Location from Next Event
-3.3 - Generate Directions to My Next Class
-
 ---
 
 ## 3 - Class Schedule & Directions to The Next Class
