@@ -35,6 +35,8 @@ Code Complexity,384,Cyclomatic complexity: 292 (most complex file: 60), "Cycloma
 Technical Debt,1 day 4 hours (0.8%),1 hour 16 minutes (0.1%)"1 hour 31 minutes (0.1%)",
 Issues Reported,162 total issues (143 from coverage module),"33 total issues (14 medium, 11 low)"
 ```
+![image](https://github.com/user-attachments/assets/0b414c9b-e796-4aec-a049-8431309d1c84)
+
 ![image](https://github.com/user-attachments/assets/3cca93f9-10b1-407e-944b-777185326cc3)
 ![image](https://github.com/user-attachments/assets/43b304a0-cd81-4e3a-b2f7-61051ec528d2)
 ![image](https://github.com/user-attachments/assets/d5a715df-beb8-408a-861c-9d359984b9d1)
