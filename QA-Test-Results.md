@@ -449,7 +449,7 @@ During Release 2, we observe a duplicated code density of 0.4% across our codeba
 ### 📊 Code Complexity
 ![image](https://github.com/user-attachments/assets/f215e6d5-5c10-4c65-bbaa-0d9887fa3221)
 
-Over time, we can observe useful insights into our cyclomatic complexity. Despite the fact the implementation of new features, we can observe that the cyclomatic complexity was reduced two times. We conducted two major pull requests where we addressed. 
+Over time, we can observe useful insights into our cyclomatic complexity. Despite the fact the implementation of new features, we can observe that the cyclomatic complexity was reduced two times. We conducted two major pull requests where we addressed. It addressed the objectives of low coupling and high cohesion.
 
 - https://github.com/Minicapping-Soen390/Minicap/pull/289
 
