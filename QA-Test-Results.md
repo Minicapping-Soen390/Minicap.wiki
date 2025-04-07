@@ -35,6 +35,9 @@ Code Complexity,384,Cyclomatic complexity: 292 (most complex file: 60)
 Technical Debt,1 day 4 hours (0.8%),1 hour 16 minutes (0.1%)
 Issues Reported,162 total issues (143 from coverage module),"33 total issues (14 medium, 11 low)"
 ```
+![image](https://github.com/user-attachments/assets/3cca93f9-10b1-407e-944b-777185326cc3)
+![image](https://github.com/user-attachments/assets/43b304a0-cd81-4e3a-b2f7-61051ec528d2)
+![image](https://github.com/user-attachments/assets/a02da6bd-2c7f-4150-8d56-fa6d03a224e3)
 
 ## 1.6.1 Unit Testing
 
@@ -445,6 +448,7 @@ During Release 2, we observe a duplicated code density of 0.4% across our codeba
 
 ### 📊 Code Complexity
 ![image](https://github.com/user-attachments/assets/f215e6d5-5c10-4c65-bbaa-0d9887fa3221)
+
 Over time, we can observe useful insights into our cyclomatic complexity. Despite the fact the implementation of new features, we can observe that the cyclomatic complexity was reduced two times. We conducted two major pull requests where we addressed. 
 
 - https://github.com/Minicapping-Soen390/Minicap/pull/289
