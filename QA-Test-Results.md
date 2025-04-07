@@ -445,6 +445,22 @@ During Release 2, we observe a duplicated code density of 0.4% across our codeba
 
 ### 📊 Code Complexity
 ![image](https://github.com/user-attachments/assets/f215e6d5-5c10-4c65-bbaa-0d9887fa3221)
+Over time, we can observe useful insights into our cyclomatic complexity. Despite the fact the implementation of new features, we can observe that the cyclomatic complexity was reduced two times. We conducted two major pull requests where we addressed. 
+
+- https://github.com/Minicapping-Soen390/Minicap/pull/289
+
+```CampusMap.tsx``` has been refactored so that the functions now reside in ```mapUtils``` and ```shuttleUtils``` The coordinates of the campus centers have been moved to their own JSON file in the data folder. It has reduced our cyclomatic complexity from 484 to 419.
+
+- https://github.com/Minicapping-Soen390/Minicap/pull/303
+
+Where we addressed two bugs, one warning, all the SonarQube issues at the time. ```CampusMap.test.tsx``` was also refactored with ```mapUtils.test```, shuttleUtils.tsx based on the first refactoring PR. It has reduced our cyclomatic complexity from 750 to 687.
+
+Specifically, we had to switch the repository owner and create an organization, which broke our repository’s connection to both the SonarQube and CodeCov reports. Our cyclomatic complexity is currently at 687. The most complex file has a complexity of 76, which falls under the 'Too complex, needs major refactoring' category, as defined by Tom McCabe in Software Quality Metrics to Identify Risk. The files with the highest cyclomatic complexity are:
+- src/app/(tabs)/CampusMap.tsx
+- src/Shared/utils/mapUtils.tsx
+- src/MVVM/services/SvgProcessorService.ts
+
+Of our total complexity rating, 43 comes from CampusMap.test.tsx and 76 from CampusMap.tsx, which contains the core logic for most of our features. We currently have 66 unit tests spread across 11 files, with complexity distributed as follows: 129 in the app module and 161 in the test module. This analysis indicates that complexity is highly concentrated in a few key modules.
 
 ### 🛠️ Issues Report
 ![image](https://github.com/user-attachments/assets/0e895333-1222-4da6-b8e0-35686d866eab)
