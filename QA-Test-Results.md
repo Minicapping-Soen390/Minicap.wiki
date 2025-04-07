@@ -290,7 +290,7 @@ In this release, SonarQube has identified 33 total issues, reducing our technica
 ## 3.6.1 Unit Testing
 
 For unit testing, **Jest** with **React Testing Library** is used as React Native has built-in support for Jest. 
-You can find the test folder: https://github.com/Minicapping-Soen390/Minicap/tree/dev/src/__test__
+You can find the test folder: https://github.com/Minicapping-Soen390/Minicap/tree/vibqetowi-patch-1/src/__test__
 
 ### React Testing Library Usage:
 - Rendering React Native components  
@@ -311,6 +311,7 @@ You can find the test folder: https://github.com/Minicapping-Soen390/Minicap/tre
 - Additional 20 Unit Tests** added for CampusMap.tsx, Utils files, and service files for outdoor navigation
 - Reduced duplicated lines in test files and condensed some unit tests. (e.g. render the component in beforeEach instead of repeating the same lines over and over again
 - Due to constant modification of CampusMap.tsx with its the related files and refactoring, many tests that were broken were fixed.
+
 
 #### 📄 Unit Tests Report:
 ![image](https://github.com/user-attachments/assets/703b6eaa-f1b0-4ee4-8c76-6f3632011beb)
