@@ -302,16 +302,29 @@ You can find the test folder: https://github.com/Minicapping-Soen390/Minicap/tre
 - Navigation and Component Testing  
 
 **Sprint 5**
-- Additional 5 Unit Tests** added for:
-- Search and filtering buildings
+- Due to constant modification of CampusMap.tsx and refactoring, 14 unit tests that were broken were fixed.
+- Added 10 UTs for shuttleUtils and MapUtils 
 - Error handling for incorrect user inputs
 - Mocked API failure scenarios
-- Due to constant modification of CampusMap.tsx and refactoring, many tests that were broken were fixed.
 
 **Sprint 6**
+- Additional 20 Unit Tests** added for CampusMap.tsx, Utils files, and service files for outdoor navigation
+- Reduced duplicated lines in test files and condensed some unit tests. (e.g. render the component in beforeEach instead of repeating the same lines over and over again
+- Due to constant modification of CampusMap.tsx with its the related files and refactoring, many tests that were broken were fixed.
 
+#### 📄 Unit Tests Report:
+![image](https://github.com/user-attachments/assets/703b6eaa-f1b0-4ee4-8c76-6f3632011beb)
 
 ## 3.6.2 Test Code Coverage
+
+**Achieved a code coverage over 85%.**
+
+CodeCov dashboard: https://app.codecov.io/gh/Minicapping-Soen390/Minicap/tree/vibqetowi-patch-1
+
+![image](https://github.com/user-attachments/assets/a5d1a1c9-242c-4002-a685-2bba9fef97dd)
+![image](https://github.com/user-attachments/assets/24486e01-588f-4a1b-9a00-ca8b6b535bc3)
+![image](https://github.com/user-attachments/assets/2221983b-b2c2-4200-bc11-1a7d76f52332)
+![image](https://github.com/user-attachments/assets/361ccb7b-80f0-4efb-b6d8-7d2e70a72120)
 
 ## 3.6.3 Acceptance Testing
 
