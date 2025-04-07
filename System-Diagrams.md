@@ -8,10 +8,8 @@
 
 ![Component Diagram](plantuml/img/component-diagram.png)
 
-## Entity Relationship Diagram (ERD)
-
-### Original ERD
-![ER Diagram](plantuml/img/erd.png)
+## Backend Class Diagram MVVM
+![Class Diagram MVVM](plantuml/img/class-diagram.drawio.svg)
 
 ### Complete System ERD (with Shuttle Integration)
 ![Complete System ER Diagram](plantuml/img/complete-system-erd.png)

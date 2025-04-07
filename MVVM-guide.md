@@ -1,124 +1,198 @@
-# MVVM Guide: From Theory to Our Code 🚀
+# MVVM Guide: Our Implementation 🚀
 
-## What's MVVM?
+## How We Use MVVM
 
-Three key parts working together:
-1. Models: Data structures
-2. ViewModels: Business logic 
-3. Views: UI components
+Our architecture has four key layers working together:
+1. **Models**: Data structures and interfaces
+2. **Repositories**: Data access interfaces and implementations 
+3. **Services**: Business logic and external integrations
+4. **ViewModels**: State management for views
+5. **Views**: UI components (not in MVVM directory)
 
 ## Deep Dive into Each Layer
 
-### 1. Models & Why They Matter
-Models are TypeScript interfaces that act as contracts for our data structures. Think of them as blueprints that everyone agrees to follow:
-- They enforce data consistency across the app
-- TypeScript catches mistakes at compile time
-- Different teams can work independently knowing the data shape
-- We can change data sources without breaking dependent code
+### 1. Models: Data Contracts 📝
 
-### 2. Repositories (The "API Contracts" 🤝)
-Repositories are interfaces that define HOW we interact with data sources:
-- They abstract away the actual data access
-- Make testing easier (we can swap real APIs for mocks)
-- Create a clear contract between frontend and backend
-- Allow us to change implementations without touching business logic
-
-### 3. ViewModels (The "Brain" 🧠)
-ViewModels are where the actual work happens:
-- They implement repository interfaces
-- Handle all business logic and data transformations
-- Manage loading/error states
-- Keep views updated with latest data
-
-## The Pattern in Action
-
-Here's how all pieces work together using a Building example:
-
-### 1. Model (What our data looks like)
+Models are TypeScript interfaces that define our data structures:
 ```typescript
-interface Building extends Audit {
-  name: string;  
-  address: string;
-  description: string;
-  polygonShape?: any;  // Type TBD
-  openingHours?: string;
-  floors: string; 
-  outdoorLocation: string; 
+// Example from Room.ts
+export interface Room extends Audit {
+  name: string;
+  label: string;
+  coordinates: Point[];
+  floor: string;
+  building: string;
+  type: string;
+  searchTerms: string[];
+  roomNumber?: string;
+  boundingBox: BoundingBox;
+  center: Point;
+  metadata?: {
+    style?: {
+      [key: string]: string;
+    };
+    [key: string]: any;
+  };
 }
 ```
 
-### 2. Repository Interface (How we access data)
+Models:
+- Define consistent data structure across the app
+- Extend `Audit` for consistent tracking fields
+- Are pure type definitions with no logic
+- Provide TypeScript intellisense and compile-time checking
+
+### 2. Repositories: Data Access Layer 💾
+
+Repositories define interfaces and implementations for data access:
+
 ```typescript
-interface BuildingRepository {
-  findBuildingById(_id: string): Promise<Building>;
-  findBuildingsByCampus(campusId: string): Promise<Building[]>;
-  getAllBuildings(): Promise<Building[]>;
+// Interface definition
+export interface IShuttleRepository {
+  getShuttleLocations(): Promise<ShuttlePoint[]>;
+  getNextDepartureTime(campus: 'SGW' | 'LOYOLA'): Promise<ShuttleDepartureInfo>;
+  getShuttleStops(): Promise<ShuttleStop[]>;
+  // ...more methods
 }
-```
 
-### 3. ViewModel (Business Logic)
-```typescript
-class BuildingViewModel extends BaseViewModel<Building> implements BuildingRepository {
-  private readonly COLLECTION_NAME = "buildings";
-
-  async findBuildingById(_id: string): Promise<Building> {
-    return this.withCollection(this.COLLECTION_NAME, async (collection) => {
-      const doc = await collection.findOne({ _id: id });
-      if (!doc) throw new Error(`Building with id ${id} not found`);
-      return this.mapToDTO(doc);
-    });
+// Implementation
+export class ShuttleRepositoryImpl extends BaseRepository<ShuttlePoint> implements IShuttleRepository {
+  // Method implementations
+  async getShuttleLocations(): Promise<ShuttlePoint[]> {
+    // Implementation details
   }
-  // ...other repository methods...
 }
 ```
 
+Repositories:
+- Extend `BaseRepository` for common functionality
+- Have clear interfaces in `/Interfaces` directory
+- Abstract the data source from the rest of the app
+- Allow for easy mocking in tests
 
-## Why This Pattern Rules 👑
+### 3. Services: Business Logic Layer 🧰
 
-1. **Type Safety & Interfaces**
-   - TypeScript ensures data consistency
-   - Interfaces define clear contracts
-   - IDE support and autocomplete
-   - Catch errors before they hit production
+Services handle complex business operations and external integrations:
 
-2. **Separation of Concerns**
-   - Models: Pure data structures (no logic)
-   - Repositories: Data access only (no business rules)
-   - ViewModels: Business logic (no UI stuff)
-   - Views: Pure UI (no business logic)
+```typescript
+export class ShuttleService extends BaseService {
+  private sessionInitialized: boolean = false;
 
-3. **Testability**
-   - Mock repositories for unit tests
-   - Test business logic in isolation
-   - UI testing with fake data
-   - Easy to set up test scenarios
+  private async initializeSession(): Promise<void> {
+    // Implementation details
+  }
 
-## Best Practices 🔄
+  async getShuttleLocations(): Promise<ShuttlePoint[]> {
+    // Implementation details
+  }
+  
+  // ...more methods
+}
+```
 
-1. **Always handle loading and error states**
-   - Users should never see blank screens
-   - Clear error messages help debugging
-   - Loading states improve UX
+Services:
+- Extend `BaseService` for common functionality
+- Handle complex operations like API calls
+- Process and transform data
+- Isolate external dependencies
 
-2. **Use repository interfaces**
-   - Never access APIs directly from components
-   - Keep data access patterns consistent
-   - Makes testing and mocking easier
+### 4. ViewModels: UI State Management 🧠
 
-3. **Keep ViewModels focused**
-   - One responsibility per ViewModel
-   - Share logic through composition
-   - Keep methods small and focused
+ViewModels manage state and business logic for views:
 
-4. **Leverage TypeScript**
-   - Use strict mode
-   - Define clear interfaces
-   - Let the compiler catch errors
+```typescript
+export class ShuttleViewModel extends BaseViewModel<ShuttleState> {
+  private repository: ShuttleRepositoryImpl;
+  private service: ShuttleService;
+  private state: ShuttleState;
 
-Pro Tips:
-- Start with interfaces before implementation
-- Write tests alongside new features
-- Document your ViewModels
-- Use dependency injection for better testing
+  constructor() {
+    super();
+    this.repository = (ShuttleRepositoryImpl as any).getInstance();
+    this.service = (ShuttleService as any).getInstance();
+    // Initialize state
+  }
+
+  async fetchShuttleLocations(): Promise<void> {
+    // Implementation using repository and service
+  }
+  
+  // State accessors and other methods
+}
+```
+
+ViewModels:
+- Extend `BaseViewModel` for state management
+- Use repositories and services to fetch and process data
+- Manage UI state including loading and error states
+- Provide observable properties for views
+
+## The Complete Flow
+
+Here's how all layers work together using the Shuttle feature as an example:
+
+1. **Models** define data structures (`ShuttlePoint`, `ShuttleRoute`, etc.)
+2. **Repository Interface** declares data access methods (`getShuttleLocations()`)
+3. **Repository Implementation** provides actual data access logic
+4. **Service** handles complex operations like API session management
+5. **ViewModel** uses repositories and services to manage UI state
+6. **View** (React components) consumes the ViewModel
+
+## Benefits of Our Implementation 👑
+
+1. **Clear Separation of Concerns**
+   - Models: Pure data structures
+   - Repositories: Data access patterns
+   - Services: Business logic and external integrations
+   - ViewModels: UI state management
+   - Views: Pure UI components
+
+2. **Testability**
+   - Each layer can be tested independently
+   - Mock repositories and services for unit tests
+   - Test business logic without UI dependencies
+
+3. **Maintainability**
+   - Consistent patterns across the application
+   - Modular components that can be developed independently
+   - Single responsibility principle applied at each layer
+
+4. **Type Safety**
+   - TypeScript interfaces ensure data consistency
+   - Compile-time checking for errors
+   - IDE support with autocomplete
+
+## Best Practices in Our Codebase 🔄
+
+1. **State Management in ViewModels**
+   - Use `makeAutoObservable` for reactive properties
+   - Handle loading, error, and success states
+   - Expose only necessary properties and methods
+
+2. **Service Implementation**
+   - Keep services focused on specific domains
+   - Handle external integrations in services
+   - Abstract complex operations from ViewModels
+
+3. **Repository Pattern**
+   - Define clear interfaces before implementation
+   - Keep repository methods focused on data access
+   - Use standard patterns for CRUD operations
+
+4. **Error Handling**
+   - Use consistent error handling patterns
+   - Provide meaningful error messages
+   - Handle errors at the appropriate layer
+
+## Example: SvgProcessor Feature
+
+The SvgProcessor feature demonstrates our MVVM architecture:
+
+- **Model**: `Room.ts` and `Building.ts` define structure
+- **Service**: `SvgProcessorService` handles SVG parsing logic
+- **Repository**: `RoomRepository` handles saving and loading building data
+- **ViewModel**: `SvgProcessorViewModel` coordinates parsing and saving
+
+This separation allows each component to focus on its specific responsibility while working together to provide a complete feature.
 
 Remember: The goal is maintainable, predictable code through clear separation of concerns! 🎉

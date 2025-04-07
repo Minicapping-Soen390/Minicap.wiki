@@ -2,10 +2,11 @@
 skinparam linetype ortho
 skinparam groupInheritance 2
 
-title ER diagram (Crow's Foot) (updated 2025-03-09)
+title ER diagram (Crow's Foot) (updated 2025-03-10)
 
 note as AuditNote
-  All entities contains _id: string
+  All entities contains _id: string (required)
+  createdAt?, updatedAt?, createdBy?, updatedBy? (optional)
 end note
 
 enum TransportationMode {
@@ -22,10 +23,10 @@ enum TransportationMode {
 
 enum POICategory {
     RESTAURANT
-    COFFEE_SHOP
+    CAFE
+    BAR
     BATHROOM
     LIBRARY
-    OTHER
 }
 
 enum LocationType {
@@ -135,10 +136,11 @@ entity "Floorplan" as Floorplan {
 }
 
 entity "POI" as POI {
-    type: VARCHAR
-    name: VARCHAR
-    category: ENUM
-    description: TEXT
+    type?: VARCHAR
+    name?: VARCHAR
+    category?: ENUM
+    description?: TEXT
+    location?: VARCHAR
 }
 
 

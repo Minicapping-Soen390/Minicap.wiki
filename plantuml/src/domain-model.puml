@@ -2,15 +2,19 @@
 skinparam linetype ortho
 skinparam groupInheritance 2
 
-title UML domain model (updated 2025-03-09)
+title UML domain model (updated 2025-03-10)
 
 ' Existing classes
 abstract class AuditableEntity {
   - _id: string
+  - createdAt?: Date
+  - updatedAt?: Date
+  - createdBy?: String
+  - updatedBy?: String
 }
 note "All classes extend AuditableEntity" as N1
 abstract class Location {
-    - locationType: LocationType
+    - locationType?: LocationType
     + getLocation(): Location
 }
 class GoogleMapsLocation extends Location {
@@ -93,10 +97,21 @@ class Room {
     - type: String
 }
 class POI {
-    - name: String
-    - category: POICategory
-    - description: String
+    - type?: String
+    - name?: String
+    - category?: POICategory
+    - description?: String
+    - location?: String
 }
+
+enum POICategory {
+    RESTAURANT
+    CAFE
+    BAR
+    BATHROOM
+    LIBRARY
+}
+
 class Weather {
     - forecast: ForecastData
     + getForecastForLocation(location: GoogleMapsLocation): ForecastData
@@ -132,8 +147,6 @@ Building "1" -- "*" Floor
 Floor "1" -- "1" Floorplan
 Floor "1" -- "*" Room
 Room "1" -- "1" FloorplanLocation
-
-POI "*" -- "1" Location
 
 Building "1" -- "1" GoogleMapsLocation
 Campus "1" -- "1" GoogleMapsLocation

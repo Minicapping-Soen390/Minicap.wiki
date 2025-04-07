@@ -1,0 +1,2103 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: #FFFFFF; background-color: light-dark(#FFFFFF, #121212);" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="3198px" height="1998px" viewBox="-0.5 -0.5 3198 1998" content="&lt;mxfile&gt;&lt;diagram id=&quot;C5RBs43oDa-KdzZeNtuy&quot; name=&quot;Backend System&quot;&gt;7V1bc9s4sv41qXIekhIvuj1avmRSlcykbE9m92mLkWCJG0pUkZQd769fXHlDUwIokJIdnJNzxgJBEEQ3uj82+vLOu1r/+pQE29XXeIGid+5g8eudd/3OdZ3R0MP/IS0vrGUy8FnDMgkXvFPRcB/+D/HGAW/dhQuUVjpmcRxl4bbaOI83GzTPKm1BksTP1W6PcVR96jZYIqnhfh5Ecus/4SJbsVZ/NCld+AOFyxV/tOcN+Mx/BPOfyyTebfgD37neLf0fdnkdiMF4/3QVLOLnUpN38867SuI4Y3+tf12hiCyuWDd2323D1Xx+CdpkKjdM2A1PQbTj735/c3OPWz7g/5vhl0H4TdzBVRSkKf7vdRgsk2DN5569iAXL0C/8uNkqW0e4wcF/plkS/0RXcRQnuGUTb3DP2WMYRbWmIAqXG/xzjieMcPvsCSVZiElxyS+sw8WCPGb2vAozdL8N5uSZz5jxcBtdaUTeZUCGjzcZZ6Zh/ptPElgZ3kQeiH6VmvhKfULxGmXJC+7Cr7qD0ZDdw/l65PHfzwWXTKectKsSg7iCPwLOmct88II4+A9OnwbiDiRi/Z2iJL3Cr5nEUYSXr06X9DlcRwFb+8piKCx8FpMVnq/CaPEleIl35FXSDLOE+DVbxUn4PzxsUBA9SAQF3FGlxz25k9MpQSnu802Qwqk1fQ1+VTp+CdKMN8zxawbbNPyRv8Y6SJbhZhZnWbzmnQxQ2hmIDcop7XiioURqdwSQ2hn5BkjtSKQmG/I/O0zve5Q8hWQTXOKWz3+XWvCSu55DloB2juLlklCW9vvCfrijiFBO4pvRMstXTt7Xups5Qo9ZI0eleAuHm+UX2ufaL1ru+CKSphjf+xhRybjCAgBt6GbPgixgpCcvuY3DTUYXeTjD/zAtrgYfh++GeOJX+LdT/Mb/SPckw6+M3yUIKWMgzFfPKM1glhko88yL4AY1BvFN8Icr8YdEuyikNGG0E2rMaUW4XAZzSj0QQl5/cCRqejI1PYByUfADRd/iNMzCmIyfsL41ih4iWpUrw80KJaEpYo4Vd/vEAC09gJb4JQafUHYZRXSrXrwvbe78Krl0QYa5pJRP8KrL/a4SFGSIdiXSg3W+Q8swxWIfLcgF+aa/twtxEx4fbyd3sKNNDf2vUYSK/tX5WJHSngsnilw4MsCGvsSGN0947rlysdDCCLRw/WENWgwmgLCZQNDCN4EihzC0QITYd2hLpHKMh2Sw4abWWoMYQZbhD4RgM0fSnZfQpdrtePCdfOf3Wmv9mbtsVcVAl6UWdQxU5W4LgOqM7Stz9h4ABLHxxAQAGlkApAOAtInpOIpCyQQCGgPEvKX/uATKt+kgXG8jtMZNAV06u1+PITEALyASi711FI1lSxOlrDVe9GC8ABEGaLxwTSCM6R6EUdXcNR2spbqt+WKfNJgoc42m+cIzoL1d2ZJptfce7a1NzFF/5gtXNlWWDQ90q15s0DP9g+1m+uf1w1+gUeMyiuj1qs2DSIQl2qAED/nHw9cvzSNaEdCeaxTNDUMDeMCTMZ/0rWnxgBE84E2V8IALyQcDcMCTkR/V7+t4s4wrcOArabmeNVmcft+tnG+Wo7Q5RGDXgDb3ZLxntXmzNtcn5lB1tx5PSx9CZpVP8bKAtl/j5nbsEFC+4I41oXwHU4lWaLFEQqVyepTcOdCvMPsXXzjy979Lf1//Kv94ET/w19nLv8Tt5Me/y1eKm+iv4q7FJXHgwT9/RDFRsqTpNiSvQjssgnRFHT6cfcoxjXfJnL+YLzyIsHJFvNuYLyJ56b3ESVCEWfsJVUY/aoPJcJkcm1nY0wPsAX04vI5gj+9a2HOkEPXVab4H9kAENgF7fOjc3sKeJtijT0wI9oC71QAt5cPvAvbU5bNFPeY2LIR6wA1rAPUMASJfue8uZyHRno/EsRT/nM1KZqfPsyBFhX2aGp8fGs3NJ9TU/uAVa2on95kV/uKA/XLsQ+cVIwOaemjPknUE+VD7oNFXpKYBQT6EjpIHpX8zZpa+TF828wv8TmHG3U4e3vP/BulPYKuXDNWV4T6hbPbyecHGq/u+AQN6t0pjXkYRGzJB8zhZpA/x/c9wywYktKMueevg1524fIeyXbLJOwDP/nyz2a1RQjkHeL8Dc7oNN/wlMcdjEXbza4vlRUpZjlrgi9988NvdZl56EJnwjziO5Ede0e+s83hN5vgIUZPN5RDH1N6w4SnMXVKRZ6pDWqzRXgzJWANWKo4BsCEUkw7YOFd/y9cNLjxBin2nH5MxwAhGonZG0PmoRRdN6CLfN8egC5CaBtDFSLbpgOiCbuR/wmz1V7IMNpjvE443SPtNSYWwI2yqWWLR9fMhhcBvOqRkvmNOWYjJlJ6PpUH90LylGsM4hR3Vl4FBSiAOHfA6nBOmCagLb8TZINek8Y//ktDNCgpgcZkV5U8jM6kY0lL54t3UNf892izoXX/GWfiItxSZe1peN7wvqgvHZoh7oiUWjiRglTk1SbMR783m0Hq9LxeLS7ykT5h9HuI6WT8DaCXgvdkVcS+f9i4hu44YNxQ5ThG60s4FJm6cXG0CtypzIIuuMo07hEd9QtST/DZOxJsrLhd0jbqqQxeycI3uIxKvS65cYC5BD7iJ9sIqlHUqtWI2e69PATUGuSLu9pEKZzQ+W8DxICXi/hBRLDY1pcRkbAoqMceE780IsFwfwqaVOFMLTc1AU78OTaETqjHIByaOqEaQ1dtC00Zo6ikTeI/hqytoKod1yaqZxpIyzUBiQR9etkiW/eZAWDXKVB2K8ZkWGGLXoKY0IURtPipAooieLWYCh9Aeepqi6an6KOilS4G40ExarYyO2erwDDt5eLE835IYCx+0fw5b1qkA7fpfI528BrGjMua+WQchN/Ii8md75rW4q72EBmyCoL71TOAu4KBJ5QCyEgtrzyC78RbyB9XcPhMgBQRsLjYRlT2Czq0sFGuEYiNl+vZ/BjmSHd5BVGHsDJLoFOOHkPbAzx74nZdy19/zigd+UxO6HQiCUDrvO0/P31ety92JSF6w78hvBAZAm1DmAjlYZa6mzKfKBG5W5iA1DSjzMXR8q3vkVzs6qh34aRzB6BwRtTobOvbwR4xzv0XBz9zYBB+sdGtEwnI1wlL3rw06sBAQhaxWVtbK+ptX1srg5jWhlUWcj+5Jh1XKHSjl2gc2eNgxGXamlG24ho5SznfOUX44EDVNJIxyPYl2QPxiugrIAcc1TxNO3nk23yVPecLoavroxuzVC/QY7KgSUM9WTWTDbbAOI7I6f6DoCZF+Qmiw/ew4/Lf8IEruWZ5MXO5QCpTkb1uNk2ymaDk2csxPAM3FQfJbv8X0a15s/umwuvc/OF5tS7PoTH5bwQn4HYOXUjfO7soP4oEFBV+xAQsuy99RTYhAJ6aALcacbV/lOAQ94ls3c5TuPxJZhAiv8ssdIo30MCStnWoIZDgnhp0fYYQh258ILeBuW/pcPOcvwWa5o4eGpk96PpNdhqd74MVC0a1rByxxhDp7IUenzQepZpCtxZjtdRHgTgPpIhMY0wPy8h8EmVKOU4syO0KZw15Rpgdk7rcwc08yFP2k2D3iTG86VMGZQJ4M8TfNeYEF3/5MGfuhXBWlVgDsngUtwzxPRLT0j/OcnnCebxTneWCBBcDsN9uFUfZ5Q8U5wwPUUZjp//JFABKUL6t6Il3tUiwv4ceVrgFPK11VfRjzoqaO8KWHwf7CeU/hk5Q3gHi36K4Curi2zG9KD0yHqjPic13EIuQO2OxQbwFeVcVt0OzVPNKlJS2tnLpL+lHeR5dP+IOEvM8D91zXWM09S2l4HS34PUJD9op+WziTw7UBLATuCAKPe4bA1q1cDwKb8CvvDgKPVCBwe1NrG8T8Fs2zORtUgfvwVMC9Hvv8WoD7wTgI7nyXqyCGfjApMAeE26A5KI6twE3TOXISY0iVGwLv+C8AChWPVnXtoy73PDz1+Onun5JOlCe7DaF09kLel03N1DIBiBFcuQNz/RokPy9TPlPu0ViULTIVeEl56iGc/0QZiTetMVfT84QhPU8FuEDzcI0hCcfdSbjFCGmOwi24lIswnWPxg+XTAqlEKGhSmdnh2UthCJTtUpW32aBn1pk/v3S79apQB/0mIhk6BP0tIhm+okUYWLzfA96fDvrF+zZ2QQ/vmwhe6A7vjy3e7wfviw+rCt6fnAjv1+PJXwvcV4y1ocqHwhcpRuRiTa4dFYCD8TB9QB6E0/CQg2jzQdfPtnivo5xsK8OpY2vxHUAwNt5Qm2VpOoC/rdpcqoNpTUa8xs1mGSxphl4DDsjFYLpRRfQFysgZYILcxJ4jZhsXpIuVTQQGdYiVW0QGEZic2NCgHsCyC2YDBMGyiWyAuc+zBcuKYNlEcFB3YHliwXI/YFkUrCmDZbH9ewfL05ok6Agsjw2DZbBUYx1DMdVzGyf708iBXh3kTg3TIruBhF4JXwjyG/YvET0tRmqHkUyEaYFi1ERCuvF+MYpfdRUv400Q3RStNaFZ9PkSUx1H5NN/UZa9cIEV7Eje0+N99XhVK95R1LXKi1y1rWvViG0q4Ro9CTxvLOVM7siPT36SM6lIPY25mZKTE6XgojIjFUzhT6cVtvg4cA+zBv71DSMgPEWil0F+eViFG4lntBxDAXYS6YzLldFEAQXDLKbLF643nFap7A7MakPOZjpUNuimC1Gjp6N+V0qILuU5N7S55Sf5vuGtquufXSkfeFAo91X1UIk/REnJ8m4V0dedK4SRXxfTrhrPtCFq2+KUjj6ZBsbJJCzSFTINTJNJFVmJL5VXupYDYC29fljeyZ9eCC+vOgibqgmWn7aGHFpypmvpp0ZUv48N0qCRpIzLUoCKOaI6ji5V90AIfZsJsPTTnsK9AcWvqC6Ohxgjw18DYs20oztttvSus6VDoZ3dZUufQp6l1nLfZLnP9805ZkufAv5rNrzvR2nG5xPld2hW5xvsJwLspAo05xP0p7G4Nvavd7N9CxnaZz7zKeD4qR76Z/FR1/gIivuDucFEGeUp5Ipn8VEjPhorE7h/fOQ4StZxm2ANomjli7snA23u8t954o3ag4RXlLHPbcBb7hXH7xGn1Ly7DeQ7OpCvRHUb0qdPbxvSdzosr6/vVbG8iXrluXerdkifxfFd43gonq87HO8MbAo7HSBf7JzzRPJKLhIWyYMkrR5GuyfC8l3F5klQ3qyHVb5gNjjPBufZ4LzfEvW2UY79wt4W6etY3ILFvR3jXjA0D2aFundJO1aweev0cO8510N3BioF0W2w05vUOZ2VgR6bUDl54g/7RabxRQZkR8z3+Fv9IpsY/iADFJrZcOVWruCvil9lV+l2XvONgOmgq7TxE0XlaPeBEvucazBBHuVUXk0h0PtfTRcwuJMTwDP8rMDI5vV+Vsgu/1DdQRf8rDCRHs8FzOkf8M//7Kp1Jim6k4pP5piS3hLsspXgD9b/stRS6xzFyyXhBtrvC/vBgWOFzyx+rLGYq2+zcEdqHCWCTo9jKMisar9Tm75TW5Azd545SE8T5IQKk97Sf0we5Dt1EK63ETV2csdZu2WPobH8zQfSWOyu49I+aQf49QSdjo1aF2H5FVSV1yw5BaySrXjnGo71xnAVFI7VJa6SDXwU9zzVSisyACQVXOwGWVVZzUIrSU5rRzT0C62guDALrZqhlTY5+4VWUGZyAa2qW9ViK4N7tmds1XGsQl9Q7FXZQedRkKbhXB0mAmlR8ioXp4CJcrTSWYemvTGsCIWmuZPusKIcVcJgH1SIkOM/sEZhFQjSo2Lpzptaa+2mE9r9AA63EFVSdxNl9t4DUSFeNgJRoWrzFqLugaja5AQhKkhPE+SEnO0FRAX2q8WpBjcuiFMhSpvBqR174lucagCnCqfSKk4dnQynAoXozzXq6o1BVCjqqkOICtTRpnBuXSubx3CdVEyvG8BYZTWLFesqJ9+dZ4oVrUezFlbUJ2e/WBFyaRZYsbpVLUw0uGd7homnKLhuYaImTBxBMPFkrpkuUJD3bKOU3hZOBKOUusSJ8pkWRXFJvWQcw3NyJTkDJswjzaam0GmNwy08lVSddmXEfuGpzRinB0+1ydkvPIVSdwl4WturFp8a3LT94tOhkivj8fhUwNDD+PRVIc2GWgvH13NQA67i3LUMXJ2BcfsmHN9GYoiq4MkdTT/6w+J/qyOaqymTv3dJOH0LXogAsgjZMEIeDWtE9qeAFpp2hpCBMpcnO+w3BXXrvGqxbl1t5hv8KKwLcaURrCtUr8W6alhXn5wg1gXpaYKc+4J26pvVgl2DuxYEuxCZzYDdnnxL1cFuO6T4BiByG7ALxCY5g9NZaV35PK4CBywC7chGmzuf92OjdRtCk9q4fh4HWvc5g1aAqMWTdc1kJFKpM9upayOV9PCkmUilrmyn7r5IpcpOtWDS4Jbt13KaZxU+vsprL3WsjWfbMV+7V33tnd9p7QHca772q/ram6tu/ArWHgh0E7UfTrH2Sh+wb2TtIeftPAPxKRZfyeP/rSw+4BKVp208xeIr+dG9kcV3T8jk499pnU+mRfNDWp1M5ed7xPm6U5V7KkecTp7v2riFyQEzW9jP/+Zc5dpONUCucpigRpKVQ55wlSTi35J4jtKUb2iWQnzXUDAQyGDOC0uvSW05oC7dlg37FWWrmN93Hc4JcQJqU4z4cpdqYrC/hd2wXrvucOW6C5a9fJDu5uTFKsOSrOpYgooqedIlhPVC8hXfFSzRe9VSfoW59J8wW7Eidi3XES59eGCNk5NV/eO8c4ced5sD5RLZfOa7hOydpoKUeDlTUQK+PX01ifgdiyiSR/+6tFaNCfshhlSa7RN5Cr9bEC8f55KRVnoTcV2DVa3R7gjJLNvsYMk8NWC0y48LtYqcn+eh3uvGXEqHenB5GCOQyybe0IRcU2US918exhvKxLNFOA4W4ZjKn8SOyGDSexGO/Dyl4yocU8NVOMCULxWs8wllV2UIxnDOKsu2eF8yrEAAzB9FAwBpSihEoTof8LzjxvyckrEILj48ewabdry/kfLdfwQpc83Ny5kfnoAm3rcVmdRBnr4uUKzIZALjeWNZtRefWIRFMANExHPmfLDcq3bQcgZuVcTC+QBHXWE5b3wwRKDmtA8kztNPulfmJCsjakxUbMKjHK4gnvENOFx5olKQhf9K8L8FOSEfTYicJuD/GPLfJxiibiu8eF/BGKSLKKzMOiGUAn1IneTLlPdYAB3Yc5gVkly2cuAIxgGcuCDGGRnBCrIPN029Y2FCDzABzMkGwoShEZjQ4Me9LudaKiVka5lgzeKCvfLAiCN2d7jAOmLr4QJtcvaKC6Bz9UJf0+0KQ4I9ly7nWfgUZi9NXViBaCZBMHV2qQUER3KMIiAwUc7ZG8tn9yzZSWohQfeQAE6/1aHloKGSQFLJb1POvdU2r1VqYcFeqWAkTX9nsGAimxQtLNgHC7TJ2ScsmEBHNly7s916GyfUKAAigA1KsILPU4UkUC8GAtjla0wLiwGOZI8+jQIT2TjIPfUsBugBA4AJhkAM4I1MULshVfu26m3NVLuUuUcz5Y9FAfvkQr7xzKMAE2hxYhOwa6EAfXKOFMlpBAVA+deJ7q46ZwPKveKBC1yHnFstADiOM4TZoB8AIFsBiROo1f49aH/lLwEzFoBJQwJuY0X6anxjlb4kC4ykte7u09+mtdZT+trk7PXTH8pqTXQ23rXhBtDld2gZplhug5cesdxcPeCVge7EI2LpbfX+kczR54e/+PBUD37uqfpKo6Yt+27nvhZnkqxiqp2k5bxWE0w3eLrI/Kmsd17VcgKZVE6ZUGKqncbmrJZTfEF1nPldfTm1M9Oc13KC6U5OllvUm05VltNAplqsy/XX/6M71CHBm4yekpnId2QeEm39s5A/kM8sv6PNDllHhj58G4fKIRAjA2YMXyTEq5sxngjFq3aM7+UmdUOGzDvWlFFjm2LLnaUpwx+4EpNI1LOmjGPI2aMpwx80BT0QH8UoYvsVdmGk1y7CRTU2Ew5qmO3CKPu8YbdQccLuKrc33Xu1S7GYlW4tNTfdeYdSLKFoTlx2p8jGkRQXrGXlOF5VtKyIL43jmPVVfx74UPrb06Vg9Qfy0SXdTeXM8RbZGUF23lQJ2bnQxjEC7OSjSBa0Em+WcQXYfSUt17OmTDW/s2wcKlN9DyyDSOwagWU2+58eLNMm51B1x5qgJnReKHL/S1La5v83uGuHAKIBd60RRKNkoTtBcagOSi/ltCjjH8852VmID2TvguvnWBTUEQoCU3w4XaEgIMmSRUGa8tQxYpyCSGwEBYls/xYFqaEgfXJCKAjcsSaoua+iJiyqKRSyG/YoCgMACNywJgCQ09ak8xoBkAMYgDznZN4LviNbgGjEucU+PWAfMG9JZxYgx1qAjhel520BcqwFSA/7nLUFyNlnAZKktLUAGdy1vVqAnN/JAuSAFqCT+Rv6rmwBYtH2FgF1j4DgNC2dISDXWn+OlqWuEetPZwhICGSLgNQQkD45+0RA7j7rjyymLQQyuG17hUDu72QDckEb0MliBHxP4atRsXbn4ONgUF3fj57nHFxj/OsbllF46gQzafhTuUC4xfBkkWr5dCorydye81oZWDREKCPSKS9WUS9acQB92FpR7eBn4XHFRdxkJOuy3EWv4ls/NgI/G1IELIgeCFIkcgZT6os2KSFYipK03POKeNHPmb4TiQJZqDFakM5gURQyEk08dmAo2qdxBOYavH+EGX4J2q9xlOIU58BQpfqGTWNRq8jhCbFuTYPwRIuHFpl0ssELANQwUVQV3oaOkW1oEzHofSJo09MBvhFAgrom6ClC4/SxY7uYxUrI4iFsowZjPFeGMb7YFadAhPJXNNUEJFZjYcP9ugv3mwDeUB4UTGFm63hwysINemaKn2pA+uf1w19WxxUyMd8gx1jBYMIaSEXpezbBoJaK0yenKBR6iJwmrGBeU4LBe15y6M9gjVi9a/IXUCixKrxrcFeMco3SeRJuaajcovi77XBf4jkLu4v4Hy0GwiIay2rMa+E2wJS/WBORTW7ExFYc4p7oimtaVAkvEtUcvJI9b1N9p80iHwV/hbQbg1y/jZN1kF080v+0Xdwr/OAlVnoovZjnf7L7v+Bvv1phTv6RoviAcrZJPDz5//LIohPVC+rD/yDtF++tYjGnWAAbBiiJzOQH8IycVefAGwbb1WwjlUQkOQ7/QEyN1ewhH13/ABoHLY36Flxhq63AdSGluy547AycKmac1qGgqYLHtcrqjsOPY24Vb5hyBxZTJZLzL6KysyIWT6TPVRSk+F1GwZps9s2PdPuusLkuwichpK7DYJkE68Iqe1u6KLF2lRGfV2GG7rHUIFefk2Bb5XQT3wN5LlIRWw18DzjQKUyLzY1/JnGclcmB32nFVtS7+T8=&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <defs>
+        <clipPath id="mx-clip-71-716-252-44-0">
+            <rect x="71" y="716" width="252" height="44"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-768-252-86-0">
+            <rect x="71" y="768" width="252" height="86"/>
+        </clipPath>
+        <clipPath id="mx-clip-1501-476-272-84-0">
+            <rect x="1501" y="476" width="272" height="84"/>
+        </clipPath>
+        <clipPath id="mx-clip-1501-568-272-22-0">
+            <rect x="1501" y="568" width="272" height="22"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-476-252-34-0">
+            <rect x="71" y="476" width="252" height="34"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-518-252-52-0">
+            <rect x="71" y="518" width="252" height="52"/>
+        </clipPath>
+        <clipPath id="mx-clip-2971-476-212-24-0">
+            <rect x="2971" y="476" width="212" height="24"/>
+        </clipPath>
+        <clipPath id="mx-clip-2971-508-212-22-0">
+            <rect x="2971" y="508" width="212" height="22"/>
+        </clipPath>
+        <clipPath id="mx-clip-2971-716-222-24-0">
+            <rect x="2971" y="716" width="222" height="24"/>
+        </clipPath>
+        <clipPath id="mx-clip-2971-748-222-22-0">
+            <rect x="2971" y="748" width="222" height="22"/>
+        </clipPath>
+        <clipPath id="mx-clip-1041-278-732-112-0">
+            <rect x="1041" y="278" width="732" height="112"/>
+        </clipPath>
+        <clipPath id="mx-clip-411-498-862-152-0">
+            <rect x="411" y="498" width="862" height="152"/>
+        </clipPath>
+        <clipPath id="mx-clip-511-738-762-132-0">
+            <rect x="511" y="738" width="762" height="132"/>
+        </clipPath>
+        <clipPath id="mx-clip-2456-288-732-92-0">
+            <rect x="2456" y="288" width="732" height="92"/>
+        </clipPath>
+        <clipPath id="mx-clip-1861-498-652-92-0">
+            <rect x="1861" y="498" width="652" height="92"/>
+        </clipPath>
+        <clipPath id="mx-clip-1856-738-842-92-0">
+            <rect x="1856" y="738" width="842" height="92"/>
+        </clipPath>
+        <clipPath id="mx-clip-1856-938-842-92-0">
+            <rect x="1856" y="938" width="842" height="92"/>
+        </clipPath>
+        <clipPath id="mx-clip-1856-1138-842-92-0">
+            <rect x="1856" y="1138" width="842" height="92"/>
+        </clipPath>
+        <clipPath id="mx-clip-1856-1318-842-92-0">
+            <rect x="1856" y="1318" width="842" height="92"/>
+        </clipPath>
+        <clipPath id="mx-clip-1856-1498-842-52-0">
+            <rect x="1856" y="1498" width="842" height="52"/>
+        </clipPath>
+        <clipPath id="mx-clip-511-938-762-132-0">
+            <rect x="511" y="938" width="762" height="132"/>
+        </clipPath>
+        <clipPath id="mx-clip-511-1138-762-112-0">
+            <rect x="511" y="1138" width="762" height="112"/>
+        </clipPath>
+        <clipPath id="mx-clip-511-1318-762-112-0">
+            <rect x="511" y="1318" width="762" height="112"/>
+        </clipPath>
+        <clipPath id="mx-clip-511-1498-762-72-0">
+            <rect x="511" y="1498" width="762" height="72"/>
+        </clipPath>
+        <clipPath id="mx-clip-1511-716-262-84-0">
+            <rect x="1511" y="716" width="262" height="84"/>
+        </clipPath>
+        <clipPath id="mx-clip-1511-808-262-22-0">
+            <rect x="1511" y="808" width="262" height="22"/>
+        </clipPath>
+        <clipPath id="mx-clip-1511-916-262-84-0">
+            <rect x="1511" y="916" width="262" height="84"/>
+        </clipPath>
+        <clipPath id="mx-clip-1511-1008-262-22-0">
+            <rect x="1511" y="1008" width="262" height="22"/>
+        </clipPath>
+        <clipPath id="mx-clip-1511-1116-272-84-0">
+            <rect x="1511" y="1116" width="272" height="84"/>
+        </clipPath>
+        <clipPath id="mx-clip-1511-1208-272-22-0">
+            <rect x="1511" y="1208" width="272" height="22"/>
+        </clipPath>
+        <clipPath id="mx-clip-1511-1296-272-84-0">
+            <rect x="1511" y="1296" width="272" height="84"/>
+        </clipPath>
+        <clipPath id="mx-clip-1511-1388-272-22-0">
+            <rect x="1511" y="1388" width="272" height="22"/>
+        </clipPath>
+        <clipPath id="mx-clip-1511-1476-272-84-0">
+            <rect x="1511" y="1476" width="272" height="84"/>
+        </clipPath>
+        <clipPath id="mx-clip-1511-1568-272-22-0">
+            <rect x="1511" y="1568" width="272" height="22"/>
+        </clipPath>
+        <clipPath id="mx-clip-1701-1886-282-84-0">
+            <rect x="1701" y="1886" width="282" height="84"/>
+        </clipPath>
+        <clipPath id="mx-clip-1701-1978-282-22-0">
+            <rect x="1701" y="1978" width="282" height="22"/>
+        </clipPath>
+        <clipPath id="mx-clip-1511-1666-272-84-0">
+            <rect x="1511" y="1666" width="272" height="84"/>
+        </clipPath>
+        <clipPath id="mx-clip-1511-1758-272-22-0">
+            <rect x="1511" y="1758" width="272" height="22"/>
+        </clipPath>
+        <clipPath id="mx-clip-401-1908-1232-92-0">
+            <rect x="401" y="1908" width="1232" height="92"/>
+        </clipPath>
+        <clipPath id="mx-clip-511-1688-762-92-0">
+            <rect x="511" y="1688" width="762" height="92"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-1116-252-44-0">
+            <rect x="71" y="1116" width="252" height="44"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-1168-252-62-0">
+            <rect x="71" y="1168" width="252" height="62"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-1296-252-44-0">
+            <rect x="71" y="1296" width="252" height="44"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-1348-252-72-0">
+            <rect x="71" y="1348" width="252" height="72"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-1476-252-44-0">
+            <rect x="71" y="1476" width="252" height="44"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-1528-252-62-0">
+            <rect x="71" y="1528" width="252" height="62"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-1886-252-40-0">
+            <rect x="71" y="1886" width="252" height="40"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-1934-252-62-0">
+            <rect x="71" y="1934" width="252" height="62"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-1666-252-44-0">
+            <rect x="71" y="1666" width="252" height="44"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-1718-252-62-0">
+            <rect x="71" y="1718" width="252" height="62"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-916-252-44-0">
+            <rect x="71" y="916" width="252" height="44"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-968-252-82-0">
+            <rect x="71" y="968" width="252" height="82"/>
+        </clipPath>
+        <clipPath id="mx-clip-2971-916-212-24-0">
+            <rect x="2971" y="916" width="212" height="24"/>
+        </clipPath>
+        <clipPath id="mx-clip-2971-948-212-22-0">
+            <rect x="2971" y="948" width="212" height="22"/>
+        </clipPath>
+        <clipPath id="mx-clip-2971-1116-202-24-0">
+            <rect x="2971" y="1116" width="202" height="24"/>
+        </clipPath>
+        <clipPath id="mx-clip-2971-1148-202-22-0">
+            <rect x="2971" y="1148" width="202" height="22"/>
+        </clipPath>
+        <clipPath id="mx-clip-2971-1296-212-24-0">
+            <rect x="2971" y="1296" width="212" height="24"/>
+        </clipPath>
+        <clipPath id="mx-clip-2971-1328-212-22-0">
+            <rect x="2971" y="1328" width="212" height="22"/>
+        </clipPath>
+        <clipPath id="mx-clip-2971-1476-212-24-0">
+            <rect x="2971" y="1476" width="212" height="24"/>
+        </clipPath>
+        <clipPath id="mx-clip-2971-1508-212-22-0">
+            <rect x="2971" y="1508" width="212" height="22"/>
+        </clipPath>
+        <clipPath id="mx-clip-571-270-392-110-0">
+            <rect x="571" y="270" width="392" height="110"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-216-352-26-0">
+            <rect x="71" y="216" width="352" height="26"/>
+        </clipPath>
+        <clipPath id="mx-clip-71-250-352-160-0">
+            <rect x="71" y="250" width="352" height="160"/>
+        </clipPath>
+    </defs>
+    <rect fill="#FFFFFF" width="100%" height="100%" x="0" y="0" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+    <g>
+        <g>
+            <rect x="1112" y="0" width="990" height="200" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 988px; height: 1px; padding-top: 100px; margin-left: 1113px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 50px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; font-weight: bold; white-space: normal; word-wrap: normal; ">
+                                    SEES - Backend Class Diagram
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="1607" y="115" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="50px" text-anchor="middle" font-weight="bold">
+                        SEES - Backend Class Diagram
+                    </text>
+                </switch>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 711 L 67 685 L 327 685 L 327 711" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 711 L 67 849 L 327 849 L 327 711" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 711 L 327 711" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="196.5" y="702.5">
+                    UsersController
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="67" y="711" width="260" height="44" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-716-252-44-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="728.5">
+                    - _userService: IUserService
+                </text>
+                <text x="72.5" y="742.5">
+                    - _logger: ILogger&lt;UsersController&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 759 L 327 759" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="67" y="763" width="260" height="86" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-768-252-86-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="780.5">
+                    + GetAllUsers()
+                </text>
+                <text x="72.5" y="794.5">
+                    + GetUser(id: string)
+                </text>
+                <text x="72.5" y="808.5">
+                    + CreateUser(user: RegisteredUser)
+                </text>
+                <text x="72.5" y="822.5">
+                    + UpdateUser(id, updatedUser)
+                </text>
+                <text x="72.5" y="836.5">
+                    + DeleteUser(id: string)
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1497 471 L 1497 445 L 1777 445 L 1777 471" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1497 471 L 1497 585 L 1777 585 L 1777 471" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1497 471 L 1777 471" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1636.5" y="462.5">
+                    EventService
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="1497" y="471" width="280" height="84" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1501-476-272-84-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1502.5" y="488.5">
+                    - _eventRepository: IEventRepository
+                </text>
+                <text x="1502.5" y="502.5">
+                    - _attendanceRepository: IAttendanceRepository
+                </text>
+                <text x="1502.5" y="516.5">
+                    - _venueRepository: IVenueRepository
+                </text>
+                <text x="1502.5" y="530.5">
+                    - _authService: IAuthService
+                </text>
+                <text x="1502.5" y="544.5">
+                    - _logger: ILogger&lt;EventService&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1497 559 L 1777 559" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1497" y="563" width="280" height="22" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1501-568-272-22-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1502.5" y="580.5">
+                    // IEventService implementation
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 471 L 67 445 L 327 445 L 327 471" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 471 L 67 565 L 327 565 L 327 471" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 471 L 327 471" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="196.5" y="462.5">
+                    EventController
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="67" y="471" width="260" height="34" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-476-252-34-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="488.5">
+                    - _eventService: IEventService
+                </text>
+                <text x="72.5" y="502.5">
+                    - _logger: ILogger&lt;EventController&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 509 L 327 509" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="67" y="513" width="260" height="52" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-518-252-52-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="530.5">
+                    + CreateEvent(newEvent: EventDTO)
+                </text>
+                <text x="72.5" y="544.5">
+                    + GetAllEvents()
+                </text>
+                <text x="72.5" y="558.5">
+                    - generateHTML(newEvent: EventDTO)
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2967 471 L 2967 445 L 3187 445 L 3187 471" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2967 471 L 2967 525 L 3187 525 L 3187 471" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2967 471 L 3187 471" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="3076.5" y="462.5">
+                    EventRepository
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="2967" y="471" width="220" height="24" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-2971-476-212-24-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2972.5" y="488.5">
+                    - _mongoService: MongoDBService
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2967 499 L 3187 499" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="2967" y="503" width="220" height="22" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-2971-508-212-22-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2972.5" y="520.5">
+                    // IEventRepository implementation
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2967 685 L 2710.12 685" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2703.12 685 L 2710.12 681.5 L 2710.12 688.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 2967 711 L 2967 685 L 3197 685 L 3197 711" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2967 711 L 2967 765 L 3197 765 L 3197 711" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2967 711 L 3197 711" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="3081.5" y="702.5">
+                    UserRepository
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="2967" y="711" width="230" height="24" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-2971-716-222-24-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2972.5" y="728.5">
+                    - _mongoService: MongoDBService
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2967 739 L 3197 739" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="2967" y="743" width="230" height="22" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-2971-748-222-22-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2972.5" y="760.5">
+                    // IUserRepository implementation
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1037 265 L 1037 225 L 1777 225 L 1777 265" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1037 265 L 1037 385 L 1777 385 L 1777 265" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1037 265 L 1777 265" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1406.5" y="242.5">
+                    «interface»
+                </text>
+                <text x="1406.5" y="256.5">
+                    IBaseService&lt;T&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1037 269 L 1777 269" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1037" y="273" width="740" height="112" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1041-278-732-112-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1042.5" y="290.5">
+                    +CreateAsync(entity: T): Task&lt;T&gt;
+                </text>
+                <text x="1042.5" y="304.5">
+                    +GetByIdAsync(id: string): Task&lt;T?&gt;
+                </text>
+                <text x="1042.5" y="318.5">
+                    +GetAllAsync(recordsToSkip: int, maxRecordsToReturn: int): Task&lt;IEnumerable&lt;T&gt;&gt;
+                </text>
+                <text x="1042.5" y="332.5">
+                    +FindAsync(filterExpression: Expression&lt;Func&lt;T, bool&gt;&gt;, recordsToSkip: int, maxRecordsToReturn: int): Task&lt;IEnumerable&lt;T&gt;&gt;
+                </text>
+                <text x="1042.5" y="346.5">
+                    +UpdateAsync(id: string, entity: T): Task&lt;bool&gt;
+                </text>
+                <text x="1042.5" y="360.5">
+                    +DeleteAsync(id: string): Task&lt;bool&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 407 485 L 407 445 L 1277 445 L 1277 485" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 407 485 L 407 645 L 1277 645 L 1277 485" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 407 485 L 1277 485" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="841.5" y="462.5">
+                    «interface»
+                </text>
+                <text x="841.5" y="476.5">
+                    IEventService
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 407 489 L 1277 489" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="407" y="493" width="870" height="152" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-411-498-862-152-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="412.5" y="510.5">
+                    +CreateEventWithOrganizerAsync(eventEntity: Event, organizerId: string): Task&lt;Event&gt;
+                </text>
+                <text x="412.5" y="524.5">
+                    +ValidateEventAsync(eventDto: EventDTO): Task&lt;bool&gt;
+                </text>
+                <text x="412.5" y="538.5">
+                    +GetEventsAsync(filters?: Dictionary&lt;string, object&gt;, page: int, pageSize: int): Task&lt;IEnumerable&lt;EventDTO&gt;&gt;
+                </text>
+                <text x="412.5" y="552.5">
+                    +SendEventNotificationsAsync(eventData: EventDTO, categories: IEnumerable&lt;string&gt;): Task&lt;bool&gt;
+                </text>
+                <text x="412.5" y="566.5">
+                    +AddActivityToEventAsync(eventId: string, activity: Activity, currentUserId: string): Task&lt;Event?&gt;
+                </text>
+                <text x="412.5" y="580.5">
+                    +GetEventByIdAsync(eventId: string, currentUserId?: string): Task&lt;EventDTO?&gt;
+                </text>
+                <text x="412.5" y="594.5">
+                    +ReserveVenueForActivityAsync(eventId: string, activityId: string, venueId: string, timeSlot: (DateTime start, DateTime end), currentUserId: string): Task&lt;bool&gt;
+                </text>
+                <text x="412.5" y="608.5">
+                    +CancelEventAsync(eventId: string, currentUserId: string, reason?: string): Task&lt;bool&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 507 725 L 507 685 L 1277 685 L 1277 725" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 507 725 L 507 865 L 1277 865 L 1277 725" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 507 725 L 1277 725" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="891.5" y="702.5">
+                    «interface»
+                </text>
+                <text x="891.5" y="716.5">
+                    IUserService
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 507 729 L 1277 729" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="507" y="733" width="770" height="132" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-511-738-762-132-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="512.5" y="750.5">
+                    +GetUsersAsync(userType: string, page: int, pageSize: int): Task&lt;IEnumerable&lt;RegisteredUser&gt;&gt;
+                </text>
+                <text x="512.5" y="764.5">
+                    +GetUserByIdAsync(userId: string, currentUserId?: string): Task&lt;RegisteredUser?&gt;
+                </text>
+                <text x="512.5" y="778.5">
+                    +CreateUserAsync(user: RegisteredUser): Task&lt;RegisteredUser&gt;
+                </text>
+                <text x="512.5" y="792.5">
+                    +UpdateUserAsync(userId: string, updatedUser: RegisteredUser, currentUserId?: string): Task&lt;bool&gt;
+                </text>
+                <text x="512.5" y="806.5">
+                    +DeleteUserAsync(userId: string, currentUserId?: string): Task&lt;bool&gt;
+                </text>
+                <text x="512.5" y="820.5">
+                    +UpdateUserProfileAsync(userId: string, profileData: Dictionary&lt;string, object&gt;, currentUserId?: string): Task&lt;bool&gt;
+                </text>
+                <text x="512.5" y="834.5">
+                    +FindUserByEmailAsync(email: string): Task&lt;RegisteredUser?&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2452 275 L 2452 235 L 3192 235 L 3192 275" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2452 275 L 2452 375 L 3192 375 L 3192 275" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2452 275 L 3192 275" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2821.5" y="252.5">
+                    «interface»
+                </text>
+                <text x="2821.5" y="266.5">
+                    IBaseRepository&lt;T&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2452 279 L 3192 279" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="2452" y="283" width="740" height="92" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-2456-288-732-92-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2457.5" y="300.5">
+                    +CreateAsync(entity: T): Task&lt;T&gt;
+                </text>
+                <text x="2457.5" y="314.5">
+                    +FindByIdAsync(id: string): Task&lt;T?&gt;
+                </text>
+                <text x="2457.5" y="328.5">
+                    +FindAsync(filterExpression: Expression&lt;Func&lt;T, bool&gt;&gt;, recordsToSkip: int, maxRecordsToReturn: int): Task&lt;IEnumerable&lt;T&gt;&gt;
+                </text>
+                <text x="2457.5" y="342.5">
+                    +UpdateAsync(id: string, entity: T): Task&lt;bool&gt;
+                </text>
+                <text x="2457.5" y="356.5">
+                    +DeleteAsync(id: string): Task&lt;bool&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1857 485 L 1857 445 L 2517 445 L 2517 485" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1857 485 L 1857 585 L 2517 585 L 2517 485" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1857 485 L 2517 485" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2186.5" y="462.5">
+                    «interface»
+                </text>
+                <text x="2186.5" y="476.5">
+                    IEventRepository
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1857 489 L 2517 489" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1857" y="493" width="660" height="92" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1861-498-652-92-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1862.5" y="510.5">
+                    +CreateEventWithOrganizerAsync(eventData: Event, organizerUserId: string): Task&lt;Event&gt;
+                </text>
+                <text x="1862.5" y="524.5">
+                    +AddActivityAsync(eventId: string, activity: Activity): Task&lt;Event?&gt;
+                </text>
+                <text x="1862.5" y="538.5">
+                    +GetActivitySpeakersAsync(activityId: string): Task&lt;IEnumerable&lt;RegisteredUser&gt;&gt;
+                </text>
+                <text x="1862.5" y="552.5">
+                    +ReplaceOneAsync(eventId: string, eventData: Event): Task&lt;bool&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1852 725 L 1852 685 L 2702 685 L 2702 725" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1852 725 L 1852 825 L 2702 825 L 2702 725" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1852 725 L 2702 725" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2276.5" y="702.5">
+                    «interface»
+                </text>
+                <text x="2276.5" y="716.5">
+                    IUserRepository
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1852 729 L 2702 729" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 2702 775.79 L 2807 775 L 2807 555" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1852" y="733" width="850" height="92" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1856-738-842-92-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1857.5" y="750.5">
+                    +FindByEmailAsync(email: string): Task&lt;RegisteredUser?&gt;
+                </text>
+                <text x="1857.5" y="764.5">
+                    +UpdateUserPreferencesAsync(userId: string, dietaryRestrictions?: string, accessibilityNeeds?: string, preferredLanguage?: string): Task&lt;bool&gt;
+                </text>
+                <text x="1857.5" y="778.5">
+                    +UpdateUserInterestsAsync(userId: string, interests: IEnumerable&lt;string&gt;): Task&lt;bool&gt;
+                </text>
+                <text x="1857.5" y="792.5">
+                    +GetUsersByTypeAsync(userType: string): Task&lt;IEnumerable&lt;RegisteredUser&gt;&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1852 925 L 1852 885 L 2702 885 L 2702 925" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1852 925 L 1852 1025 L 2702 1025 L 2702 925" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1852 925 L 2702 925" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2276.5" y="902.5">
+                    «interface»
+                </text>
+                <text x="2276.5" y="916.5">
+                    IVenueRepository
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1852 929 L 2702 929" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 2702 979 L 2807 979 L 2807 775" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1852" y="933" width="850" height="92" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1856-938-842-92-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1857.5" y="950.5">
+                    +CreateBuiltInVenueAsync(venue: BuiltInVenue): Task&lt;BuiltInVenue&gt;
+                </text>
+                <text x="1857.5" y="964.5">
+                    +CreateCustomVenueAsync(venue: CustomVenue): Task&lt;CustomVenue&gt;
+                </text>
+                <text x="1857.5" y="978.5">
+                    +CreateReservationAsync(venueId: string, reservation: Reservation): Task&lt;Reservation&gt;
+                </text>
+                <text x="1857.5" y="992.5">
+                    +GetVenueReservationsAsync(venueId: string, startDate?: DateTime, endDate?: DateTime): Task&lt;IEnumerable&lt;Reservation&gt;&gt;
+                </text>
+                <text x="1857.5" y="1006.5">
+                    +ReserveReservationAsync(reservationId: string, activityId: string): Task&lt;bool&gt;
+                </text>
+                <text x="1857.5" y="1020.5">
+                    +FindAvailableTimeSlotsAsync(venueId: string, startDate: DateTime, endDate: DateTime): Task&lt;IEnumerable&lt;Reservation&gt;&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1852 1125 L 1852 1085 L 2702 1085 L 2702 1125" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1852 1125 L 1852 1225 L 2702 1225 L 2702 1125" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1852 1125 L 2702 1125" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2276.5" y="1102.5">
+                    «interface»
+                </text>
+                <text x="2276.5" y="1116.5">
+                    IAttendanceRepository
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1852 1129 L 2702 1129" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 2702 1179 L 2807 1179 L 2807 985" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1852" y="1133" width="850" height="92" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1856-1138-842-92-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1857.5" y="1150.5">
+                    +CreateAttendanceAsync(participantUserId: string, targetEventId: string, roleType: RoleType): Task&lt;Attendance&gt;
+                </text>
+                <text x="1857.5" y="1164.5">
+                    +FindByUserAndEventAsync(participantUserId: string, targetEventId: string): Task&lt;Attendance?&gt;
+                </text>
+                <text x="1857.5" y="1178.5">
+                    +GetEventAttendeesByRoleAsync(targetEventId: string, roleType: RoleType): Task&lt;IEnumerable&lt;Attendance&gt;&gt;
+                </text>
+                <text x="1857.5" y="1192.5">
+                    +MarkAsAttendedAsync(attendanceId: string): Task&lt;bool&gt;
+                </text>
+                <text x="1857.5" y="1206.5">
+                    +CreateTicketForAttendanceAsync(attendanceId: string, price: decimal, stripeReceiptId: string, discountCodeId?: string): Task&lt;Attendance?&gt;
+                </text>
+                <text x="1857.5" y="1220.5">
+                    +UpdateTicketStatusAsync(attendanceId: string, newStatus: TicketStatus): Task&lt;bool&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1852 1305 L 1852 1265 L 2702 1265 L 2702 1305" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1852 1305 L 1852 1405 L 2702 1405 L 2702 1305" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1852 1305 L 2702 1305" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2276.5" y="1282.5">
+                    «interface»
+                </text>
+                <text x="2276.5" y="1296.5">
+                    IMediaRepository
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1852 1309 L 2702 1309" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 2702 1359 L 2807 1359 L 2807 1185" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1852" y="1313" width="850" height="92" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1856-1318-842-92-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1857.5" y="1330.5">
+                    +CreateMediaAsync&lt;T&gt;(media: T): Task&lt;T&gt;
+                </text>
+                <text x="1857.5" y="1344.5">
+                    +GetMediaByIdAsync&lt;T&gt;(mediaId: string): Task&lt;T?&gt;
+                </text>
+                <text x="1857.5" y="1358.5">
+                    +GetActivityMediaAsync(activityId: string): Task&lt;IEnumerable&lt;ActivityMedia&gt;&gt;
+                </text>
+                <text x="1857.5" y="1372.5">
+                    +GetEventMarketingMediaAsync(eventId: string): Task&lt;IEnumerable&lt;MarketingMedia&gt;&gt;
+                </text>
+                <text x="1857.5" y="1386.5">
+                    +GetActivityEngagementsAsync(activityId: string): Task&lt;IEnumerable&lt;Engagement&gt;&gt;
+                </text>
+                <text x="1857.5" y="1400.5">
+                    +UpdateMediaStatusAsync(mediaId: string, status: string): Task&lt;bool&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1852 1485 L 1852 1445 L 2702 1445 L 2702 1485" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1852 1485 L 1852 1545 L 2702 1545 L 2702 1485" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1852 1485 L 2702 1485" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2276.5" y="1462.5">
+                    «interface»
+                </text>
+                <text x="2276.5" y="1476.5">
+                    IReportRepository
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1852 1489 L 2702 1489" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 2702 1519 L 2807 1519 L 2807 1355" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1852" y="1493" width="850" height="52" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1856-1498-842-52-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1857.5" y="1510.5">
+                    +GetReportForEventAsync(eventId: string): Task&lt;Report?&gt;
+                </text>
+                <text x="1857.5" y="1524.5">
+                    +UpdateReportDataAsync(reportId: string, reportData: string): Task&lt;bool&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2517 539 L 2517 549 L 2807 549 L 2807 383.12" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2807 376.12 L 2810.5 383.12 L 2803.5 383.12 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1277 569 L 1406 569 L 1406.25 395.47" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1406.26 388.47 L 1408.58 395.47 L 1403.92 395.47 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1277 803.49 L 1407 805 L 1407 565" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 2967 445 L 2525.12 445" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2518.12 445 L 2525.12 441.5 L 2525.12 448.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 327 445 L 400.63 445" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 405.88 445 L 398.88 448.5 L 400.63 445 L 398.88 441.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 327 685 L 500.63 685" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 505.88 685 L 498.88 688.5 L 500.63 685 L 498.88 681.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1497 445 L 1285.12 445" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1278.12 445 L 1285.12 441.5 L 1285.12 448.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1277 975 L 1407 975 L 1407 785" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 507 925 L 507 885 L 1277 885 L 1277 925" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 507 925 L 507 1065 L 1277 1065 L 1277 925" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 507 925 L 1277 925" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="891.5" y="902.5">
+                    «interface»
+                </text>
+                <text x="891.5" y="916.5">
+                    IVenueService
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 507 929 L 1277 929" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="507" y="933" width="770" height="132" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-511-938-762-132-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="512.5" y="950.5">
+                    +CreateBuiltInVenueAsync(venue: BuiltInVenue): Task&lt;BuiltInVenue&gt;
+                </text>
+                <text x="512.5" y="964.5">
+                    +CreateCustomVenueAsync(venue: CustomVenue): Task&lt;CustomVenue&gt;
+                </text>
+                <text x="512.5" y="978.5">
+                    +CreateReservationAsync(builtInVenueId: string, reservation: Reservation): Task&lt;Reservation&gt;
+                </text>
+                <text x="512.5" y="992.5">
+                    +GetVenueReservationsAsync(builtInVenueId: string, startDate?: DateTime, endDate?: DateTime): Task&lt;IEnumerable&lt;Reservation&gt;&gt;
+                </text>
+                <text x="512.5" y="1006.5">
+                    +ReserveTimeSlotForActivityAsync(reservationId: string, activityId: string): Task&lt;bool&gt;
+                </text>
+                <text x="512.5" y="1020.5">
+                    +FindAvailableTimeSlotsAsync(builtInVenueId: string, startDate: DateTime, endDate: DateTime): Task&lt;IEnumerable&lt;Reservation&gt;&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 507 1125 L 507 1085 L 1277 1085 L 1277 1125" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 507 1125 L 507 1245 L 1277 1245 L 1277 1125" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 507 1125 L 1277 1125" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="891.5" y="1102.5">
+                    «interface»
+                </text>
+                <text x="891.5" y="1116.5">
+                    IAttendanceService
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 507 1129 L 1277 1129" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1277 1186.01 L 1407 1185 L 1407 975" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="507" y="1133" width="770" height="112" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-511-1138-762-112-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="512.5" y="1150.5">
+                    +CreateAttendanceAsync(participantUserId: string, targetEventId: string, roleType: RoleType): Task&lt;Attendance&gt;
+                </text>
+                <text x="512.5" y="1164.5">
+                    +GetAttendanceByUserAndEventAsync(participantUserId: string, targetEventId: string): Task&lt;Attendance?&gt;
+                </text>
+                <text x="512.5" y="1178.5">
+                    +GetEventAttendeesByRoleAsync(targetEventId: string, roleType: RoleType): Task&lt;IEnumerable&lt;Attendance&gt;&gt;
+                </text>
+                <text x="512.5" y="1192.5">
+                    +MarkAttendanceAsAttendedAsync(attendanceId: string): Task&lt;bool&gt;
+                </text>
+                <text x="512.5" y="1206.5">
+                    +CreateTicketForAttendanceAsync(attendanceId: string, price: decimal, stripeReceiptId: string, discountCodeId?: string): Task&lt;Attendance?&gt;
+                </text>
+                <text x="512.5" y="1220.5">
+                    +UpdateTicketStatusAsync(attendanceId: string, newStatus: TicketStatus): Task&lt;bool&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 507 1305 L 507 1265 L 1277 1265 L 1277 1305" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 507 1305 L 507 1425 L 1277 1425 L 1277 1305" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 507 1305 L 1277 1305" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="891.5" y="1282.5">
+                    «interface»
+                </text>
+                <text x="891.5" y="1296.5">
+                    IMediaService
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 507 1309 L 1277 1309" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1277 1369 L 1407 1369 L 1407 1185" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="507" y="1313" width="770" height="112" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-511-1318-762-112-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="512.5" y="1330.5">
+                    +CreateMediaAsync&lt;T&gt;(media: T): Task&lt;T&gt;
+                </text>
+                <text x="512.5" y="1344.5">
+                    +GetMediaByIdAsync&lt;T&gt;(mediaId: string): Task&lt;T?&gt;
+                </text>
+                <text x="512.5" y="1358.5">
+                    +GetActivityMediaAsync(activityId: string): Task&lt;IEnumerable&lt;ActivityMedia&gt;&gt;
+                </text>
+                <text x="512.5" y="1372.5">
+                    +GetEventMarketingMediaAsync(eventId: string): Task&lt;IEnumerable&lt;MarketingMedia&gt;&gt;
+                </text>
+                <text x="512.5" y="1386.5">
+                    +GetActivityEngagementsAsync(activityId: string): Task&lt;IEnumerable&lt;Engagement&gt;&gt;
+                </text>
+                <text x="512.5" y="1400.5">
+                    +UpdateMediaStatusAsync(mediaId: string, status: string): Task&lt;bool&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 507 1485 L 507 1445 L 1277 1445 L 1277 1485" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 507 1485 L 507 1565 L 1277 1565 L 1277 1485" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 507 1485 L 1277 1485" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="891.5" y="1462.5">
+                    «interface»
+                </text>
+                <text x="891.5" y="1476.5">
+                    IReportService
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 507 1489 L 1277 1489" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="507" y="1493" width="770" height="72" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-511-1498-762-72-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="512.5" y="1510.5">
+                    +GetReportForEventAsync(eventId: string): Task&lt;Report?&gt;
+                </text>
+                <text x="512.5" y="1524.5">
+                    +UpdateReportDataAsync(reportId: string, reportData: string): Task&lt;bool&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1277 1529 L 1407 1529 L 1407 1365" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1777 445 L 1848.88 445" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1855.88 445 L 1848.88 448.5 L 1848.88 441.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1777 685 L 1845.63 685" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1850.88 685 L 1843.88 688.5 L 1845.63 685 L 1843.88 681.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1507 711 L 1507 685 L 1777 685 L 1777 711" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1507 711 L 1507 825 L 1777 825 L 1777 711" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1507 711 L 1777 711" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1641.5" y="702.5">
+                    UserService
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="1507" y="711" width="270" height="84" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1511-716-262-84-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1512.5" y="728.5">
+                    - _userRepository: IUserRepository
+                </text>
+                <text x="1512.5" y="742.5">
+                    - _authService: IAuthService
+                </text>
+                <text x="1512.5" y="756.5">
+                    - _logger: ILogger&lt;UserService&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1507 799 L 1777 799" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1507" y="803" width="270" height="22" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1511-808-262-22-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1512.5" y="820.5">
+                    // IUserService implementation
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1777 885 L 1845.63 885" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1850.88 885 L 1843.88 888.5 L 1845.63 885 L 1843.88 881.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1507 911 L 1507 885 L 1777 885 L 1777 911" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1507 911 L 1507 1025 L 1777 1025 L 1777 911" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1507 911 L 1777 911" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1641.5" y="902.5">
+                    VenueService
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="1507" y="911" width="270" height="84" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1511-916-262-84-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1512.5" y="928.5">
+                    - _venueRepository: IVenueRepository
+                </text>
+                <text x="1512.5" y="942.5">
+                    - _authService: IAuthService
+                </text>
+                <text x="1512.5" y="956.5">
+                    - _logger: ILogger&lt;VenueService&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1507 999 L 1777 999" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1507" y="1003" width="270" height="22" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1511-1008-262-22-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1512.5" y="1020.5">
+                    // IVenueService implementation
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1787 1085 L 1845.63 1085" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1850.88 1085 L 1843.88 1088.5 L 1845.63 1085 L 1843.88 1081.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1507 1111 L 1507 1085 L 1787 1085 L 1787 1111" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1507 1111 L 1507 1225 L 1787 1225 L 1787 1111" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1507 1111 L 1787 1111" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1646.5" y="1102.5">
+                    AttendanceService
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="1507" y="1111" width="280" height="84" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1511-1116-272-84-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1512.5" y="1128.5">
+                    - _attendanceRepository: IAttendanceRepository
+                </text>
+                <text x="1512.5" y="1142.5">
+                    - _eventRepository: IEventRepository
+                </text>
+                <text x="1512.5" y="1156.5">
+                    - _userRepository: IUserRepository
+                </text>
+                <text x="1512.5" y="1170.5">
+                    - _authService: IAuthService
+                </text>
+                <text x="1512.5" y="1184.5">
+                    - _logger: ILogger&lt;AttendanceService&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1507 1199 L 1787 1199" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1507" y="1203" width="280" height="22" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1511-1208-272-22-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1512.5" y="1220.5">
+                    // IAttendanceService implementation
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1787 1265 L 1845.63 1265" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1850.88 1265 L 1843.88 1268.5 L 1845.63 1265 L 1843.88 1261.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1507 1291 L 1507 1265 L 1787 1265 L 1787 1291" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1507 1291 L 1507 1405 L 1787 1405 L 1787 1291" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1507 1291 L 1787 1291" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1646.5" y="1282.5">
+                    MediaService
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="1507" y="1291" width="280" height="84" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1511-1296-272-84-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1512.5" y="1308.5">
+                    - _mediaRepository: IMediaRepository
+                </text>
+                <text x="1512.5" y="1322.5">
+                    - _authService: IAuthService
+                </text>
+                <text x="1512.5" y="1336.5">
+                    - _logger: ILogger&lt;MediaService&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1507 1379 L 1787 1379" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1507" y="1383" width="280" height="22" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1511-1388-272-22-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1512.5" y="1400.5">
+                    // IMediaService implementation
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1787 1445 L 1845.63 1445" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1850.88 1445 L 1843.88 1448.5 L 1845.63 1445 L 1843.88 1441.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1507 1471 L 1507 1445 L 1787 1445 L 1787 1471" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1507 1471 L 1507 1585 L 1787 1585 L 1787 1471" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1507 1471 L 1787 1471" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1646.5" y="1462.5">
+                    ReportService
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="1507" y="1471" width="280" height="84" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1511-1476-272-84-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1512.5" y="1488.5">
+                    - _reportRepository: IReportRepository
+                </text>
+                <text x="1512.5" y="1502.5">
+                    - _eventRepository: IEventRepository
+                </text>
+                <text x="1512.5" y="1516.5">
+                    - _attendanceRepository: IAttendanceRepository
+                </text>
+                <text x="1512.5" y="1530.5">
+                    - _authService: IAuthService
+                </text>
+                <text x="1512.5" y="1544.5">
+                    - _logger: ILogger&lt;ReportService&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1507 1559 L 1787 1559" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1507" y="1563" width="280" height="22" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1511-1568-272-22-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1512.5" y="1580.5">
+                    // IReportService implementation
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1697 1855 L 1645.12 1855" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1638.12 1855 L 1645.12 1851.5 L 1645.12 1858.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1697 1881 L 1697 1855 L 1987 1855 L 1987 1881" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1697 1881 L 1697 1995 L 1987 1995 L 1987 1881" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1697 1881 L 1987 1881" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1841.5" y="1872.5">
+                    PaymentService
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="1697" y="1881" width="290" height="84" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1701-1886-282-84-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1702.5" y="1898.5">
+                    - _attendanceRepository: IAttendanceRepository
+                </text>
+                <text x="1702.5" y="1912.5">
+                    - _eventRepository: IEventRepository
+                </text>
+                <text x="1702.5" y="1926.5">
+                    - _authService: IAuthService
+                </text>
+                <text x="1702.5" y="1940.5">
+                    - _logger: ILogger&lt;PaymentService&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1697 1969 L 1987 1969" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1697" y="1973" width="290" height="22" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1701-1978-282-22-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1702.5" y="1990.5">
+                    // IPaymentService implementation
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1507 1635 L 1285.12 1635" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1278.12 1635 L 1285.12 1631.5 L 1285.12 1638.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1507 1661 L 1507 1635 L 1787 1635 L 1787 1661" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1507 1661 L 1507 1775 L 1787 1775 L 1787 1661" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1507 1661 L 1787 1661" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1646.5" y="1652.5">
+                    AuthService
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="1507" y="1661" width="280" height="84" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1511-1666-272-84-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1512.5" y="1678.5">
+                    - _userRepository: IUserRepository
+                </text>
+                <text x="1512.5" y="1692.5">
+                    - _attendanceRepository: IAttendanceRepository
+                </text>
+                <text x="1512.5" y="1706.5">
+                    - _logger: ILogger&lt;AuthService&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1507 1749 L 1787 1749" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="1507" y="1753" width="280" height="22" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-1511-1758-272-22-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1512.5" y="1770.5">
+                    // IAuthService implementation
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 1507 685 L 1285.12 685" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1278.12 685 L 1285.12 681.5 L 1285.12 688.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1507 885 L 1285.12 885" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1278.12 885 L 1285.12 881.5 L 1285.12 888.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1507 1085 L 1285.12 1085" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1278.12 1085 L 1285.12 1081.5 L 1285.12 1088.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1507 1265 L 1285.12 1265" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1278.12 1265 L 1285.12 1261.5 L 1285.12 1268.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1507 1445 L 1285.12 1445" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1278.12 1445 L 1285.12 1441.5 L 1285.12 1448.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 397 1895 L 397 1855 L 1637 1855 L 1637 1895" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 397 1895 L 397 1995 L 1637 1995 L 1637 1895" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 397 1895 L 1637 1895" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="1016.5" y="1872.5">
+                    «interface»
+                </text>
+                <text x="1016.5" y="1886.5">
+                    IPaymentService
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 397 1899 L 1637 1899" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="397" y="1903" width="1240" height="92" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-401-1908-1232-92-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="402.5" y="1920.5">
+                    +ProcessPaymentAsync(userId: string, eventId: string, amount: decimal, paymentMethod: Dictionary&lt;string, string&gt;, discountCode?: string): Task&lt;(bool success, string? receiptId, string? errorMessage)&gt;
+                </text>
+                <text x="402.5" y="1934.5">
+                    +CreateAttendanceWithTicketAsync(userId: string, eventId: string, roleType: RoleType, amount: decimal, receiptId: string, discountCodeId?: string): Task&lt;Attendance?&gt;
+                </text>
+                <text x="402.5" y="1948.5">
+                    +ProcessRefundAsync(attendanceId: string, currentUserId: string, reason: string): Task&lt;(bool success, string? errorMessage)&gt;
+                </text>
+                <text x="402.5" y="1962.5">
+                    +ValidateDiscountCodeAsync(eventId: string, discountCode: string): Task&lt;(bool valid, decimal discountAmount, string? discountId, string? errorMessage)&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 507 1675 L 507 1635 L 1277 1635 L 1277 1675" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 507 1675 L 507 1775 L 1277 1775 L 1277 1675" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 507 1675 L 1277 1675" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="891.5" y="1652.5">
+                    «interface»
+                </text>
+                <text x="891.5" y="1666.5">
+                    IAuthService
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 507 1679 L 1277 1679" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 1277 1729 L 1407 1729 L 1407 1335" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="507" y="1683" width="770" height="92" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-511-1688-762-92-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="512.5" y="1700.5">
+                    +GetCurrentUserIdAsync(httpContext: HttpContext): Task&lt;string?&gt;
+                </text>
+                <text x="512.5" y="1714.5">
+                    +GetCurrentUserIdAsync(): Task&lt;string?&gt;
+                </text>
+                <text x="512.5" y="1728.5">
+                    +IsUserTypeAsync(httpContext: HttpContext, userType: string): Task&lt;bool&gt;
+                </text>
+                <text x="512.5" y="1742.5">
+                    +HasEventRoleAsync(httpContext: HttpContext, eventId: string, roleType: RoleType): Task&lt;bool&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 1111 L 67 1085 L 327 1085 L 327 1111" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 1111 L 67 1225 L 327 1225 L 327 1111" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 1111 L 327 1111" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="196.5" y="1102.5">
+                    AttendanceController
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="67" y="1111" width="260" height="44" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-1116-252-44-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="1128.5">
+                    - _attendanceService: IAttendanceService
+                </text>
+                <text x="72.5" y="1142.5">
+                    - _logger: ILogger&lt;AttendanceController&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 1159 L 327 1159" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="67" y="1163" width="260" height="62" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-1168-252-62-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="1180.5">
+                    + CreateAttendance()
+                </text>
+                <text x="72.5" y="1194.5">
+                    + GetEventAttendees()
+                </text>
+                <text x="72.5" y="1208.5">
+                    + MarkAsAttended()
+                </text>
+                <text x="72.5" y="1222.5">
+                    + CreateTicket()
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 1291 L 67 1265 L 327 1265 L 327 1291" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 1291 L 67 1415 L 327 1415 L 327 1291" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 1291 L 327 1291" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="196.5" y="1282.5">
+                    MediaController
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="67" y="1291" width="260" height="44" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-1296-252-44-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="1308.5">
+                    - _mediaService: IMediaService
+                </text>
+                <text x="72.5" y="1322.5">
+                    - _logger: ILogger&lt;MediaController&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 1339 L 327 1339" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="67" y="1343" width="260" height="72" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-1348-252-72-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="1360.5">
+                    + CreateMedia()
+                </text>
+                <text x="72.5" y="1374.5">
+                    + GetMedia()
+                </text>
+                <text x="72.5" y="1388.5">
+                    + GetActivityMedia()
+                </text>
+                <text x="72.5" y="1402.5">
+                    + UpdateMediaStatus()
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 1471 L 67 1445 L 327 1445 L 327 1471" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 1471 L 67 1585 L 327 1585 L 327 1471" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 1471 L 327 1471" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="196.5" y="1462.5">
+                    ReportsController
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="67" y="1471" width="260" height="44" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-1476-252-44-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="1488.5">
+                    - _reportService: IReportService
+                </text>
+                <text x="72.5" y="1502.5">
+                    - _logger: ILogger&lt;ReportsController&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 1519 L 327 1519" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="67" y="1523" width="260" height="62" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-1528-252-62-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="1540.5">
+                    + GetReportForEvent()
+                </text>
+                <text x="72.5" y="1554.5">
+                    + GenerateEventReport()
+                </text>
+                <text x="72.5" y="1568.5">
+                    + UpdateReportData()
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 1881 L 67 1855 L 327 1855 L 327 1881" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 1881 L 67 1991 L 327 1991 L 327 1881" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 1881 L 327 1881" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="196.5" y="1872.5">
+                    PaymentController
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="67" y="1881" width="260" height="40" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-1886-252-40-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="1898.5">
+                    - _paymentService: IPaymentService
+                </text>
+                <text x="72.5" y="1912.5">
+                    - _logger: ILogger&lt;PaymentController&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 1925 L 327 1925" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="67" y="1929" width="260" height="62" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-1934-252-62-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="1946.5">
+                    + ProcessPayment()
+                </text>
+                <text x="72.5" y="1960.5">
+                    + ProcessRefund()
+                </text>
+                <text x="72.5" y="1974.5">
+                    + ValidateDiscountCode()
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 1661 L 67 1635 L 327 1635 L 327 1661" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 1661 L 67 1775 L 327 1775 L 327 1661" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 1661 L 327 1661" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="196.5" y="1652.5">
+                    AuthController
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="67" y="1661" width="260" height="44" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-1666-252-44-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="1678.5">
+                    - _authService: IAuthService
+                </text>
+                <text x="72.5" y="1692.5">
+                    - _logger: ILogger&lt;AuthController&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 1709 L 327 1709" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="67" y="1713" width="260" height="62" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-1718-252-62-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="1730.5">
+                    + Login()
+                </text>
+                <text x="72.5" y="1744.5">
+                    + Register()
+                </text>
+                <text x="72.5" y="1758.5">
+                    + RefreshToken()
+                </text>
+                <text x="72.5" y="1772.5">
+                    + Logout()
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 327 1085 L 500.63 1085" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 505.88 1085 L 498.88 1088.5 L 500.63 1085 L 498.88 1081.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 327 1265 L 500.63 1265" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 505.88 1265 L 498.88 1268.5 L 500.63 1265 L 498.88 1261.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 327 1445 L 500.63 1445" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 505.88 1445 L 498.88 1448.5 L 500.63 1445 L 498.88 1441.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 327 1855 L 390.63 1855" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 395.88 1855 L 388.88 1858.5 L 390.63 1855 L 388.88 1851.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 327 1635 L 500.63 1635" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 505.88 1635 L 498.88 1638.5 L 500.63 1635 L 498.88 1631.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 3082 685 L 3024.5 685" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 67 911 L 67 885 L 327 885 L 327 911" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 911 L 67 1045 L 327 1045 L 327 911" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 911 L 327 911" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="196.5" y="902.5">
+                    VenuesController
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="67" y="911" width="260" height="44" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-916-252-44-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="928.5">
+                    - _venueService: IVenueService
+                </text>
+                <text x="72.5" y="942.5">
+                    - _logger: ILogger&lt;VenuesController&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 959 L 327 959" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="67" y="963" width="260" height="82" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-968-252-82-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="980.5">
+                    + GetAllVenues()
+                </text>
+                <text x="72.5" y="994.5">
+                    + GetVenue(id: string)
+                </text>
+                <text x="72.5" y="1008.5">
+                    + CreateBuiltInVenue(venue: BuiltInVenue)
+                </text>
+                <text x="72.5" y="1022.5">
+                    + CreateCustomVenue(venue: CustomVenue)
+                </text>
+                <text x="72.5" y="1036.5">
+                    + CreateReservation(venueId, reservation)
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 327 885 L 500.63 885" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 505.88 885 L 498.88 888.5 L 500.63 885 L 498.88 881.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 2967 911 L 2967 885 L 3187 885 L 3187 911" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2967 911 L 2967 965 L 3187 965 L 3187 911" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2967 911 L 3187 911" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="3076.5" y="902.5">
+                    VenueRepository
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="2967" y="911" width="220" height="24" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-2971-916-212-24-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2972.5" y="928.5">
+                    - _mongoService: MongoDBService
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2967 939 L 3187 939" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="2967" y="943" width="220" height="22" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-2971-948-212-22-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2972.5" y="960.5">
+                    // IVenueRepository implementation
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2967 885 L 2710.12 885" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2703.12 885 L 2710.12 881.5 L 2710.12 888.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 2967 1111 L 2967 1085 L 3177 1085 L 3177 1111" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2967 1111 L 2967 1165 L 3177 1165 L 3177 1111" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2967 1111 L 3177 1111" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="3071.5" y="1102.5">
+                    AttendanceRepository
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="2967" y="1111" width="210" height="24" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-2971-1116-202-24-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2972.5" y="1128.5">
+                    - _mongoService: MongoDBService
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2967 1139 L 3177 1139" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="2967" y="1143" width="210" height="22" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-2971-1148-202-22-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2972.5" y="1160.5">
+                    // IAttendanceRepository impl
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2967 1085 L 2710.12 1085" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2703.12 1085 L 2710.12 1081.5 L 2710.12 1088.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 2967 1291 L 2967 1265 L 3187 1265 L 3187 1291" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2967 1291 L 2967 1345 L 3187 1345 L 3187 1291" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2967 1291 L 3187 1291" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="3076.5" y="1282.5">
+                    MediaRepository
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="2967" y="1291" width="220" height="24" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-2971-1296-212-24-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2972.5" y="1308.5">
+                    - _mongoService: MongoDBService
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2967 1319 L 3187 1319" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="2967" y="1323" width="220" height="22" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-2971-1328-212-22-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2972.5" y="1340.5">
+                    // IMediaRepository implementation
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2967 1265 L 2710.12 1265" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2703.12 1265 L 2710.12 1261.5 L 2710.12 1268.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 2967 1471 L 2967 1445 L 3187 1445 L 3187 1471" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2967 1471 L 2967 1525 L 3187 1525 L 3187 1471" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2967 1471 L 3187 1471" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="3076.5" y="1462.5">
+                    ReportRepository
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="2967" y="1471" width="220" height="24" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-2971-1476-212-24-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2972.5" y="1488.5">
+                    - _mongoService: MongoDBService
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2967 1499 L 3187 1499" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="2967" y="1503" width="220" height="22" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-2971-1508-212-22-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="2972.5" y="1520.5">
+                    // IReportRepository implementation
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 2967 1445 L 2710.12 1445" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 2703.12 1445 L 2710.12 1441.5 L 2710.12 1448.5 Z" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 967 310.05 L 1031.37 310.07" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 1036.62 310.07 L 1029.62 313.57 L 1031.37 310.07 L 1029.62 306.57 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 567 265 L 567 225 L 967 225 L 967 265" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 567 265 L 567 395 L 967 395 L 967 265" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 567 265 L 967 265" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="766.5" y="242.5">
+                    &lt;&lt;singleton&gt;&gt;
+                </text>
+                <text x="766.5" y="256.5">
+                    MongoDBService
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="567" y="265" width="400" height="110" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-571-270-392-110-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="572.5" y="282.5">
+                    - _database: IMongoDatabase
+                </text>
+                <text x="572.5" y="296.5">
+                    + Users: IMongoCollection&lt;RegisteredUser&gt;
+                </text>
+                <text x="572.5" y="310.5">
+                    + Events: IMongoCollection&lt;Event&gt;
+                </text>
+                <text x="572.5" y="324.5">
+                    + Venues: IMongoCollection&lt;BaseVenue&gt;
+                </text>
+                <text x="572.5" y="338.5">
+                    + Attendances: IMongoCollection&lt;Attendance&gt;
+                </text>
+                <text x="572.5" y="352.5">
+                    + Media: IMongoCollection&lt;BaseMedia&gt;
+                </text>
+                <text x="572.5" y="366.5">
+                    + Reports: IMongoCollection&lt;Report&gt;
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 567 385 L 967 385" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 247 185 L 247 151.37" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 247 146.12 L 250.5 153.12 L 247 151.37 L 243.5 153.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <path d="M 67 211 L 67 185 L 427 185 L 427 211" fill="#ffffff" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 211 L 67 405 L 427 405 L 427 211" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 67 211 L 427 211" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="none" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" font-weight="bold" text-anchor="middle" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="246.5" y="202.5">
+                    EventBuilder
+                </text>
+            </g>
+        </g>
+        <g>
+            <rect x="67" y="211" width="360" height="26" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-216-352-26-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="228.5">
+                    - newEvent: EventDTO
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 241 L 427 241" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="67" y="245" width="360" height="160" fill="none" stroke="none" pointer-events="all"/>
+        </g>
+        <g>
+            <g fill="#000000" font-family="&quot;Helvetica&quot;" clip-path="url(#mx-clip-71-250-352-160-0)" font-size="12px" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));">
+                <text x="72.5" y="262.5">
+                    + SetEventName(eventName: string): EventBuilder
+                </text>
+                <text x="72.5" y="276.5">
+                    + SetEventDescription(description: string): EventBuilder
+                </text>
+                <text x="72.5" y="290.5">
+                    + SetEventLocation(location: string): EventBuilder
+                </text>
+                <text x="72.5" y="304.5">
+                    + SetMaxParticipants(max: int): EventBuilder
+                </text>
+                <text x="72.5" y="318.5">
+                    + SetStartDateTime(start: DateTime): EventBuilder
+                </text>
+                <text x="72.5" y="332.5">
+                    + SetEndDateTime(end: DateTime): EventBuilder
+                </text>
+                <text x="72.5" y="346.5">
+                    + SetEventFormat(format: string): EventBuilder
+                </text>
+                <text x="72.5" y="360.5">
+                    + SetEventCategories(categories: List&lt;string&gt;): EventBuilder
+                </text>
+                <text x="72.5" y="374.5">
+                    + SetDiscountCodes(codes: List&lt;DiscountDTO&gt;): EventBuilder
+                </text>
+                <text x="72.5" y="388.5">
+                    + build(): EventDTO
+                </text>
+            </g>
+        </g>
+        <g>
+            <path d="M 67 488 L 7 488 L 7 283 L 58.83 283.36" fill="none" stroke="#000000" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+            <path d="M 64.08 283.39 L 57.06 286.84 L 58.83 283.36 L 57.11 279.84 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <rect x="187" y="85" width="120" height="60" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: light-dark(#ffffff, var(--ge-dark-color, #121212)); stroke: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));"/>
+        </g>
+        <g>
+            <g transform="translate(-0.5 -0.5)">
+                <switch>
+                    <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                        <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 118px; height: 1px; padding-top: 115px; margin-left: 188px;">
+                            <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                <div style="display: inline-block; font-size: 12px; font-family: &quot;Helvetica&quot;; color: light-dark(#000000, #ffffff); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                    Model Class
+                                    <div>
+                                        Diagram
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </foreignObject>
+                    <text x="247" y="119" fill="light-dark(#000000, #ffffff)" font-family="&quot;Helvetica&quot;" font-size="12px" text-anchor="middle">
+                        Model Class...
+                    </text>
+                </switch>
+            </g>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.drawio.com/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Text is not SVG - cannot display
+            </text>
+        </a>
+    </switch>
+</svg>
