@@ -433,11 +433,15 @@ Links to [US 6.2 issue](https://github.com/vibqetowi/Minicap/issues/60)
 
 ## 3.6.6 SonarQube Report
 
+**SonarQube Dashboard**: https://sonarcloud.io/component_measures?id=Minicapping-Soen390_Minicap
+
 ### 🛡️ Security Vulnerabilities
 ![image](https://github.com/user-attachments/assets/3cd7d3b9-4d37-4e8f-ae93-0d8b8453e5f2)
+According to SonarQube's analysis, our codebase has no security vulnerabilities and maintains a security rating of 'A,' which is assigned when no vulnerabilities are detected. Since we have had no vulnerabilities, no code remediation efforts have been necessary. We have .env file to store our API keys.
 
 ### 🔁 Code Duplication
-![image](https://github.com/user-attachments/assets/d0c7b1cb-60cd-4332-a58b-c441b848c1b6)
+![image](https://github.com/user-attachments/assets/7d3c96c7-70b4-49bc-8efb-84feb2f5f0d4)
+We observed a duplicated code density of 0.0% across our codebase, which consists of approximately 34,000 lines, including 0 duplicated lines and 0 duplicated code blocks. This is an excellent rating, as any previous duplication primarily originated from test files. During the first release, we resolved duplication in the coverage folder, confirming that the main source of duplication was within unit test files rather than the actual production code. In this release, we addressed those remaining issues. This indicates an insignificant level of code duplication, and at this point, there is no need to allocate further effort toward eliminating it. Additionally, we improved maintainability and reduced redundancy by refactoring repeated render(<XComponent />) calls and other duplicated elements in unit tests into a shared setup() helper function. To avoid repetitive fireEvent.press and console.log assertions, we abstracted them using a forEach loop with expectations.
 
 ### 📊 Code Complexity
 ![image](https://github.com/user-attachments/assets/c6bd1696-5cf6-4191-abca-3a4975fc4ac1)
