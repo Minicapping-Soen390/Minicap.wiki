@@ -430,12 +430,16 @@ Links to [US 6.2 issue](https://github.com/vibqetowi/Minicap/issues/60)
 ## 3.6.6 SonarQube Report
 
 ### 🛡️ Security Vulnerabilities
+![image](https://github.com/user-attachments/assets/3cd7d3b9-4d37-4e8f-ae93-0d8b8453e5f2)
 
 ### 🔁 Code Duplication
+![image](https://github.com/user-attachments/assets/d0c7b1cb-60cd-4332-a58b-c441b848c1b6)
 
 ### 📊 Code Complexity
+![image](https://github.com/user-attachments/assets/c6bd1696-5cf6-4191-abca-3a4975fc4ac1)
 
 ### 🛠️ Issues Report
+![image](https://github.com/user-attachments/assets/0e895333-1222-4da6-b8e0-35686d866eab)
 
 
 
