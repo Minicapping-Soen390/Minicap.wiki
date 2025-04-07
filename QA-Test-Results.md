@@ -333,6 +333,16 @@ https://docs.google.com/spreadsheets/d/18Wtc-ROJasvmf_37tXjRKmPG577I3O61qfTMKf7J
 
 ## 3.6.4 System Tests
 
+E2E tests 
+
+- ✅ **2.1** - Select Start and Destination Building for Outdoor Directions
+- ✅ **2.2** - Use Current Location as Start for Outdoor Directions
+- ✅** 2.3** - Show Outdoor Directions on Map
+- ✅** 2.4** - Directions from SGW to Loyola and Vice Versa
+- ✅** 2.5** - Support Multiple Transportation Modes
+- ✅** 2.6** - Support for the Concordia Shuttle Service
+
+
 ## 2 - Outdoor Navigation
 #### US 2.1
 Links to [US 2.1 issue](https://github.com/Minicapping-Soen390/Minicap/issues/229)
@@ -364,6 +374,9 @@ https://github.com/user-attachments/assets/d9a4e88b-f914-468d-8289-a21bc0902a38
 
 ## 3 - Class Schedule & Directions to The Next Class
 
+https://github.com/user-attachments/assets/b7881cc9-afb0-4f9f-a088-82bdb4977623
+
+
 ### 3.1 - View Class Schedule and Classroom Locations
 Links to [US 3.1 issue](https://github.com/vibqetowi/Minicap/issues/51)
 
@@ -376,6 +389,8 @@ Links to [US 3.2 issue](https://github.com/vibqetowi/Minicap/issues/52)
 Links to [US 3.3 issue](https://github.com/vibqetowi/Minicap/issues/159)
 
 ## 5 - Indoor Directions
+
+https://github.com/user-attachments/assets/694838da-0e97-416e-8fe3-4780bdaeda0d
 
 ### 5.1 - Locate Rooms on a Specific Floor  
 Links to [US 5.1 issue](https://github.com/vibqetowi/Minicap/issues/53)  
@@ -400,6 +415,8 @@ Links to [US 5.6 issue](https://github.com/vibqetowi/Minicap/issues/58)
 
 ## 6 - Point of Interests
 
+https://github.com/user-attachments/assets/ee7c0d10-0186-4737-98c1-37bbc47da18e
+
 ### 6.1 - Show Nearest Outdoor Points of Interest  
 Links to [US 6.1 issue](https://github.com/vibqetowi/Minicap/issues/59)  
 
@@ -419,6 +436,20 @@ Links to [US 6.2 issue](https://github.com/vibqetowi/Minicap/issues/60)
 ### 📊 Code Complexity
 
 ### 🛠️ Issues Report
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
