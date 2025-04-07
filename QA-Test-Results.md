@@ -337,10 +337,10 @@ E2E tests
 
 - ✅ **2.1** - Select Start and Destination Building for Outdoor Directions
 - ✅ **2.2** - Use Current Location as Start for Outdoor Directions
-- ✅** 2.3** - Show Outdoor Directions on Map
-- ✅** 2.4** - Directions from SGW to Loyola and Vice Versa
-- ✅** 2.5** - Support Multiple Transportation Modes
-- ✅** 2.6** - Support for the Concordia Shuttle Service
+- ✅ **2.3** - Show Outdoor Directions on Map
+- ✅ **2.4** - Directions from SGW to Loyola and Vice Versa
+- ✅ **2.5** - Support Multiple Transportation Modes
+- ✅ **2.6** - Support for the Concordia Shuttle Service
 
 
 ## 2 - Outdoor Navigation
