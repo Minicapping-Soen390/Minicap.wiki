@@ -444,7 +444,7 @@ According to SonarQube's analysis, our codebase has no security vulnerabilities 
 During Release 2, we observe a duplicated code density of 0.4% across our codebase, which consists of 44,000 lines, including 193 duplicated lines and 6 duplicated code blocks. This Release, we observe a duplicated code density of 0.0% across our codebase, which consists of approximately 34,000 lines, including 0 duplicated lines and 0 duplicated code blocks. This is an excellent rating, as any previous duplication primarily originated from test files. During the first release, we resolved duplication in the coverage folder, confirming that the main source of duplication was within unit test files rather than the actual production code. In this release, we addressed those remaining issues. This indicates an insignificant level of code duplication, and at this point, there is no need to allocate further effort toward eliminating it. Additionally, we improved maintainability and reduced redundancy by refactoring repeated render(<XComponent />) calls and other duplicated elements in unit tests into a shared setup() helper function. To avoid repetitive fireEvent.press and console.log assertions, we abstracted them using a forEach loop with expectations.
 
 ### 📊 Code Complexity
-![image](https://github.com/user-attachments/assets/c6bd1696-5cf6-4191-abca-3a4975fc4ac1)
+![image](https://github.com/user-attachments/assets/f215e6d5-5c10-4c65-bbaa-0d9887fa3221)
 
 ### 🛠️ Issues Report
 ![image](https://github.com/user-attachments/assets/0e895333-1222-4da6-b8e0-35686d866eab)
