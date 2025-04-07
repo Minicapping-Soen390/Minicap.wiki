@@ -28,11 +28,11 @@
 ## Code Quality Metrics Over Time
 
 ```csv
-Metric,Last Sprint,Current Sprint
-Security Vulnerabilities,"No vulnerabilities detected, Security rating: A","No vulnerabilities detected, Security rating: A"
-Code Duplication,1.6% (505 duplicated lines and 23 duplicated code blocks),"0.4% duplication (193 duplicated lines, 6 duplicated blocks)"
-Code Complexity,384,Cyclomatic complexity: 292 (most complex file: 60)
-Technical Debt,1 day 4 hours (0.8%),1 hour 16 minutes (0.1%)
+Metric,Release1,Release2,Release3
+Security Vulnerabilities,"No vulnerabilities detected, Security rating: A","No vulnerabilities detected, Security rating: A","No vulnerabilities detected, Security rating: A"
+Code Duplication,1.6% (505 duplicated lines and 23 duplicated code blocks),"0.4% duplication (193 duplicated lines, 6 duplicated blocks)","0.0% duplication (0 duplicated lines, 0 duplicated blocks)"
+Code Complexity,384,Cyclomatic complexity: 292 (most complex file: 60), "Cyclomatic complexity: 687 (most complex file: 76)",
+Technical Debt,1 day 4 hours (0.8%),1 hour 16 minutes (0.1%)"1 hour 31 minutes (0.1%)",
 Issues Reported,162 total issues (143 from coverage module),"33 total issues (14 medium, 11 low)"
 ```
 ![image](https://github.com/user-attachments/assets/3cca93f9-10b1-407e-944b-777185326cc3)
@@ -469,7 +469,7 @@ Of our total complexity rating, 43 comes from CampusMap.test.tsx and 76 from Cam
 ### 🛠️ Issues Report
 ![image](https://github.com/user-attachments/assets/19232c99-cf3b-4993-a52d-9e21142f12a2)
 
-We addressed most of our code smells and maintainability issues by commenting on every pull request and highlighting relevant SonarQube issues for resolution. During refactoring, we resolved many high-level concerns to reduce cognitive complexity. For example, we replaced var with let where appropriate, as advised by SonarQube. We also substituted the || operator with the safer ?? (nullish coalescing operator) and removed all unnecessary commented-out code. To improve modularity, we refactored nested functions to promote low coupling and high cohesion. We also run the linter regularly to catch errors, enforce coding standards, and enhance overall code quality. Additionally, we use the Prettier extension in VS Code to enforce consistent styling and improve readability. In this release, SonarQube identified a total of 25 issues, reducing our technical debt to 1 hour and 31 minutes, with a low ratio of just 0.1%. We successfully maintained this low ratio even as more features and code were added. The file with the highest technical debt is CampusMap.tsx, contributing 25 minutes due to 7 code smells. SonarQube flags these primarily as intentionality and consistency issues—mainly related to a deprecated attribute used multiple times. However, these issues are minor and do not impact functionality. Among the identified issues, 17 are marked as medium severity, mostly related to unused imports or suggestions to enhance readability. Another 17 are marked as low severity, primarily due to unused code. While these affect clean code quality, they do not impair functionality or debugging.
+We addressed most of our code smells and maintainability issues by commenting on every pull request and highlighting relevant SonarQube issues for resolution. During refactoring, we resolved many high-level concerns to reduce cognitive complexity. For example, we replaced var with let where appropriate, as advised by SonarQube. We also substituted the || operator with the safer ?? (nullish coalescing operator) and removed all unnecessary commented-out code. To improve modularity, we refactored nested functions to promote low coupling and high cohesion. We also run the linter regularly to catch errors, enforce coding standards, and enhance overall code quality. Additionally, we use the Prettier extension in VS Code to enforce consistent styling and improve readability. In this release, SonarQube identified a total of 35 issues, reducing our technical debt to 1 hour and 31 minutes, with a low ratio of just 0.1%. We successfully maintained this low ratio even as more features and code were added. The file with the highest technical debt is CampusMap.tsx, contributing 25 minutes due to 7 code smells. SonarQube flags these primarily as intentionality and consistency issues—mainly related to a deprecated attribute used multiple times. However, these issues are minor and do not impact functionality. Among the identified issues, 17 are marked as medium severity, mostly related to unused imports or suggestions to enhance readability. Another 17 are marked as low severity, primarily due to unused code. While these affect clean code quality, they do not impair functionality or debugging.
 
 
 
