@@ -290,7 +290,7 @@ In this release, SonarQube has identified 33 total issues, reducing our technica
 ## 3.6.1 Unit Testing
 
 For unit testing, **Jest** with **React Testing Library** is used as React Native has built-in support for Jest. 
-You can find the test folder: https://github.com/Minicapping-Soen390/Minicap/tree/dev/src/__test__
+You can find the test folder: https://github.com/Minicapping-Soen390/Minicap/tree/vibqetowi-patch-1/src/__test__
 
 ### React Testing Library Usage:
 - Rendering React Native components  
@@ -302,22 +302,46 @@ You can find the test folder: https://github.com/Minicapping-Soen390/Minicap/tre
 - Navigation and Component Testing  
 
 **Sprint 5**
-- Additional 5 Unit Tests** added for:
-- Search and filtering buildings
+- Due to constant modification of CampusMap.tsx and refactoring, 14 unit tests that were broken were fixed.
+- Added 10 UTs for shuttleUtils and MapUtils 
 - Error handling for incorrect user inputs
 - Mocked API failure scenarios
-- Due to constant modification of CampusMap.tsx and refactoring, many tests that were broken were fixed.
 
 **Sprint 6**
+- Additional 20 Unit Tests** added for CampusMap.tsx, Utils files, and service files for outdoor navigation
+- Reduced duplicated lines in test files and condensed some unit tests. (e.g. render the component in beforeEach instead of repeating the same lines over and over again
+- Due to constant modification of CampusMap.tsx with its the related files and refactoring, many tests that were broken were fixed.
 
+
+#### 📄 Unit Tests Report:
+![image](https://github.com/user-attachments/assets/703b6eaa-f1b0-4ee4-8c76-6f3632011beb)
 
 ## 3.6.2 Test Code Coverage
+
+**Achieved a code coverage over 85%.**
+
+CodeCov dashboard: https://app.codecov.io/gh/Minicapping-Soen390/Minicap/tree/vibqetowi-patch-1
+
+![image](https://github.com/user-attachments/assets/a5d1a1c9-242c-4002-a685-2bba9fef97dd)
+![image](https://github.com/user-attachments/assets/24486e01-588f-4a1b-9a00-ca8b6b535bc3)
+![image](https://github.com/user-attachments/assets/2221983b-b2c2-4200-bc11-1a7d76f52332)
+![image](https://github.com/user-attachments/assets/361ccb7b-80f0-4efb-b6d8-7d2e70a72120)
 
 ## 3.6.3 Acceptance Testing
 
 https://docs.google.com/spreadsheets/d/18Wtc-ROJasvmf_37tXjRKmPG577I3O61qfTMKf7J0ac/edit?gid=0#gid=0
 
 ## 3.6.4 System Tests
+
+E2E tests 
+
+- ✅ **2.1** - Select Start and Destination Building for Outdoor Directions
+- ✅ **2.2** - Use Current Location as Start for Outdoor Directions
+- ✅ **2.3** - Show Outdoor Directions on Map
+- ✅ **2.4** - Directions from SGW to Loyola and Vice Versa
+- ✅ **2.5** - Support Multiple Transportation Modes
+- ✅ **2.6** - Support for the Concordia Shuttle Service
+
 
 ## 2 - Outdoor Navigation
 #### US 2.1
@@ -350,6 +374,9 @@ https://github.com/user-attachments/assets/d9a4e88b-f914-468d-8289-a21bc0902a38
 
 ## 3 - Class Schedule & Directions to The Next Class
 
+https://github.com/user-attachments/assets/b7881cc9-afb0-4f9f-a088-82bdb4977623
+
+
 ### 3.1 - View Class Schedule and Classroom Locations
 Links to [US 3.1 issue](https://github.com/vibqetowi/Minicap/issues/51)
 
@@ -362,6 +389,8 @@ Links to [US 3.2 issue](https://github.com/vibqetowi/Minicap/issues/52)
 Links to [US 3.3 issue](https://github.com/vibqetowi/Minicap/issues/159)
 
 ## 5 - Indoor Directions
+
+https://github.com/user-attachments/assets/694838da-0e97-416e-8fe3-4780bdaeda0d
 
 ### 5.1 - Locate Rooms on a Specific Floor  
 Links to [US 5.1 issue](https://github.com/vibqetowi/Minicap/issues/53)  
@@ -386,6 +415,8 @@ Links to [US 5.6 issue](https://github.com/vibqetowi/Minicap/issues/58)
 
 ## 6 - Point of Interests
 
+https://github.com/user-attachments/assets/ee7c0d10-0186-4737-98c1-37bbc47da18e
+
 ### 6.1 - Show Nearest Outdoor Points of Interest  
 Links to [US 6.1 issue](https://github.com/vibqetowi/Minicap/issues/59)  
 
@@ -399,12 +430,30 @@ Links to [US 6.2 issue](https://github.com/vibqetowi/Minicap/issues/60)
 ## 3.6.6 SonarQube Report
 
 ### 🛡️ Security Vulnerabilities
+![image](https://github.com/user-attachments/assets/3cd7d3b9-4d37-4e8f-ae93-0d8b8453e5f2)
 
 ### 🔁 Code Duplication
+![image](https://github.com/user-attachments/assets/d0c7b1cb-60cd-4332-a58b-c441b848c1b6)
 
 ### 📊 Code Complexity
+![image](https://github.com/user-attachments/assets/c6bd1696-5cf6-4191-abca-3a4975fc4ac1)
 
 ### 🛠️ Issues Report
+![image](https://github.com/user-attachments/assets/0e895333-1222-4da6-b8e0-35686d866eab)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
