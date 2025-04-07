@@ -427,6 +427,10 @@ Links to [US 6.2 issue](https://github.com/vibqetowi/Minicap/issues/60)
 
 **Google Docs:** [Usability tests for Release 3](https://docs.google.com/document/d/1CgxMvSmgnDNukucPRQ_QCKhEzexdcLv8RW3GG55NQ48/edit?usp=sharing)
 
+[Usability investingation issue #1](https://github.com/Minicapping-Soen390/Minicap/issues/319)
+
+[Usability investigation issue #2](https://github.com/Minicapping-Soen390/Minicap/issues/320)
+
 ## 3.6.6 SonarQube Report
 
 ### 🛡️ Security Vulnerabilities
